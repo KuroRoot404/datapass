@@ -1,0 +1,36 @@
+question,expected_section,pref_level,category
+why does x[1:3] not include the third element,PY-L1-S01,,in_scope
+how does negative indexing work on a list,PY-L1-S01,,in_scope
+why does "3" + "4" give 34,PY-L1-S02,,in_scope
+how do I convert a column of strings to numbers,PY-L1-S02,,in_scope
+I changed a copy of my dataframe and the original changed too,PY-L2-S03,,in_scope
+my function prints the value but returns None,PY-L2-S04,,in_scope
+why does multiplying a list by 2 repeat it,PY-L3-S05,,in_scope
+how do I filter rows in pandas with two conditions,WRG-L1-S01,,in_scope
+truth value of a Series is ambiguous error,WRG-L1-S01,,in_scope
+how does groupby mean work in pandas,WRG-L2-S02,,in_scope
+how do I handle NaN values in a column,WRG-L2-S03,,in_scope
+should I fill missing values with zero,WRG-L2-S03,,in_scope
+why does my merge return more rows than my table,WRG-L3-S04,,in_scope
+difference between loc and iloc,WRG-L3-S05,,in_scope
+which chart should I use to show a trend over time,VIZ-L1-S01,,in_scope
+why should a bar chart axis start at zero,VIZ-L2-S02,,in_scope
+how many bins should my histogram have,VIZ-L2-S03,,in_scope
+my scatter plot of a million points is a blob,VIZ-L3-S04,,in_scope
+how do I use plt.subplots with a grid of axes,VIZ-L3-S05,,in_scope
+why do we need a separate test set,MLW-L2-S01,,in_scope
+should I fit the scaler before or after train test split,MLW-L3-S02,,in_scope
+what is k-fold cross-validation,MLW-L3-S03,,in_scope
+how do I one-hot encode a categorical column,MLW-L2-S04,,in_scope
+does a decision tree need feature scaling,MLW-L3-S05,,in_scope
+my model has 100% training accuracy but 70% test accuracy,EVL-L2-S01,,in_scope
+is 99% accuracy good when fraud is rare,EVL-L2-S02,,in_scope
+difference between precision and recall,EVL-L3-S03,,in_scope
+how do I compare my model with a dummy baseline,EVL-L3-S04,,in_scope
+what does an ROC AUC of 0.5 mean,EVL-L4-S05,1,cross_level
+what happens to recall when I lower the decision threshold,EVL-L4-S05,1,cross_level
+how do I repair an interplanetary rocket engine,,,out_of_scope
+what is the capital of France,,,out_of_scope
+how do I conjugate French verbs,,,out_of_scope
+best pizza recipe,,,out_of_scope
+how do I introduce myself in an interview,,,out_of_scope

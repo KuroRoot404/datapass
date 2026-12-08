@@ -1,0 +1,5494 @@
+[
+ {
+  "ev": [],
+  "mastery": null,
+  "state": {
+   "key": "discovery",
+   "label": "Discovery"
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.7925,
+  "state": {
+   "key": "almost",
+   "label": "Almost ready",
+   "m": 0.7925,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.5,
+  "state": {
+   "key": "training",
+   "label": "In training",
+   "m": 0.5,
+   "checks": {
+    "score": false,
+    "distinct": false,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.7625,
+  "state": {
+   "key": "almost",
+   "label": "Almost ready",
+   "m": 0.7625,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.7249999999999999,
+  "state": {
+   "key": "almost",
+   "label": "Almost ready",
+   "m": 0.7249999999999999,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.88,
+  "state": {
+   "key": "ready",
+   "label": "Ready",
+   "m": 0.88,
+   "checks": {
+    "score": true,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.7249999999999999,
+  "state": {
+   "key": "almost",
+   "label": "Almost ready",
+   "m": 0.7249999999999999,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.7249999999999999,
+  "state": {
+   "key": "almost",
+   "label": "Almost ready",
+   "m": 0.7249999999999999,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.6625000000000001,
+  "state": {
+   "key": "training",
+   "label": "In training",
+   "m": 0.6625000000000001,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.65,
+  "state": {
+   "key": "training",
+   "label": "In training",
+   "m": 0.65,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": false
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.5738636363636364,
+  "state": {
+   "key": "training",
+   "label": "In training",
+   "m": 0.5738636363636364,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": false
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.7625,
+  "state": {
+   "key": "almost",
+   "label": "Almost ready",
+   "m": 0.7625,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.5,
+  "state": {
+   "key": "training",
+   "label": "In training",
+   "m": 0.5,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.875,
+  "state": {
+   "key": "almost",
+   "label": "Almost ready",
+   "m": 0.875,
+   "checks": {
+    "score": true,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": false
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": true
+   }
+  ],
+  "mastery": 0.4357142857142857,
+  "state": {
+   "key": "consolidate",
+   "label": "Needs consolidation",
+   "m": 0.4357142857142857,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.48333333333333334,
+  "state": {
+   "key": "consolidate",
+   "label": "Needs consolidation",
+   "m": 0.48333333333333334,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.75,
+  "state": {
+   "key": "almost",
+   "label": "Almost ready",
+   "m": 0.75,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.6625000000000001,
+  "state": {
+   "key": "training",
+   "label": "In training",
+   "m": 0.6625000000000001,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.8374999999999999,
+  "state": {
+   "key": "ready",
+   "label": "Ready",
+   "m": 0.8374999999999999,
+   "checks": {
+    "score": true,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [],
+  "mastery": null,
+  "state": {
+   "key": "discovery",
+   "label": "Discovery"
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.65,
+  "state": {
+   "key": "training",
+   "label": "In training",
+   "m": 0.65,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": false
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.6666666666666666,
+  "state": {
+   "key": "training",
+   "label": "In training",
+   "m": 0.6666666666666666,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.5196428571428571,
+  "state": {
+   "key": "training",
+   "label": "In training",
+   "m": 0.5196428571428571,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 1,
+  "state": {
+   "key": "almost",
+   "label": "Almost ready",
+   "m": 1,
+   "checks": {
+    "score": true,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": false
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   }
+  ],
+  "mastery": 0,
+  "state": {
+   "key": "training",
+   "label": "In training",
+   "m": 0,
+   "checks": {
+    "score": false,
+    "distinct": false,
+    "hintFree": false,
+    "transfer": false
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   }
+  ],
+  "mastery": 0.6666666666666666,
+  "state": {
+   "key": "training",
+   "label": "In training",
+   "m": 0.6666666666666666,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.7249999999999999,
+  "state": {
+   "key": "almost",
+   "label": "Almost ready",
+   "m": 0.7249999999999999,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   }
+  ],
+  "mastery": 0.75,
+  "state": {
+   "key": "almost",
+   "label": "Almost ready",
+   "m": 0.75,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": false
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.6625000000000001,
+  "state": {
+   "key": "training",
+   "label": "In training",
+   "m": 0.6625000000000001,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.7916666666666666,
+  "state": {
+   "key": "almost",
+   "label": "Almost ready",
+   "m": 0.7916666666666666,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   }
+  ],
+  "mastery": 0.5875,
+  "state": {
+   "key": "training",
+   "label": "In training",
+   "m": 0.5875,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 1,
+  "state": {
+   "key": "almost",
+   "label": "Almost ready",
+   "m": 1,
+   "checks": {
+    "score": true,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": false
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.5875,
+  "state": {
+   "key": "training",
+   "label": "In training",
+   "m": 0.5875,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.7142857142857143,
+  "state": {
+   "key": "almost",
+   "label": "Almost ready",
+   "m": 0.7142857142857143,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.75,
+  "state": {
+   "key": "almost",
+   "label": "Almost ready",
+   "m": 0.75,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": false
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   }
+  ],
+  "mastery": 0.6375,
+  "state": {
+   "key": "training",
+   "label": "In training",
+   "m": 0.6375,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.6124999999999999,
+  "state": {
+   "key": "training",
+   "label": "In training",
+   "m": 0.6124999999999999,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": true,
+    "transfer": true
+   }
+  ],
+  "mastery": 0.6749999999999999,
+  "state": {
+   "key": "training",
+   "label": "In training",
+   "m": 0.6749999999999999,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.7249999999999999,
+  "state": {
+   "key": "almost",
+   "label": "Almost ready",
+   "m": 0.7249999999999999,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": true
+   }
+  ],
+  "mastery": 0.975,
+  "state": {
+   "key": "ready",
+   "label": "Ready",
+   "m": 0.975,
+   "checks": {
+    "score": true,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   }
+  ],
+  "mastery": 0.525,
+  "state": {
+   "key": "training",
+   "label": "In training",
+   "m": 0.525,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.5833333333333334,
+  "state": {
+   "key": "training",
+   "label": "In training",
+   "m": 0.5833333333333334,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.6499999999999999,
+  "state": {
+   "key": "training",
+   "label": "In training",
+   "m": 0.6499999999999999,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": false
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.75,
+  "state": {
+   "key": "almost",
+   "label": "Almost ready",
+   "m": 0.75,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": false
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.5,
+  "state": {
+   "key": "training",
+   "label": "In training",
+   "m": 0.5,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.7374999999999999,
+  "state": {
+   "key": "almost",
+   "label": "Almost ready",
+   "m": 0.7374999999999999,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.7249999999999999,
+  "state": {
+   "key": "almost",
+   "label": "Almost ready",
+   "m": 0.7249999999999999,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 1,
+  "state": {
+   "key": "ready",
+   "label": "Ready",
+   "m": 1,
+   "checks": {
+    "score": true,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.5,
+  "state": {
+   "key": "training",
+   "label": "In training",
+   "m": 0.5,
+   "checks": {
+    "score": false,
+    "distinct": false,
+    "hintFree": true,
+    "transfer": false
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 1,
+  "state": {
+   "key": "ready",
+   "label": "Ready",
+   "m": 1,
+   "checks": {
+    "score": true,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.42500000000000004,
+  "state": {
+   "key": "consolidate",
+   "label": "Needs consolidation",
+   "m": 0.42500000000000004,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": true
+   }
+  ],
+  "mastery": 1,
+  "state": {
+   "key": "ready",
+   "label": "Ready",
+   "m": 1,
+   "checks": {
+    "score": true,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.5625,
+  "state": {
+   "key": "training",
+   "label": "In training",
+   "m": 0.5625,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 1,
+  "state": {
+   "key": "almost",
+   "label": "Almost ready",
+   "m": 1,
+   "checks": {
+    "score": true,
+    "distinct": false,
+    "hintFree": true,
+    "transfer": false
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.30000000000000004,
+  "state": {
+   "key": "consolidate",
+   "label": "Needs consolidation",
+   "m": 0.30000000000000004,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.47,
+  "state": {
+   "key": "consolidate",
+   "label": "Needs consolidation",
+   "m": 0.47,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.6749999999999999,
+  "state": {
+   "key": "training",
+   "label": "In training",
+   "m": 0.6749999999999999,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.97,
+  "state": {
+   "key": "ready",
+   "label": "Ready",
+   "m": 0.97,
+   "checks": {
+    "score": true,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I0",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": true,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.5625,
+  "state": {
+   "key": "training",
+   "label": "In training",
+   "m": 0.5625,
+   "checks": {
+    "score": false,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ },
+ {
+  "ev": [
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I2",
+    "ok": true,
+    "hint": true,
+    "transfer": true
+   },
+   {
+    "item": "I2",
+    "ok": false,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I0",
+    "ok": true,
+    "hint": false,
+    "transfer": true
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   },
+   {
+    "item": "I1",
+    "ok": true,
+    "hint": false,
+    "transfer": false
+   }
+  ],
+  "mastery": 0.875,
+  "state": {
+   "key": "ready",
+   "label": "Ready",
+   "m": 0.875,
+   "checks": {
+    "score": true,
+    "distinct": true,
+    "hintFree": true,
+    "transfer": true
+   }
+  }
+ }
+]

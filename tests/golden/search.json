@@ -1,0 +1,4043 @@
+[
+ {
+  "q": "why does x[1:3] not include the third element",
+  "pref": null,
+  "out": {
+   "query": [
+    "x",
+    "1",
+    "3",
+    "include",
+    "third",
+    "element"
+   ],
+   "abstain": false,
+   "confidence": 0.7831915678755046,
+   "results": [
+    {
+     "id": "PY-L1-S01",
+     "score": 14.449466936337254,
+     "raw": 14.449466936337254,
+     "matched": [
+      "x",
+      "1",
+      "3",
+      "include",
+      "element"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "PY-L3-S05",
+     "score": 7.200927409805255,
+     "raw": 7.200927409805255,
+     "matched": [
+      "1",
+      "3",
+      "element"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "PY-L2-S04",
+     "score": 3.8302745901522655,
+     "raw": 3.8302745901522655,
+     "matched": [
+      "x",
+      "3"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "why does x[1:3] not include the third element",
+  "pref": 1,
+  "out": {
+   "query": [
+    "x",
+    "1",
+    "3",
+    "include",
+    "third",
+    "element"
+   ],
+   "abstain": false,
+   "confidence": 0.7831915678755046,
+   "results": [
+    {
+     "id": "PY-L1-S01",
+     "score": 14.599466936337254,
+     "raw": 14.449466936337254,
+     "matched": [
+      "x",
+      "1",
+      "3",
+      "include",
+      "element"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "PY-L3-S05",
+     "score": 7.200927409805255,
+     "raw": 7.200927409805255,
+     "matched": [
+      "1",
+      "3",
+      "element"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "PY-L2-S04",
+     "score": 3.8302745901522655,
+     "raw": 3.8302745901522655,
+     "matched": [
+      "x",
+      "3"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "why does x[1:3] not include the third element",
+  "pref": 4,
+  "out": {
+   "query": [
+    "x",
+    "1",
+    "3",
+    "include",
+    "third",
+    "element"
+   ],
+   "abstain": false,
+   "confidence": 0.7831915678755046,
+   "results": [
+    {
+     "id": "PY-L1-S01",
+     "score": 14.449466936337254,
+     "raw": 14.449466936337254,
+     "matched": [
+      "x",
+      "1",
+      "3",
+      "include",
+      "element"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "PY-L3-S05",
+     "score": 7.200927409805255,
+     "raw": 7.200927409805255,
+     "matched": [
+      "1",
+      "3",
+      "element"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "PY-L2-S04",
+     "score": 3.8302745901522655,
+     "raw": 3.8302745901522655,
+     "matched": [
+      "x",
+      "3"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "how do I convert a column of strings to numbers",
+  "pref": null,
+  "out": {
+   "query": [
+    "convert",
+    "column",
+    "string",
+    "number"
+   ],
+   "abstain": false,
+   "confidence": 0.7596395297138767,
+   "results": [
+    {
+     "id": "PY-L1-S02",
+     "score": 12.641671549562332,
+     "raw": 12.641671549562332,
+     "matched": [
+      "convert",
+      "string",
+      "number"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "MLW-L2-S04",
+     "score": 5.162447562940471,
+     "raw": 5.162447562940471,
+     "matched": [
+      "column",
+      "number"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "VIZ-L3-S05",
+     "score": 2.416280195742118,
+     "raw": 2.416280195742118,
+     "matched": [
+      "column"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "how do I convert a column of strings to numbers",
+  "pref": 1,
+  "out": {
+   "query": [
+    "convert",
+    "column",
+    "string",
+    "number"
+   ],
+   "abstain": false,
+   "confidence": 0.7596395297138767,
+   "results": [
+    {
+     "id": "PY-L1-S02",
+     "score": 12.791671549562333,
+     "raw": 12.641671549562332,
+     "matched": [
+      "convert",
+      "string",
+      "number"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "MLW-L2-S04",
+     "score": 5.162447562940471,
+     "raw": 5.162447562940471,
+     "matched": [
+      "column",
+      "number"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "VIZ-L3-S05",
+     "score": 2.416280195742118,
+     "raw": 2.416280195742118,
+     "matched": [
+      "column"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "how do I convert a column of strings to numbers",
+  "pref": 4,
+  "out": {
+   "query": [
+    "convert",
+    "column",
+    "string",
+    "number"
+   ],
+   "abstain": false,
+   "confidence": 0.7596395297138767,
+   "results": [
+    {
+     "id": "PY-L1-S02",
+     "score": 12.641671549562332,
+     "raw": 12.641671549562332,
+     "matched": [
+      "convert",
+      "string",
+      "number"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "MLW-L2-S04",
+     "score": 5.162447562940471,
+     "raw": 5.162447562940471,
+     "matched": [
+      "column",
+      "number"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "VIZ-L3-S05",
+     "score": 2.416280195742118,
+     "raw": 2.416280195742118,
+     "matched": [
+      "column"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "I changed a copy of my dataframe and the original changed too",
+  "pref": null,
+  "out": {
+   "query": [
+    "chang",
+    "copy",
+    "alia",
+    "dataframe",
+    "original",
+    "too"
+   ],
+   "abstain": false,
+   "confidence": 0.8133788218796724,
+   "results": [
+    {
+     "id": "PY-L2-S03",
+     "score": 17.433794600851364,
+     "raw": 17.433794600851364,
+     "matched": [
+      "chang",
+      "copy",
+      "alia",
+      "dataframe"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "VIZ-L2-S03",
+     "score": 5.488165142397068,
+     "raw": 5.488165142397068,
+     "matched": [
+      "chang",
+      "too"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "WRG-L1-S01",
+     "score": 4.102330980997492,
+     "raw": 4.102330980997492,
+     "matched": [
+      "dataframe"
+     ],
+     "strongHits": 1
+    }
+   ]
+  }
+ },
+ {
+  "q": "I changed a copy of my dataframe and the original changed too",
+  "pref": 1,
+  "out": {
+   "query": [
+    "chang",
+    "copy",
+    "alia",
+    "dataframe",
+    "original",
+    "too"
+   ],
+   "abstain": false,
+   "confidence": 0.8133788218796724,
+   "results": [
+    {
+     "id": "PY-L2-S03",
+     "score": 17.433794600851364,
+     "raw": 17.433794600851364,
+     "matched": [
+      "chang",
+      "copy",
+      "alia",
+      "dataframe"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "VIZ-L2-S03",
+     "score": 5.488165142397068,
+     "raw": 5.488165142397068,
+     "matched": [
+      "chang",
+      "too"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "WRG-L1-S01",
+     "score": 4.252330980997493,
+     "raw": 4.102330980997492,
+     "matched": [
+      "dataframe"
+     ],
+     "strongHits": 1
+    }
+   ]
+  }
+ },
+ {
+  "q": "I changed a copy of my dataframe and the original changed too",
+  "pref": 4,
+  "out": {
+   "query": [
+    "chang",
+    "copy",
+    "alia",
+    "dataframe",
+    "original",
+    "too"
+   ],
+   "abstain": false,
+   "confidence": 0.8133788218796724,
+   "results": [
+    {
+     "id": "PY-L2-S03",
+     "score": 17.433794600851364,
+     "raw": 17.433794600851364,
+     "matched": [
+      "chang",
+      "copy",
+      "alia",
+      "dataframe"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "VIZ-L2-S03",
+     "score": 5.488165142397068,
+     "raw": 5.488165142397068,
+     "matched": [
+      "chang",
+      "too"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "WRG-L1-S01",
+     "score": 4.102330980997492,
+     "raw": 4.102330980997492,
+     "matched": [
+      "dataframe"
+     ],
+     "strongHits": 1
+    }
+   ]
+  }
+ },
+ {
+  "q": "my function prints the value but returns None",
+  "pref": null,
+  "out": {
+   "query": [
+    "function",
+    "print",
+    "value",
+    "but",
+    "return",
+    "none"
+   ],
+   "abstain": false,
+   "confidence": 0.8622734793027074,
+   "results": [
+    {
+     "id": "PY-L2-S04",
+     "score": 25.043062873791378,
+     "raw": 25.043062873791378,
+     "matched": [
+      "function",
+      "print",
+      "value",
+      "but",
+      "return",
+      "none"
+     ],
+     "strongHits": 4
+    },
+    {
+     "id": "WRG-L2-S03",
+     "score": 5.636554891881463,
+     "raw": 5.636554891881463,
+     "matched": [
+      "but",
+      "none"
+     ],
+     "strongHits": 1
+    },
+    {
+     "id": "VIZ-L2-S02",
+     "score": 4.0494312348530155,
+     "raw": 4.0494312348530155,
+     "matched": [
+      "value",
+      "but"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "my function prints the value but returns None",
+  "pref": 1,
+  "out": {
+   "query": [
+    "function",
+    "print",
+    "value",
+    "but",
+    "return",
+    "none"
+   ],
+   "abstain": false,
+   "confidence": 0.8622734793027074,
+   "results": [
+    {
+     "id": "PY-L2-S04",
+     "score": 25.043062873791378,
+     "raw": 25.043062873791378,
+     "matched": [
+      "function",
+      "print",
+      "value",
+      "but",
+      "return",
+      "none"
+     ],
+     "strongHits": 4
+    },
+    {
+     "id": "WRG-L2-S03",
+     "score": 5.636554891881463,
+     "raw": 5.636554891881463,
+     "matched": [
+      "but",
+      "none"
+     ],
+     "strongHits": 1
+    },
+    {
+     "id": "VIZ-L2-S02",
+     "score": 4.0494312348530155,
+     "raw": 4.0494312348530155,
+     "matched": [
+      "value",
+      "but"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "my function prints the value but returns None",
+  "pref": 4,
+  "out": {
+   "query": [
+    "function",
+    "print",
+    "value",
+    "but",
+    "return",
+    "none"
+   ],
+   "abstain": false,
+   "confidence": 0.8622734793027074,
+   "results": [
+    {
+     "id": "PY-L2-S04",
+     "score": 25.043062873791378,
+     "raw": 25.043062873791378,
+     "matched": [
+      "function",
+      "print",
+      "value",
+      "but",
+      "return",
+      "none"
+     ],
+     "strongHits": 4
+    },
+    {
+     "id": "WRG-L2-S03",
+     "score": 5.636554891881463,
+     "raw": 5.636554891881463,
+     "matched": [
+      "but",
+      "none"
+     ],
+     "strongHits": 1
+    },
+    {
+     "id": "VIZ-L2-S02",
+     "score": 4.0494312348530155,
+     "raw": 4.0494312348530155,
+     "matched": [
+      "value",
+      "but"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "why does multiplying a list by 2 repeat it",
+  "pref": null,
+  "out": {
+   "query": [
+    "multiply",
+    "list",
+    "2",
+    "repeat"
+   ],
+   "abstain": false,
+   "confidence": 0.6559566711519126,
+   "results": [
+    {
+     "id": "PY-L3-S05",
+     "score": 7.626442557083279,
+     "raw": 7.626442557083279,
+     "matched": [
+      "list",
+      "2",
+      "repeat"
+     ],
+     "strongHits": 1
+    },
+    {
+     "id": "PY-L1-S02",
+     "score": 5.523039137150358,
+     "raw": 5.523039137150358,
+     "matched": [
+      "multiply",
+      "2",
+      "repeat"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "PY-L2-S03",
+     "score": 4.776289722815579,
+     "raw": 4.776289722815579,
+     "matched": [
+      "list",
+      "2"
+     ],
+     "strongHits": 1
+    }
+   ]
+  }
+ },
+ {
+  "q": "why does multiplying a list by 2 repeat it",
+  "pref": 1,
+  "out": {
+   "query": [
+    "multiply",
+    "list",
+    "2",
+    "repeat"
+   ],
+   "abstain": false,
+   "confidence": 0.6559566711519126,
+   "results": [
+    {
+     "id": "PY-L3-S05",
+     "score": 7.626442557083279,
+     "raw": 7.626442557083279,
+     "matched": [
+      "list",
+      "2",
+      "repeat"
+     ],
+     "strongHits": 1
+    },
+    {
+     "id": "PY-L1-S02",
+     "score": 5.673039137150359,
+     "raw": 5.523039137150358,
+     "matched": [
+      "multiply",
+      "2",
+      "repeat"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "PY-L2-S03",
+     "score": 4.776289722815579,
+     "raw": 4.776289722815579,
+     "matched": [
+      "list",
+      "2"
+     ],
+     "strongHits": 1
+    }
+   ]
+  }
+ },
+ {
+  "q": "why does multiplying a list by 2 repeat it",
+  "pref": 4,
+  "out": {
+   "query": [
+    "multiply",
+    "list",
+    "2",
+    "repeat"
+   ],
+   "abstain": false,
+   "confidence": 0.6559566711519126,
+   "results": [
+    {
+     "id": "PY-L3-S05",
+     "score": 7.626442557083279,
+     "raw": 7.626442557083279,
+     "matched": [
+      "list",
+      "2",
+      "repeat"
+     ],
+     "strongHits": 1
+    },
+    {
+     "id": "PY-L1-S02",
+     "score": 5.523039137150358,
+     "raw": 5.523039137150358,
+     "matched": [
+      "multiply",
+      "2",
+      "repeat"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "PY-L2-S03",
+     "score": 4.776289722815579,
+     "raw": 4.776289722815579,
+     "matched": [
+      "list",
+      "2"
+     ],
+     "strongHits": 1
+    }
+   ]
+  }
+ },
+ {
+  "q": "how do I filter rows in pandas with two conditions",
+  "pref": null,
+  "out": {
+   "query": [
+    "filter",
+    "rows",
+    "panda",
+    "two",
+    "condition"
+   ],
+   "abstain": false,
+   "confidence": 0.7932158299801845,
+   "results": [
+    {
+     "id": "WRG-L1-S01",
+     "score": 15.343840486516406,
+     "raw": 15.343840486516406,
+     "matched": [
+      "filter",
+      "rows",
+      "panda",
+      "condition"
+     ],
+     "strongHits": 4
+    },
+    {
+     "id": "WRG-L3-S05",
+     "score": 6.91263024129469,
+     "raw": 6.91263024129469,
+     "matched": [
+      "filter",
+      "rows",
+      "panda",
+      "two"
+     ],
+     "strongHits": 1
+    },
+    {
+     "id": "WRG-L2-S02",
+     "score": 4.5706998531904155,
+     "raw": 4.5706998531904155,
+     "matched": [
+      "rows",
+      "panda"
+     ],
+     "strongHits": 1
+    }
+   ]
+  }
+ },
+ {
+  "q": "how do I filter rows in pandas with two conditions",
+  "pref": 1,
+  "out": {
+   "query": [
+    "filter",
+    "rows",
+    "panda",
+    "two",
+    "condition"
+   ],
+   "abstain": false,
+   "confidence": 0.7932158299801845,
+   "results": [
+    {
+     "id": "WRG-L1-S01",
+     "score": 15.493840486516406,
+     "raw": 15.343840486516406,
+     "matched": [
+      "filter",
+      "rows",
+      "panda",
+      "condition"
+     ],
+     "strongHits": 4
+    },
+    {
+     "id": "WRG-L3-S05",
+     "score": 6.91263024129469,
+     "raw": 6.91263024129469,
+     "matched": [
+      "filter",
+      "rows",
+      "panda",
+      "two"
+     ],
+     "strongHits": 1
+    },
+    {
+     "id": "WRG-L2-S02",
+     "score": 4.5706998531904155,
+     "raw": 4.5706998531904155,
+     "matched": [
+      "rows",
+      "panda"
+     ],
+     "strongHits": 1
+    }
+   ]
+  }
+ },
+ {
+  "q": "how do I filter rows in pandas with two conditions",
+  "pref": 4,
+  "out": {
+   "query": [
+    "filter",
+    "rows",
+    "panda",
+    "two",
+    "condition"
+   ],
+   "abstain": false,
+   "confidence": 0.7932158299801845,
+   "results": [
+    {
+     "id": "WRG-L1-S01",
+     "score": 15.343840486516406,
+     "raw": 15.343840486516406,
+     "matched": [
+      "filter",
+      "rows",
+      "panda",
+      "condition"
+     ],
+     "strongHits": 4
+    },
+    {
+     "id": "WRG-L3-S05",
+     "score": 6.91263024129469,
+     "raw": 6.91263024129469,
+     "matched": [
+      "filter",
+      "rows",
+      "panda",
+      "two"
+     ],
+     "strongHits": 1
+    },
+    {
+     "id": "WRG-L2-S02",
+     "score": 4.5706998531904155,
+     "raw": 4.5706998531904155,
+     "matched": [
+      "rows",
+      "panda"
+     ],
+     "strongHits": 1
+    }
+   ]
+  }
+ },
+ {
+  "q": "truth value of a Series is ambiguous error",
+  "pref": null,
+  "out": {
+   "query": [
+    "truth",
+    "value",
+    "seri",
+    "ambiguou",
+    "error"
+   ],
+   "abstain": false,
+   "confidence": 0.794495653688498,
+   "results": [
+    {
+     "id": "WRG-L1-S01",
+     "score": 15.46430852580037,
+     "raw": 15.46430852580037,
+     "matched": [
+      "truth",
+      "value",
+      "seri",
+      "ambiguou"
+     ],
+     "strongHits": 4
+    },
+    {
+     "id": "PY-L2-S04",
+     "score": 3.6355911667931724,
+     "raw": 3.6355911667931724,
+     "matched": [
+      "value"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "PY-L3-S05",
+     "score": 3.090036737517953,
+     "raw": 3.090036737517953,
+     "matched": [
+      "seri"
+     ],
+     "strongHits": 1
+    }
+   ]
+  }
+ },
+ {
+  "q": "truth value of a Series is ambiguous error",
+  "pref": 1,
+  "out": {
+   "query": [
+    "truth",
+    "value",
+    "seri",
+    "ambiguou",
+    "error"
+   ],
+   "abstain": false,
+   "confidence": 0.794495653688498,
+   "results": [
+    {
+     "id": "WRG-L1-S01",
+     "score": 15.61430852580037,
+     "raw": 15.46430852580037,
+     "matched": [
+      "truth",
+      "value",
+      "seri",
+      "ambiguou"
+     ],
+     "strongHits": 4
+    },
+    {
+     "id": "PY-L2-S04",
+     "score": 3.6355911667931724,
+     "raw": 3.6355911667931724,
+     "matched": [
+      "value"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "PY-L3-S05",
+     "score": 3.090036737517953,
+     "raw": 3.090036737517953,
+     "matched": [
+      "seri"
+     ],
+     "strongHits": 1
+    }
+   ]
+  }
+ },
+ {
+  "q": "truth value of a Series is ambiguous error",
+  "pref": 4,
+  "out": {
+   "query": [
+    "truth",
+    "value",
+    "seri",
+    "ambiguou",
+    "error"
+   ],
+   "abstain": false,
+   "confidence": 0.794495653688498,
+   "results": [
+    {
+     "id": "WRG-L1-S01",
+     "score": 15.46430852580037,
+     "raw": 15.46430852580037,
+     "matched": [
+      "truth",
+      "value",
+      "seri",
+      "ambiguou"
+     ],
+     "strongHits": 4
+    },
+    {
+     "id": "PY-L2-S04",
+     "score": 3.6355911667931724,
+     "raw": 3.6355911667931724,
+     "matched": [
+      "value"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "PY-L3-S05",
+     "score": 3.090036737517953,
+     "raw": 3.090036737517953,
+     "matched": [
+      "seri"
+     ],
+     "strongHits": 1
+    }
+   ]
+  }
+ },
+ {
+  "q": "how does groupby mean work in pandas",
+  "pref": null,
+  "out": {
+   "query": [
+    "groupby",
+    "group",
+    "work",
+    "panda"
+   ],
+   "abstain": false,
+   "confidence": 0.7609119640109079,
+   "results": [
+    {
+     "id": "WRG-L2-S02",
+     "score": 12.730239066343291,
+     "raw": 12.730239066343291,
+     "matched": [
+      "groupby",
+      "group",
+      "panda"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "WRG-L1-S01",
+     "score": 4.0928567248936325,
+     "raw": 4.0928567248936325,
+     "matched": [
+      "work",
+      "panda"
+     ],
+     "strongHits": 1
+    },
+    {
+     "id": "PY-L3-S05",
+     "score": 3.0604774216878763,
+     "raw": 3.0604774216878763,
+     "matched": [
+      "work",
+      "panda"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "how does groupby mean work in pandas",
+  "pref": 1,
+  "out": {
+   "query": [
+    "groupby",
+    "group",
+    "work",
+    "panda"
+   ],
+   "abstain": false,
+   "confidence": 0.7609119640109079,
+   "results": [
+    {
+     "id": "WRG-L2-S02",
+     "score": 12.730239066343291,
+     "raw": 12.730239066343291,
+     "matched": [
+      "groupby",
+      "group",
+      "panda"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "WRG-L1-S01",
+     "score": 4.242856724893633,
+     "raw": 4.0928567248936325,
+     "matched": [
+      "work",
+      "panda"
+     ],
+     "strongHits": 1
+    },
+    {
+     "id": "PY-L3-S05",
+     "score": 3.0604774216878763,
+     "raw": 3.0604774216878763,
+     "matched": [
+      "work",
+      "panda"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "how does groupby mean work in pandas",
+  "pref": 4,
+  "out": {
+   "query": [
+    "groupby",
+    "group",
+    "work",
+    "panda"
+   ],
+   "abstain": false,
+   "confidence": 0.7609119640109079,
+   "results": [
+    {
+     "id": "WRG-L2-S02",
+     "score": 12.730239066343291,
+     "raw": 12.730239066343291,
+     "matched": [
+      "groupby",
+      "group",
+      "panda"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "WRG-L1-S01",
+     "score": 4.0928567248936325,
+     "raw": 4.0928567248936325,
+     "matched": [
+      "work",
+      "panda"
+     ],
+     "strongHits": 1
+    },
+    {
+     "id": "PY-L3-S05",
+     "score": 3.0604774216878763,
+     "raw": 3.0604774216878763,
+     "matched": [
+      "work",
+      "panda"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "how do I handle NaN values in a column",
+  "pref": null,
+  "out": {
+   "query": [
+    "handle",
+    "nan",
+    "miss",
+    "valu",
+    "column"
+   ],
+   "abstain": false,
+   "confidence": 0.7860334876912415,
+   "results": [
+    {
+     "id": "WRG-L2-S03",
+     "score": 14.694514187472056,
+     "raw": 14.694514187472056,
+     "matched": [
+      "handle",
+      "nan",
+      "miss",
+      "valu"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "WRG-L3-S04",
+     "score": 4.206676711505037,
+     "raw": 4.206676711505037,
+     "matched": [
+      "nan",
+      "miss"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "MLW-L2-S04",
+     "score": 3.7983432547786915,
+     "raw": 3.7983432547786915,
+     "matched": [
+      "column"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "how do I handle NaN values in a column",
+  "pref": 1,
+  "out": {
+   "query": [
+    "handle",
+    "nan",
+    "miss",
+    "valu",
+    "column"
+   ],
+   "abstain": false,
+   "confidence": 0.7860334876912415,
+   "results": [
+    {
+     "id": "WRG-L2-S03",
+     "score": 14.694514187472056,
+     "raw": 14.694514187472056,
+     "matched": [
+      "handle",
+      "nan",
+      "miss",
+      "valu"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "WRG-L3-S04",
+     "score": 4.206676711505037,
+     "raw": 4.206676711505037,
+     "matched": [
+      "nan",
+      "miss"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "MLW-L2-S04",
+     "score": 3.7983432547786915,
+     "raw": 3.7983432547786915,
+     "matched": [
+      "column"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "how do I handle NaN values in a column",
+  "pref": 4,
+  "out": {
+   "query": [
+    "handle",
+    "nan",
+    "miss",
+    "valu",
+    "column"
+   ],
+   "abstain": false,
+   "confidence": 0.7860334876912415,
+   "results": [
+    {
+     "id": "WRG-L2-S03",
+     "score": 14.694514187472056,
+     "raw": 14.694514187472056,
+     "matched": [
+      "handle",
+      "nan",
+      "miss",
+      "valu"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "WRG-L3-S04",
+     "score": 4.206676711505037,
+     "raw": 4.206676711505037,
+     "matched": [
+      "nan",
+      "miss"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "MLW-L2-S04",
+     "score": 3.7983432547786915,
+     "raw": 3.7983432547786915,
+     "matched": [
+      "column"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "why does my merge return more rows than my table",
+  "pref": null,
+  "out": {
+   "query": [
+    "merge",
+    "join",
+    "return",
+    "more",
+    "rows",
+    "table"
+   ],
+   "abstain": false,
+   "confidence": 0.8032288034267793,
+   "results": [
+    {
+     "id": "WRG-L3-S04",
+     "score": 16.328178461381448,
+     "raw": 16.328178461381448,
+     "matched": [
+      "merge",
+      "join",
+      "rows",
+      "table"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "WRG-L2-S02",
+     "score": 4.85464215628584,
+     "raw": 4.85464215628584,
+     "matched": [
+      "return",
+      "rows"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "PY-L2-S04",
+     "score": 3.766192066188808,
+     "raw": 3.766192066188808,
+     "matched": [
+      "return"
+     ],
+     "strongHits": 1
+    }
+   ]
+  }
+ },
+ {
+  "q": "why does my merge return more rows than my table",
+  "pref": 1,
+  "out": {
+   "query": [
+    "merge",
+    "join",
+    "return",
+    "more",
+    "rows",
+    "table"
+   ],
+   "abstain": false,
+   "confidence": 0.8032288034267793,
+   "results": [
+    {
+     "id": "WRG-L3-S04",
+     "score": 16.328178461381448,
+     "raw": 16.328178461381448,
+     "matched": [
+      "merge",
+      "join",
+      "rows",
+      "table"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "WRG-L2-S02",
+     "score": 4.85464215628584,
+     "raw": 4.85464215628584,
+     "matched": [
+      "return",
+      "rows"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "PY-L2-S04",
+     "score": 3.766192066188808,
+     "raw": 3.766192066188808,
+     "matched": [
+      "return"
+     ],
+     "strongHits": 1
+    }
+   ]
+  }
+ },
+ {
+  "q": "why does my merge return more rows than my table",
+  "pref": 4,
+  "out": {
+   "query": [
+    "merge",
+    "join",
+    "return",
+    "more",
+    "rows",
+    "table"
+   ],
+   "abstain": false,
+   "confidence": 0.8032288034267793,
+   "results": [
+    {
+     "id": "WRG-L3-S04",
+     "score": 16.328178461381448,
+     "raw": 16.328178461381448,
+     "matched": [
+      "merge",
+      "join",
+      "rows",
+      "table"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "WRG-L2-S02",
+     "score": 4.85464215628584,
+     "raw": 4.85464215628584,
+     "matched": [
+      "return",
+      "rows"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "PY-L2-S04",
+     "score": 3.766192066188808,
+     "raw": 3.766192066188808,
+     "matched": [
+      "return"
+     ],
+     "strongHits": 1
+    }
+   ]
+  }
+ },
+ {
+  "q": "difference between loc and iloc",
+  "pref": null,
+  "out": {
+   "query": [
+    "difference",
+    "between",
+    "loc",
+    "iloc"
+   ],
+   "abstain": false,
+   "confidence": 0.7458021641841519,
+   "results": [
+    {
+     "id": "WRG-L3-S05",
+     "score": 11.735775197149092,
+     "raw": 11.735775197149092,
+     "matched": [
+      "loc",
+      "iloc"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "MLW-L2-S04",
+     "score": 2.30432113022753,
+     "raw": 2.30432113022753,
+     "matched": [
+      "between"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "VIZ-L1-S01",
+     "score": 2.294655353674562,
+     "raw": 2.294655353674562,
+     "matched": [
+      "between"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "difference between loc and iloc",
+  "pref": 1,
+  "out": {
+   "query": [
+    "difference",
+    "between",
+    "loc",
+    "iloc"
+   ],
+   "abstain": false,
+   "confidence": 0.7458021641841519,
+   "results": [
+    {
+     "id": "WRG-L3-S05",
+     "score": 11.735775197149092,
+     "raw": 11.735775197149092,
+     "matched": [
+      "loc",
+      "iloc"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "VIZ-L1-S01",
+     "score": 2.444655353674562,
+     "raw": 2.294655353674562,
+     "matched": [
+      "between"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "MLW-L2-S04",
+     "score": 2.30432113022753,
+     "raw": 2.30432113022753,
+     "matched": [
+      "between"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "difference between loc and iloc",
+  "pref": 4,
+  "out": {
+   "query": [
+    "difference",
+    "between",
+    "loc",
+    "iloc"
+   ],
+   "abstain": false,
+   "confidence": 0.7458021641841519,
+   "results": [
+    {
+     "id": "WRG-L3-S05",
+     "score": 11.735775197149092,
+     "raw": 11.735775197149092,
+     "matched": [
+      "loc",
+      "iloc"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "MLW-L2-S04",
+     "score": 2.30432113022753,
+     "raw": 2.30432113022753,
+     "matched": [
+      "between"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "VIZ-L1-S01",
+     "score": 2.294655353674562,
+     "raw": 2.294655353674562,
+     "matched": [
+      "between"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "which chart should I use to show a trend over time",
+  "pref": null,
+  "out": {
+   "query": [
+    "chart",
+    "show",
+    "trend",
+    "over",
+    "time"
+   ],
+   "abstain": false,
+   "confidence": 0.6968305331535001,
+   "results": [
+    {
+     "id": "VIZ-L1-S01",
+     "score": 9.193940806793947,
+     "raw": 9.193940806793947,
+     "matched": [
+      "chart",
+      "over",
+      "time"
+     ],
+     "strongHits": 1
+    },
+    {
+     "id": "VIZ-L2-S03",
+     "score": 5.488165142397068,
+     "raw": 5.488165142397068,
+     "matched": [
+      "chart",
+      "show"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "VIZ-L2-S02",
+     "score": 3.7491670193253146,
+     "raw": 3.7491670193253146,
+     "matched": [
+      "chart"
+     ],
+     "strongHits": 1
+    }
+   ]
+  }
+ },
+ {
+  "q": "which chart should I use to show a trend over time",
+  "pref": 1,
+  "out": {
+   "query": [
+    "chart",
+    "show",
+    "trend",
+    "over",
+    "time"
+   ],
+   "abstain": false,
+   "confidence": 0.6968305331535001,
+   "results": [
+    {
+     "id": "VIZ-L1-S01",
+     "score": 9.343940806793947,
+     "raw": 9.193940806793947,
+     "matched": [
+      "chart",
+      "over",
+      "time"
+     ],
+     "strongHits": 1
+    },
+    {
+     "id": "VIZ-L2-S03",
+     "score": 5.488165142397068,
+     "raw": 5.488165142397068,
+     "matched": [
+      "chart",
+      "show"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "VIZ-L2-S02",
+     "score": 3.7491670193253146,
+     "raw": 3.7491670193253146,
+     "matched": [
+      "chart"
+     ],
+     "strongHits": 1
+    }
+   ]
+  }
+ },
+ {
+  "q": "which chart should I use to show a trend over time",
+  "pref": 4,
+  "out": {
+   "query": [
+    "chart",
+    "show",
+    "trend",
+    "over",
+    "time"
+   ],
+   "abstain": false,
+   "confidence": 0.6968305331535001,
+   "results": [
+    {
+     "id": "VIZ-L1-S01",
+     "score": 9.193940806793947,
+     "raw": 9.193940806793947,
+     "matched": [
+      "chart",
+      "over",
+      "time"
+     ],
+     "strongHits": 1
+    },
+    {
+     "id": "VIZ-L2-S03",
+     "score": 5.488165142397068,
+     "raw": 5.488165142397068,
+     "matched": [
+      "chart",
+      "show"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "VIZ-L2-S02",
+     "score": 3.7491670193253146,
+     "raw": 3.7491670193253146,
+     "matched": [
+      "chart"
+     ],
+     "strongHits": 1
+    }
+   ]
+  }
+ },
+ {
+  "q": "why should a bar chart axis start at zero",
+  "pref": null,
+  "out": {
+   "query": [
+    "bar",
+    "chart",
+    "axis",
+    "start",
+    "zero"
+   ],
+   "abstain": false,
+   "confidence": 0.8283385348683976,
+   "results": [
+    {
+     "id": "VIZ-L2-S02",
+     "score": 19.301676919356616,
+     "raw": 19.301676919356616,
+     "matched": [
+      "bar",
+      "chart",
+      "axis",
+      "start",
+      "zero"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "VIZ-L1-S01",
+     "score": 10.109263361811758,
+     "raw": 10.109263361811758,
+     "matched": [
+      "bar",
+      "chart",
+      "start"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "VIZ-L2-S03",
+     "score": 4.175097342614084,
+     "raw": 4.175097342614084,
+     "matched": [
+      "bar",
+      "chart"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "why should a bar chart axis start at zero",
+  "pref": 1,
+  "out": {
+   "query": [
+    "bar",
+    "chart",
+    "axis",
+    "start",
+    "zero"
+   ],
+   "abstain": false,
+   "confidence": 0.8283385348683976,
+   "results": [
+    {
+     "id": "VIZ-L2-S02",
+     "score": 19.301676919356616,
+     "raw": 19.301676919356616,
+     "matched": [
+      "bar",
+      "chart",
+      "axis",
+      "start",
+      "zero"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "VIZ-L1-S01",
+     "score": 10.259263361811758,
+     "raw": 10.109263361811758,
+     "matched": [
+      "bar",
+      "chart",
+      "start"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "VIZ-L2-S03",
+     "score": 4.175097342614084,
+     "raw": 4.175097342614084,
+     "matched": [
+      "bar",
+      "chart"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "why should a bar chart axis start at zero",
+  "pref": 4,
+  "out": {
+   "query": [
+    "bar",
+    "chart",
+    "axis",
+    "start",
+    "zero"
+   ],
+   "abstain": false,
+   "confidence": 0.8283385348683976,
+   "results": [
+    {
+     "id": "VIZ-L2-S02",
+     "score": 19.301676919356616,
+     "raw": 19.301676919356616,
+     "matched": [
+      "bar",
+      "chart",
+      "axis",
+      "start",
+      "zero"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "VIZ-L1-S01",
+     "score": 10.109263361811758,
+     "raw": 10.109263361811758,
+     "matched": [
+      "bar",
+      "chart",
+      "start"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "VIZ-L2-S03",
+     "score": 4.175097342614084,
+     "raw": 4.175097342614084,
+     "matched": [
+      "bar",
+      "chart"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "how many bins should my histogram have",
+  "pref": null,
+  "out": {
+   "query": [
+    "bins",
+    "bin",
+    "histogram",
+    "have"
+   ],
+   "abstain": false,
+   "confidence": 0.8047625858525946,
+   "results": [
+    {
+     "id": "VIZ-L2-S03",
+     "score": 16.48787635027771,
+     "raw": 16.48787635027771,
+     "matched": [
+      "bins",
+      "bin",
+      "histogram"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "VIZ-L1-S01",
+     "score": 4.125534210528021,
+     "raw": 4.125534210528021,
+     "matched": [
+      "histogram"
+     ],
+     "strongHits": 1
+    }
+   ]
+  }
+ },
+ {
+  "q": "how many bins should my histogram have",
+  "pref": 1,
+  "out": {
+   "query": [
+    "bins",
+    "bin",
+    "histogram",
+    "have"
+   ],
+   "abstain": false,
+   "confidence": 0.8047625858525946,
+   "results": [
+    {
+     "id": "VIZ-L2-S03",
+     "score": 16.48787635027771,
+     "raw": 16.48787635027771,
+     "matched": [
+      "bins",
+      "bin",
+      "histogram"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "VIZ-L1-S01",
+     "score": 4.275534210528021,
+     "raw": 4.125534210528021,
+     "matched": [
+      "histogram"
+     ],
+     "strongHits": 1
+    }
+   ]
+  }
+ },
+ {
+  "q": "how many bins should my histogram have",
+  "pref": 4,
+  "out": {
+   "query": [
+    "bins",
+    "bin",
+    "histogram",
+    "have"
+   ],
+   "abstain": false,
+   "confidence": 0.8047625858525946,
+   "results": [
+    {
+     "id": "VIZ-L2-S03",
+     "score": 16.48787635027771,
+     "raw": 16.48787635027771,
+     "matched": [
+      "bins",
+      "bin",
+      "histogram"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "VIZ-L1-S01",
+     "score": 4.125534210528021,
+     "raw": 4.125534210528021,
+     "matched": [
+      "histogram"
+     ],
+     "strongHits": 1
+    }
+   ]
+  }
+ },
+ {
+  "q": "my scatter plot of a million points is a blob",
+  "pref": null,
+  "out": {
+   "query": [
+    "scatter",
+    "plot",
+    "million",
+    "point",
+    "blob"
+   ],
+   "abstain": false,
+   "confidence": 0.8113840783910716,
+   "results": [
+    {
+     "id": "VIZ-L3-S04",
+     "score": 17.207117436742703,
+     "raw": 17.207117436742703,
+     "matched": [
+      "scatter",
+      "plot",
+      "million",
+      "point",
+      "blob"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "VIZ-L1-S01",
+     "score": 7.389172204858527,
+     "raw": 7.389172204858527,
+     "matched": [
+      "scatter",
+      "plot"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "VIZ-L2-S02",
+     "score": 3.73060659828454,
+     "raw": 3.73060659828454,
+     "matched": [
+      "plot",
+      "point"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "my scatter plot of a million points is a blob",
+  "pref": 1,
+  "out": {
+   "query": [
+    "scatter",
+    "plot",
+    "million",
+    "point",
+    "blob"
+   ],
+   "abstain": false,
+   "confidence": 0.8113840783910716,
+   "results": [
+    {
+     "id": "VIZ-L3-S04",
+     "score": 17.207117436742703,
+     "raw": 17.207117436742703,
+     "matched": [
+      "scatter",
+      "plot",
+      "million",
+      "point",
+      "blob"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "VIZ-L1-S01",
+     "score": 7.539172204858527,
+     "raw": 7.389172204858527,
+     "matched": [
+      "scatter",
+      "plot"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "VIZ-L2-S02",
+     "score": 3.73060659828454,
+     "raw": 3.73060659828454,
+     "matched": [
+      "plot",
+      "point"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "my scatter plot of a million points is a blob",
+  "pref": 4,
+  "out": {
+   "query": [
+    "scatter",
+    "plot",
+    "million",
+    "point",
+    "blob"
+   ],
+   "abstain": false,
+   "confidence": 0.8113840783910716,
+   "results": [
+    {
+     "id": "VIZ-L3-S04",
+     "score": 17.207117436742703,
+     "raw": 17.207117436742703,
+     "matched": [
+      "scatter",
+      "plot",
+      "million",
+      "point",
+      "blob"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "VIZ-L1-S01",
+     "score": 7.389172204858527,
+     "raw": 7.389172204858527,
+     "matched": [
+      "scatter",
+      "plot"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "VIZ-L2-S02",
+     "score": 3.73060659828454,
+     "raw": 3.73060659828454,
+     "matched": [
+      "plot",
+      "point"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "how do I use plt.subplots with a grid of axes",
+  "pref": null,
+  "out": {
+   "query": [
+    "plt",
+    "matplotlib",
+    "subplot",
+    "grid",
+    "axes",
+    "axis"
+   ],
+   "abstain": false,
+   "confidence": 0.8701232615810942,
+   "results": [
+    {
+     "id": "VIZ-L3-S05",
+     "score": 26.798432796320746,
+     "raw": 26.798432796320746,
+     "matched": [
+      "plt",
+      "matplotlib",
+      "subplot",
+      "grid",
+      "axes"
+     ],
+     "strongHits": 5
+    },
+    {
+     "id": "VIZ-L2-S02",
+     "score": 9.508737170648587,
+     "raw": 9.508737170648587,
+     "matched": [
+      "axes",
+      "axis"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "VIZ-L3-S04",
+     "score": 3.4652396726098957,
+     "raw": 3.4652396726098957,
+     "matched": [
+      "plt"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "how do I use plt.subplots with a grid of axes",
+  "pref": 1,
+  "out": {
+   "query": [
+    "plt",
+    "matplotlib",
+    "subplot",
+    "grid",
+    "axes",
+    "axis"
+   ],
+   "abstain": false,
+   "confidence": 0.8701232615810942,
+   "results": [
+    {
+     "id": "VIZ-L3-S05",
+     "score": 26.798432796320746,
+     "raw": 26.798432796320746,
+     "matched": [
+      "plt",
+      "matplotlib",
+      "subplot",
+      "grid",
+      "axes"
+     ],
+     "strongHits": 5
+    },
+    {
+     "id": "VIZ-L2-S02",
+     "score": 9.508737170648587,
+     "raw": 9.508737170648587,
+     "matched": [
+      "axes",
+      "axis"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "VIZ-L3-S04",
+     "score": 3.4652396726098957,
+     "raw": 3.4652396726098957,
+     "matched": [
+      "plt"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "how do I use plt.subplots with a grid of axes",
+  "pref": 4,
+  "out": {
+   "query": [
+    "plt",
+    "matplotlib",
+    "subplot",
+    "grid",
+    "axes",
+    "axis"
+   ],
+   "abstain": false,
+   "confidence": 0.8701232615810942,
+   "results": [
+    {
+     "id": "VIZ-L3-S05",
+     "score": 26.798432796320746,
+     "raw": 26.798432796320746,
+     "matched": [
+      "plt",
+      "matplotlib",
+      "subplot",
+      "grid",
+      "axes"
+     ],
+     "strongHits": 5
+    },
+    {
+     "id": "VIZ-L2-S02",
+     "score": 9.508737170648587,
+     "raw": 9.508737170648587,
+     "matched": [
+      "axes",
+      "axis"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "VIZ-L3-S04",
+     "score": 3.4652396726098957,
+     "raw": 3.4652396726098957,
+     "matched": [
+      "plt"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "why do we need a separate test set",
+  "pref": null,
+  "out": {
+   "query": [
+    "need",
+    "separate",
+    "test",
+    "set"
+   ],
+   "abstain": false,
+   "confidence": 0.6488672213364118,
+   "results": [
+    {
+     "id": "MLW-L2-S01",
+     "score": 7.391702065594689,
+     "raw": 7.391702065594689,
+     "matched": [
+      "test",
+      "set"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "MLW-L3-S02",
+     "score": 6.402431337161133,
+     "raw": 6.402431337161133,
+     "matched": [
+      "test",
+      "set"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "EVL-L2-S01",
+     "score": 3.442862330831785,
+     "raw": 3.442862330831785,
+     "matched": [
+      "test"
+     ],
+     "strongHits": 1
+    }
+   ]
+  }
+ },
+ {
+  "q": "why do we need a separate test set",
+  "pref": 1,
+  "out": {
+   "query": [
+    "need",
+    "separate",
+    "test",
+    "set"
+   ],
+   "abstain": false,
+   "confidence": 0.6488672213364118,
+   "results": [
+    {
+     "id": "MLW-L2-S01",
+     "score": 7.391702065594689,
+     "raw": 7.391702065594689,
+     "matched": [
+      "test",
+      "set"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "MLW-L3-S02",
+     "score": 6.402431337161133,
+     "raw": 6.402431337161133,
+     "matched": [
+      "test",
+      "set"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "EVL-L2-S01",
+     "score": 3.442862330831785,
+     "raw": 3.442862330831785,
+     "matched": [
+      "test"
+     ],
+     "strongHits": 1
+    }
+   ]
+  }
+ },
+ {
+  "q": "why do we need a separate test set",
+  "pref": 4,
+  "out": {
+   "query": [
+    "need",
+    "separate",
+    "test",
+    "set"
+   ],
+   "abstain": false,
+   "confidence": 0.6488672213364118,
+   "results": [
+    {
+     "id": "MLW-L2-S01",
+     "score": 7.391702065594689,
+     "raw": 7.391702065594689,
+     "matched": [
+      "test",
+      "set"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "MLW-L3-S02",
+     "score": 6.402431337161133,
+     "raw": 6.402431337161133,
+     "matched": [
+      "test",
+      "set"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "EVL-L2-S01",
+     "score": 3.442862330831785,
+     "raw": 3.442862330831785,
+     "matched": [
+      "test"
+     ],
+     "strongHits": 1
+    }
+   ]
+  }
+ },
+ {
+  "q": "should I fit the scaler before or after train test split",
+  "pref": null,
+  "out": {
+   "query": [
+    "fit",
+    "scaler",
+    "before",
+    "after",
+    "train",
+    "test",
+    "split"
+   ],
+   "abstain": false,
+   "confidence": 0.8466807628559138,
+   "results": [
+    {
+     "id": "MLW-L3-S02",
+     "score": 22.089354959683785,
+     "raw": 22.089354959683785,
+     "matched": [
+      "fit",
+      "scaler",
+      "before",
+      "after",
+      "train",
+      "test",
+      "split"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "MLW-L2-S01",
+     "score": 14.060274692868303,
+     "raw": 14.060274692868303,
+     "matched": [
+      "fit",
+      "before",
+      "train",
+      "test",
+      "split"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "MLW-L3-S03",
+     "score": 7.606636074511648,
+     "raw": 7.606636074511648,
+     "matched": [
+      "train",
+      "test",
+      "split"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "should I fit the scaler before or after train test split",
+  "pref": 1,
+  "out": {
+   "query": [
+    "fit",
+    "scaler",
+    "before",
+    "after",
+    "train",
+    "test",
+    "split"
+   ],
+   "abstain": false,
+   "confidence": 0.8466807628559138,
+   "results": [
+    {
+     "id": "MLW-L3-S02",
+     "score": 22.089354959683785,
+     "raw": 22.089354959683785,
+     "matched": [
+      "fit",
+      "scaler",
+      "before",
+      "after",
+      "train",
+      "test",
+      "split"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "MLW-L2-S01",
+     "score": 14.060274692868303,
+     "raw": 14.060274692868303,
+     "matched": [
+      "fit",
+      "before",
+      "train",
+      "test",
+      "split"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "MLW-L3-S03",
+     "score": 7.606636074511648,
+     "raw": 7.606636074511648,
+     "matched": [
+      "train",
+      "test",
+      "split"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "should I fit the scaler before or after train test split",
+  "pref": 4,
+  "out": {
+   "query": [
+    "fit",
+    "scaler",
+    "before",
+    "after",
+    "train",
+    "test",
+    "split"
+   ],
+   "abstain": false,
+   "confidence": 0.8466807628559138,
+   "results": [
+    {
+     "id": "MLW-L3-S02",
+     "score": 22.089354959683785,
+     "raw": 22.089354959683785,
+     "matched": [
+      "fit",
+      "scaler",
+      "before",
+      "after",
+      "train",
+      "test",
+      "split"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "MLW-L2-S01",
+     "score": 14.060274692868303,
+     "raw": 14.060274692868303,
+     "matched": [
+      "fit",
+      "before",
+      "train",
+      "test",
+      "split"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "MLW-L3-S03",
+     "score": 7.606636074511648,
+     "raw": 7.606636074511648,
+     "matched": [
+      "train",
+      "test",
+      "split"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "what is k-fold cross-validation",
+  "pref": null,
+  "out": {
+   "query": [
+    "k-fold",
+    "cross-validation"
+   ],
+   "abstain": false,
+   "confidence": 0.7388997580060074,
+   "results": [
+    {
+     "id": "MLW-L3-S03",
+     "score": 11.319786643828664,
+     "raw": 11.319786643828664,
+     "matched": [
+      "k-fold",
+      "cross-validation"
+     ],
+     "strongHits": 2
+    }
+   ]
+  }
+ },
+ {
+  "q": "what is k-fold cross-validation",
+  "pref": 1,
+  "out": {
+   "query": [
+    "k-fold",
+    "cross-validation"
+   ],
+   "abstain": false,
+   "confidence": 0.7388997580060074,
+   "results": [
+    {
+     "id": "MLW-L3-S03",
+     "score": 11.319786643828664,
+     "raw": 11.319786643828664,
+     "matched": [
+      "k-fold",
+      "cross-validation"
+     ],
+     "strongHits": 2
+    }
+   ]
+  }
+ },
+ {
+  "q": "what is k-fold cross-validation",
+  "pref": 4,
+  "out": {
+   "query": [
+    "k-fold",
+    "cross-validation"
+   ],
+   "abstain": false,
+   "confidence": 0.7388997580060074,
+   "results": [
+    {
+     "id": "MLW-L3-S03",
+     "score": 11.319786643828664,
+     "raw": 11.319786643828664,
+     "matched": [
+      "k-fold",
+      "cross-validation"
+     ],
+     "strongHits": 2
+    }
+   ]
+  }
+ },
+ {
+  "q": "how do I one-hot encode a categorical column",
+  "pref": null,
+  "out": {
+   "query": [
+    "one-hot",
+    "encode",
+    "categorical",
+    "column"
+   ],
+   "abstain": false,
+   "confidence": 0.7853677805106231,
+   "results": [
+    {
+     "id": "MLW-L2-S04",
+     "score": 14.63653094356589,
+     "raw": 14.63653094356589,
+     "matched": [
+      "one-hot",
+      "categorical",
+      "column"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "VIZ-L3-S05",
+     "score": 2.416280195742118,
+     "raw": 2.416280195742118,
+     "matched": [
+      "column"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "how do I one-hot encode a categorical column",
+  "pref": 1,
+  "out": {
+   "query": [
+    "one-hot",
+    "encode",
+    "categorical",
+    "column"
+   ],
+   "abstain": false,
+   "confidence": 0.7853677805106231,
+   "results": [
+    {
+     "id": "MLW-L2-S04",
+     "score": 14.63653094356589,
+     "raw": 14.63653094356589,
+     "matched": [
+      "one-hot",
+      "categorical",
+      "column"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "VIZ-L3-S05",
+     "score": 2.416280195742118,
+     "raw": 2.416280195742118,
+     "matched": [
+      "column"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "how do I one-hot encode a categorical column",
+  "pref": 4,
+  "out": {
+   "query": [
+    "one-hot",
+    "encode",
+    "categorical",
+    "column"
+   ],
+   "abstain": false,
+   "confidence": 0.7853677805106231,
+   "results": [
+    {
+     "id": "MLW-L2-S04",
+     "score": 14.63653094356589,
+     "raw": 14.63653094356589,
+     "matched": [
+      "one-hot",
+      "categorical",
+      "column"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "VIZ-L3-S05",
+     "score": 2.416280195742118,
+     "raw": 2.416280195742118,
+     "matched": [
+      "column"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "does a decision tree need feature scaling",
+  "pref": null,
+  "out": {
+   "query": [
+    "decision",
+    "tree",
+    "need",
+    "feature",
+    "scal"
+   ],
+   "abstain": false,
+   "confidence": 0.7358746203910655,
+   "results": [
+    {
+     "id": "MLW-L3-S05",
+     "score": 11.144322767930985,
+     "raw": 11.144322767930985,
+     "matched": [
+      "need",
+      "feature",
+      "scal"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "MLW-L2-S04",
+     "score": 8.032799554140912,
+     "raw": 8.032799554140912,
+     "matched": [
+      "tree",
+      "need",
+      "feature"
+     ],
+     "strongHits": 1
+    },
+    {
+     "id": "EVL-L4-S05",
+     "score": 3.934509163714334,
+     "raw": 3.934509163714334,
+     "matched": [
+      "decision"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "does a decision tree need feature scaling",
+  "pref": 1,
+  "out": {
+   "query": [
+    "decision",
+    "tree",
+    "need",
+    "feature",
+    "scal"
+   ],
+   "abstain": false,
+   "confidence": 0.7358746203910655,
+   "results": [
+    {
+     "id": "MLW-L3-S05",
+     "score": 11.144322767930985,
+     "raw": 11.144322767930985,
+     "matched": [
+      "need",
+      "feature",
+      "scal"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "MLW-L2-S04",
+     "score": 8.032799554140912,
+     "raw": 8.032799554140912,
+     "matched": [
+      "tree",
+      "need",
+      "feature"
+     ],
+     "strongHits": 1
+    },
+    {
+     "id": "EVL-L4-S05",
+     "score": 3.934509163714334,
+     "raw": 3.934509163714334,
+     "matched": [
+      "decision"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "does a decision tree need feature scaling",
+  "pref": 4,
+  "out": {
+   "query": [
+    "decision",
+    "tree",
+    "need",
+    "feature",
+    "scal"
+   ],
+   "abstain": false,
+   "confidence": 0.7358746203910655,
+   "results": [
+    {
+     "id": "MLW-L3-S05",
+     "score": 11.144322767930985,
+     "raw": 11.144322767930985,
+     "matched": [
+      "need",
+      "feature",
+      "scal"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "MLW-L2-S04",
+     "score": 8.032799554140912,
+     "raw": 8.032799554140912,
+     "matched": [
+      "tree",
+      "need",
+      "feature"
+     ],
+     "strongHits": 1
+    },
+    {
+     "id": "EVL-L4-S05",
+     "score": 4.084509163714334,
+     "raw": 3.934509163714334,
+     "matched": [
+      "decision"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "my model has 100% training accuracy but 70% test accuracy",
+  "pref": null,
+  "out": {
+   "query": [
+    "model",
+    "has",
+    "100",
+    "train",
+    "accuracy",
+    "but",
+    "70",
+    "test"
+   ],
+   "abstain": false,
+   "confidence": 0.8027375065235117,
+   "results": [
+    {
+     "id": "EVL-L2-S01",
+     "score": 16.277549621853275,
+     "raw": 16.277549621853275,
+     "matched": [
+      "model",
+      "train",
+      "accuracy",
+      "but",
+      "70",
+      "test"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "MLW-L2-S01",
+     "score": 11.149340277378919,
+     "raw": 11.149340277378919,
+     "matched": [
+      "model",
+      "has",
+      "train",
+      "test"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "MLW-L3-S03",
+     "score": 6.986068734524874,
+     "raw": 6.986068734524874,
+     "matched": [
+      "model",
+      "train",
+      "test"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "my model has 100% training accuracy but 70% test accuracy",
+  "pref": 1,
+  "out": {
+   "query": [
+    "model",
+    "has",
+    "100",
+    "train",
+    "accuracy",
+    "but",
+    "70",
+    "test"
+   ],
+   "abstain": false,
+   "confidence": 0.8027375065235117,
+   "results": [
+    {
+     "id": "EVL-L2-S01",
+     "score": 16.277549621853275,
+     "raw": 16.277549621853275,
+     "matched": [
+      "model",
+      "train",
+      "accuracy",
+      "but",
+      "70",
+      "test"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "MLW-L2-S01",
+     "score": 11.149340277378919,
+     "raw": 11.149340277378919,
+     "matched": [
+      "model",
+      "has",
+      "train",
+      "test"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "MLW-L3-S03",
+     "score": 6.986068734524874,
+     "raw": 6.986068734524874,
+     "matched": [
+      "model",
+      "train",
+      "test"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "my model has 100% training accuracy but 70% test accuracy",
+  "pref": 4,
+  "out": {
+   "query": [
+    "model",
+    "has",
+    "100",
+    "train",
+    "accuracy",
+    "but",
+    "70",
+    "test"
+   ],
+   "abstain": false,
+   "confidence": 0.8027375065235117,
+   "results": [
+    {
+     "id": "EVL-L2-S01",
+     "score": 16.277549621853275,
+     "raw": 16.277549621853275,
+     "matched": [
+      "model",
+      "train",
+      "accuracy",
+      "but",
+      "70",
+      "test"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "MLW-L2-S01",
+     "score": 11.149340277378919,
+     "raw": 11.149340277378919,
+     "matched": [
+      "model",
+      "has",
+      "train",
+      "test"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "MLW-L3-S03",
+     "score": 6.986068734524874,
+     "raw": 6.986068734524874,
+     "matched": [
+      "model",
+      "train",
+      "test"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "is 99% accuracy good when fraud is rare",
+  "pref": null,
+  "out": {
+   "query": [
+    "99",
+    "accuracy",
+    "good",
+    "fraud",
+    "rare"
+   ],
+   "abstain": false,
+   "confidence": 0.7982826354838654,
+   "results": [
+    {
+     "id": "EVL-L2-S02",
+     "score": 15.829725663900668,
+     "raw": 15.829725663900668,
+     "matched": [
+      "99",
+      "accuracy",
+      "fraud",
+      "rare"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "EVL-L2-S01",
+     "score": 5.290765918567702,
+     "raw": 5.290765918567702,
+     "matched": [
+      "99",
+      "accuracy"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "EVL-L4-S05",
+     "score": 4.7064066634606725,
+     "raw": 4.7064066634606725,
+     "matched": [
+      "accuracy",
+      "fraud"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "is 99% accuracy good when fraud is rare",
+  "pref": 1,
+  "out": {
+   "query": [
+    "99",
+    "accuracy",
+    "good",
+    "fraud",
+    "rare"
+   ],
+   "abstain": false,
+   "confidence": 0.7982826354838654,
+   "results": [
+    {
+     "id": "EVL-L2-S02",
+     "score": 15.829725663900668,
+     "raw": 15.829725663900668,
+     "matched": [
+      "99",
+      "accuracy",
+      "fraud",
+      "rare"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "EVL-L2-S01",
+     "score": 5.290765918567702,
+     "raw": 5.290765918567702,
+     "matched": [
+      "99",
+      "accuracy"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "EVL-L4-S05",
+     "score": 4.7064066634606725,
+     "raw": 4.7064066634606725,
+     "matched": [
+      "accuracy",
+      "fraud"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "is 99% accuracy good when fraud is rare",
+  "pref": 4,
+  "out": {
+   "query": [
+    "99",
+    "accuracy",
+    "good",
+    "fraud",
+    "rare"
+   ],
+   "abstain": false,
+   "confidence": 0.7982826354838654,
+   "results": [
+    {
+     "id": "EVL-L2-S02",
+     "score": 15.829725663900668,
+     "raw": 15.829725663900668,
+     "matched": [
+      "99",
+      "accuracy",
+      "fraud",
+      "rare"
+     ],
+     "strongHits": 3
+    },
+    {
+     "id": "EVL-L2-S01",
+     "score": 5.290765918567702,
+     "raw": 5.290765918567702,
+     "matched": [
+      "99",
+      "accuracy"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "EVL-L4-S05",
+     "score": 4.856406663460673,
+     "raw": 4.7064066634606725,
+     "matched": [
+      "accuracy",
+      "fraud"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "difference between precision and recall",
+  "pref": null,
+  "out": {
+   "query": [
+    "difference",
+    "between",
+    "precision",
+    "recall"
+   ],
+   "abstain": false,
+   "confidence": 0.6938069472452811,
+   "results": [
+    {
+     "id": "EVL-L3-S03",
+     "score": 9.063653678662227,
+     "raw": 9.063653678662227,
+     "matched": [
+      "precision",
+      "recall"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "EVL-L4-S05",
+     "score": 7.6152362816446635,
+     "raw": 7.6152362816446635,
+     "matched": [
+      "precision",
+      "recall"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "MLW-L2-S04",
+     "score": 2.30432113022753,
+     "raw": 2.30432113022753,
+     "matched": [
+      "between"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "difference between precision and recall",
+  "pref": 1,
+  "out": {
+   "query": [
+    "difference",
+    "between",
+    "precision",
+    "recall"
+   ],
+   "abstain": false,
+   "confidence": 0.6938069472452811,
+   "results": [
+    {
+     "id": "EVL-L3-S03",
+     "score": 9.063653678662227,
+     "raw": 9.063653678662227,
+     "matched": [
+      "precision",
+      "recall"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "EVL-L4-S05",
+     "score": 7.6152362816446635,
+     "raw": 7.6152362816446635,
+     "matched": [
+      "precision",
+      "recall"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "VIZ-L1-S01",
+     "score": 2.444655353674562,
+     "raw": 2.294655353674562,
+     "matched": [
+      "between"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "difference between precision and recall",
+  "pref": 4,
+  "out": {
+   "query": [
+    "difference",
+    "between",
+    "precision",
+    "recall"
+   ],
+   "abstain": false,
+   "confidence": 0.6938069472452811,
+   "results": [
+    {
+     "id": "EVL-L3-S03",
+     "score": 9.063653678662227,
+     "raw": 9.063653678662227,
+     "matched": [
+      "precision",
+      "recall"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "EVL-L4-S05",
+     "score": 7.765236281644664,
+     "raw": 7.6152362816446635,
+     "matched": [
+      "precision",
+      "recall"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "MLW-L2-S04",
+     "score": 2.30432113022753,
+     "raw": 2.30432113022753,
+     "matched": [
+      "between"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "how do I compare my model with a dummy baseline",
+  "pref": null,
+  "out": {
+   "query": [
+    "compare",
+    "model",
+    "dummy",
+    "baseline"
+   ],
+   "abstain": false,
+   "confidence": 0.7818979215474754,
+   "results": [
+    {
+     "id": "EVL-L3-S04",
+     "score": 14.340036135284693,
+     "raw": 14.340036135284693,
+     "matched": [
+      "compare",
+      "model",
+      "dummy",
+      "baseline"
+     ],
+     "strongHits": 4
+    },
+    {
+     "id": "EVL-L2-S02",
+     "score": 7.306265125789828,
+     "raw": 7.306265125789828,
+     "matched": [
+      "compare",
+      "model",
+      "baseline"
+     ],
+     "strongHits": 1
+    },
+    {
+     "id": "MLW-L2-S04",
+     "score": 5.611757125633346,
+     "raw": 5.611757125633346,
+     "matched": [
+      "model",
+      "dummy"
+     ],
+     "strongHits": 1
+    }
+   ]
+  }
+ },
+ {
+  "q": "how do I compare my model with a dummy baseline",
+  "pref": 1,
+  "out": {
+   "query": [
+    "compare",
+    "model",
+    "dummy",
+    "baseline"
+   ],
+   "abstain": false,
+   "confidence": 0.7818979215474754,
+   "results": [
+    {
+     "id": "EVL-L3-S04",
+     "score": 14.340036135284693,
+     "raw": 14.340036135284693,
+     "matched": [
+      "compare",
+      "model",
+      "dummy",
+      "baseline"
+     ],
+     "strongHits": 4
+    },
+    {
+     "id": "EVL-L2-S02",
+     "score": 7.306265125789828,
+     "raw": 7.306265125789828,
+     "matched": [
+      "compare",
+      "model",
+      "baseline"
+     ],
+     "strongHits": 1
+    },
+    {
+     "id": "MLW-L2-S04",
+     "score": 5.611757125633346,
+     "raw": 5.611757125633346,
+     "matched": [
+      "model",
+      "dummy"
+     ],
+     "strongHits": 1
+    }
+   ]
+  }
+ },
+ {
+  "q": "how do I compare my model with a dummy baseline",
+  "pref": 4,
+  "out": {
+   "query": [
+    "compare",
+    "model",
+    "dummy",
+    "baseline"
+   ],
+   "abstain": false,
+   "confidence": 0.7818979215474754,
+   "results": [
+    {
+     "id": "EVL-L3-S04",
+     "score": 14.340036135284693,
+     "raw": 14.340036135284693,
+     "matched": [
+      "compare",
+      "model",
+      "dummy",
+      "baseline"
+     ],
+     "strongHits": 4
+    },
+    {
+     "id": "EVL-L2-S02",
+     "score": 7.306265125789828,
+     "raw": 7.306265125789828,
+     "matched": [
+      "compare",
+      "model",
+      "baseline"
+     ],
+     "strongHits": 1
+    },
+    {
+     "id": "MLW-L2-S04",
+     "score": 5.611757125633346,
+     "raw": 5.611757125633346,
+     "matched": [
+      "model",
+      "dummy"
+     ],
+     "strongHits": 1
+    }
+   ]
+  }
+ },
+ {
+  "q": "what does an ROC AUC of 0.5 mean",
+  "pref": null,
+  "out": {
+   "query": [
+    "roc",
+    "auc",
+    "0",
+    "5"
+   ],
+   "abstain": false,
+   "confidence": 0.7948097772814088,
+   "results": [
+    {
+     "id": "EVL-L4-S05",
+     "score": 15.494106234709893,
+     "raw": 15.494106234709893,
+     "matched": [
+      "roc",
+      "auc",
+      "0",
+      "5"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "EVL-L3-S04",
+     "score": 2.502077492532014,
+     "raw": 2.502077492532014,
+     "matched": [
+      "0",
+      "5"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "VIZ-L2-S03",
+     "score": 1.6170329631681015,
+     "raw": 1.6170329631681015,
+     "matched": [
+      "5"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "what does an ROC AUC of 0.5 mean",
+  "pref": 1,
+  "out": {
+   "query": [
+    "roc",
+    "auc",
+    "0",
+    "5"
+   ],
+   "abstain": false,
+   "confidence": 0.7948097772814088,
+   "results": [
+    {
+     "id": "EVL-L4-S05",
+     "score": 15.494106234709893,
+     "raw": 15.494106234709893,
+     "matched": [
+      "roc",
+      "auc",
+      "0",
+      "5"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "EVL-L3-S04",
+     "score": 2.502077492532014,
+     "raw": 2.502077492532014,
+     "matched": [
+      "0",
+      "5"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "VIZ-L2-S03",
+     "score": 1.6170329631681015,
+     "raw": 1.6170329631681015,
+     "matched": [
+      "5"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "what does an ROC AUC of 0.5 mean",
+  "pref": 4,
+  "out": {
+   "query": [
+    "roc",
+    "auc",
+    "0",
+    "5"
+   ],
+   "abstain": false,
+   "confidence": 0.7948097772814088,
+   "results": [
+    {
+     "id": "EVL-L4-S05",
+     "score": 15.644106234709893,
+     "raw": 15.494106234709893,
+     "matched": [
+      "roc",
+      "auc",
+      "0",
+      "5"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "EVL-L3-S04",
+     "score": 2.502077492532014,
+     "raw": 2.502077492532014,
+     "matched": [
+      "0",
+      "5"
+     ],
+     "strongHits": 0
+    },
+    {
+     "id": "VIZ-L2-S03",
+     "score": 1.6170329631681015,
+     "raw": 1.6170329631681015,
+     "matched": [
+      "5"
+     ],
+     "strongHits": 0
+    }
+   ]
+  }
+ },
+ {
+  "q": "how do I repair an interplanetary rocket engine",
+  "pref": null,
+  "out": {
+   "query": [
+    "repair",
+    "interplanetary",
+    "rocket",
+    "engine"
+   ],
+   "abstain": true,
+   "confidence": 0,
+   "results": []
+  }
+ },
+ {
+  "q": "how do I repair an interplanetary rocket engine",
+  "pref": 1,
+  "out": {
+   "query": [
+    "repair",
+    "interplanetary",
+    "rocket",
+    "engine"
+   ],
+   "abstain": true,
+   "confidence": 0,
+   "results": []
+  }
+ },
+ {
+  "q": "how do I repair an interplanetary rocket engine",
+  "pref": 4,
+  "out": {
+   "query": [
+    "repair",
+    "interplanetary",
+    "rocket",
+    "engine"
+   ],
+   "abstain": true,
+   "confidence": 0,
+   "results": []
+  }
+ },
+ {
+  "q": "what is the capital of France",
+  "pref": null,
+  "out": {
+   "query": [
+    "capital",
+    "france"
+   ],
+   "abstain": true,
+   "confidence": 0,
+   "results": []
+  }
+ },
+ {
+  "q": "what is the capital of France",
+  "pref": 1,
+  "out": {
+   "query": [
+    "capital",
+    "france"
+   ],
+   "abstain": true,
+   "confidence": 0,
+   "results": []
+  }
+ },
+ {
+  "q": "what is the capital of France",
+  "pref": 4,
+  "out": {
+   "query": [
+    "capital",
+    "france"
+   ],
+   "abstain": true,
+   "confidence": 0,
+   "results": []
+  }
+ },
+ {
+  "q": "best pizza recipe",
+  "pref": null,
+  "out": {
+   "query": [
+    "best",
+    "pizza",
+    "recipe"
+   ],
+   "abstain": true,
+   "confidence": 0,
+   "results": []
+  }
+ },
+ {
+  "q": "best pizza recipe",
+  "pref": 1,
+  "out": {
+   "query": [
+    "best",
+    "pizza",
+    "recipe"
+   ],
+   "abstain": true,
+   "confidence": 0,
+   "results": []
+  }
+ },
+ {
+  "q": "best pizza recipe",
+  "pref": 4,
+  "out": {
+   "query": [
+    "best",
+    "pizza",
+    "recipe"
+   ],
+   "abstain": true,
+   "confidence": 0,
+   "results": []
+  }
+ },
+ {
+  "q": "p values and R squared",
+  "pref": null,
+  "out": {
+   "query": [
+    "p-value",
+    "r-squar"
+   ],
+   "abstain": true,
+   "confidence": 0,
+   "results": []
+  }
+ },
+ {
+  "q": "p values and R squared",
+  "pref": 1,
+  "out": {
+   "query": [
+    "p-value",
+    "r-squar"
+   ],
+   "abstain": true,
+   "confidence": 0,
+   "results": []
+  }
+ },
+ {
+  "q": "p values and R squared",
+  "pref": 4,
+  "out": {
+   "query": [
+    "p-value",
+    "r-squar"
+   ],
+   "abstain": true,
+   "confidence": 0,
+   "results": []
+  }
+ },
+ {
+  "q": "Z-Scores?",
+  "pref": null,
+  "out": {
+   "query": [
+    "z-score"
+   ],
+   "abstain": true,
+   "confidence": 0,
+   "results": []
+  }
+ },
+ {
+  "q": "Z-Scores?",
+  "pref": 1,
+  "out": {
+   "query": [
+    "z-score"
+   ],
+   "abstain": true,
+   "confidence": 0,
+   "results": []
+  }
+ },
+ {
+  "q": "Z-Scores?",
+  "pref": 4,
+  "out": {
+   "query": [
+    "z-score"
+   ],
+   "abstain": true,
+   "confidence": 0,
+   "results": []
+  }
+ },
+ {
+  "q": "df.merge NaN sklearn",
+  "pref": null,
+  "out": {
+   "query": [
+    "df",
+    "dataframe",
+    "panda",
+    "merge",
+    "join",
+    "nan",
+    "miss",
+    "sklearn",
+    "scikit-learn"
+   ],
+   "abstain": false,
+   "confidence": 0.7803051970190406,
+   "results": [
+    {
+     "id": "WRG-L3-S04",
+     "score": 14.20707611525373,
+     "raw": 14.20707611525373,
+     "matched": [
+      "merge",
+      "join",
+      "nan",
+      "miss"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "WRG-L2-S03",
+     "score": 9.449530132706595,
+     "raw": 9.449530132706595,
+     "matched": [
+      "panda",
+      "nan",
+      "miss"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "WRG-L1-S01",
+     "score": 8.975775840614325,
+     "raw": 8.975775840614325,
+     "matched": [
+      "df",
+      "dataframe",
+      "panda"
+     ],
+     "strongHits": 2
+    }
+   ]
+  }
+ },
+ {
+  "q": "df.merge NaN sklearn",
+  "pref": 1,
+  "out": {
+   "query": [
+    "df",
+    "dataframe",
+    "panda",
+    "merge",
+    "join",
+    "nan",
+    "miss",
+    "sklearn",
+    "scikit-learn"
+   ],
+   "abstain": false,
+   "confidence": 0.7803051970190406,
+   "results": [
+    {
+     "id": "WRG-L3-S04",
+     "score": 14.20707611525373,
+     "raw": 14.20707611525373,
+     "matched": [
+      "merge",
+      "join",
+      "nan",
+      "miss"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "WRG-L2-S03",
+     "score": 9.449530132706595,
+     "raw": 9.449530132706595,
+     "matched": [
+      "panda",
+      "nan",
+      "miss"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "WRG-L1-S01",
+     "score": 9.125775840614326,
+     "raw": 8.975775840614325,
+     "matched": [
+      "df",
+      "dataframe",
+      "panda"
+     ],
+     "strongHits": 2
+    }
+   ]
+  }
+ },
+ {
+  "q": "df.merge NaN sklearn",
+  "pref": 4,
+  "out": {
+   "query": [
+    "df",
+    "dataframe",
+    "panda",
+    "merge",
+    "join",
+    "nan",
+    "miss",
+    "sklearn",
+    "scikit-learn"
+   ],
+   "abstain": false,
+   "confidence": 0.7803051970190406,
+   "results": [
+    {
+     "id": "WRG-L3-S04",
+     "score": 14.20707611525373,
+     "raw": 14.20707611525373,
+     "matched": [
+      "merge",
+      "join",
+      "nan",
+      "miss"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "WRG-L2-S03",
+     "score": 9.449530132706595,
+     "raw": 9.449530132706595,
+     "matched": [
+      "panda",
+      "nan",
+      "miss"
+     ],
+     "strongHits": 2
+    },
+    {
+     "id": "WRG-L1-S01",
+     "score": 8.975775840614325,
+     "raw": 8.975775840614325,
+     "matched": [
+      "df",
+      "dataframe",
+      "panda"
+     ],
+     "strongHits": 2
+    }
+   ]
+  }
+ }
+]

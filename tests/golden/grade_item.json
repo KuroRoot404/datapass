@@ -1,0 +1,2302 @@
+[
+ {
+  "item": "PY-01",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "PY-01",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-SLICE-END"
+  }
+ },
+ {
+  "item": "PY-01",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-INDEX-ONE"
+  }
+ },
+ {
+  "item": "PY-01",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "PY-01",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "PY-02",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "PY-02",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-INDEX-ONE"
+  }
+ },
+ {
+  "item": "PY-02",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-SLICE-END"
+  }
+ },
+ {
+  "item": "PY-02",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "PY-02",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "PY-03",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "PY-03",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-STR-NUM"
+  }
+ },
+ {
+  "item": "PY-03",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-STR-NUM"
+  }
+ },
+ {
+  "item": "PY-03",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "PY-03",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "PY-04",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "PY-04",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-STR-NUM"
+  }
+ },
+ {
+  "item": "PY-04",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-STR-NUM"
+  }
+ },
+ {
+  "item": "PY-04",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "PY-04",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "PY-05",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "PY-05",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-ALIAS-COPY"
+  }
+ },
+ {
+  "item": "PY-05",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-ALIAS-COPY"
+  }
+ },
+ {
+  "item": "PY-05",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "PY-05",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "PY-06",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "PY-06",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-ALIAS-COPY"
+  }
+ },
+ {
+  "item": "PY-06",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-ALIAS-COPY"
+  }
+ },
+ {
+  "item": "PY-06",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "PY-06",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "PY-07",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "PY-07",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-PRINT-RETURN"
+  }
+ },
+ {
+  "item": "PY-07",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-PRINT-RETURN"
+  }
+ },
+ {
+  "item": "PY-07",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "PY-07",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "PY-08",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "PY-08",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-PRINT-RETURN"
+  }
+ },
+ {
+  "item": "PY-08",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-PRINT-RETURN"
+  }
+ },
+ {
+  "item": "PY-08",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "PY-08",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "PY-09",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "PY-09",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-LIST-VECTOR"
+  }
+ },
+ {
+  "item": "PY-09",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-LIST-VECTOR"
+  }
+ },
+ {
+  "item": "PY-09",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "PY-09",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "PY-10",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "PY-10",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-LIST-VECTOR"
+  }
+ },
+ {
+  "item": "PY-10",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-LIST-VECTOR"
+  }
+ },
+ {
+  "item": "PY-10",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "PY-10",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-01",
+  "answer": "1",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-01",
+  "answer": "4",
+  "out": {
+   "ok": false,
+   "mis": "M-MASK-AND"
+  }
+ },
+ {
+  "item": "WRG-01",
+  "answer": "3",
+  "out": {
+   "ok": false,
+   "mis": "M-MASK-AND"
+  }
+ },
+ {
+  "item": "WRG-01",
+  "answer": "abc",
+  "out": {
+   "ok": false,
+   "mis": null,
+   "invalid": true
+  }
+ },
+ {
+  "item": "WRG-01",
+  "answer": "",
+  "out": {
+   "ok": false,
+   "mis": null,
+   "invalid": true
+  }
+ },
+ {
+  "item": "WRG-01",
+  "answer": "1",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-01",
+  "answer": "1%",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-01",
+  "answer": "1.5",
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-01",
+  "answer": " 1x",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-02",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-02",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-MASK-AND"
+  }
+ },
+ {
+  "item": "WRG-02",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-MASK-AND"
+  }
+ },
+ {
+  "item": "WRG-02",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-02",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-03",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-03",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-GROUPBY-AGG"
+  }
+ },
+ {
+  "item": "WRG-03",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-GROUPBY-ROWS"
+  }
+ },
+ {
+  "item": "WRG-03",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-03",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-04",
+  "answer": "3",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-04",
+  "answer": "6",
+  "out": {
+   "ok": false,
+   "mis": "M-GROUPBY-ROWS"
+  }
+ },
+ {
+  "item": "WRG-04",
+  "answer": "abc",
+  "out": {
+   "ok": false,
+   "mis": null,
+   "invalid": true
+  }
+ },
+ {
+  "item": "WRG-04",
+  "answer": "",
+  "out": {
+   "ok": false,
+   "mis": null,
+   "invalid": true
+  }
+ },
+ {
+  "item": "WRG-04",
+  "answer": "3",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-04",
+  "answer": "3%",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-04",
+  "answer": "4.5",
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-04",
+  "answer": " 3x",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-05",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-05",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-NAN-ZERO"
+  }
+ },
+ {
+  "item": "WRG-05",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-NAN-COUNT"
+  }
+ },
+ {
+  "item": "WRG-05",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-05",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-06",
+  "answer": "30",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-06",
+  "answer": "50",
+  "out": {
+   "ok": false,
+   "mis": "M-FILLNA-NEUTRAL"
+  }
+ },
+ {
+  "item": "WRG-06",
+  "answer": "abc",
+  "out": {
+   "ok": false,
+   "mis": null,
+   "invalid": true
+  }
+ },
+ {
+  "item": "WRG-06",
+  "answer": "",
+  "out": {
+   "ok": false,
+   "mis": null,
+   "invalid": true
+  }
+ },
+ {
+  "item": "WRG-06",
+  "answer": "30",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-06",
+  "answer": "30%",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-06",
+  "answer": "45",
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-06",
+  "answer": " 30x",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-07",
+  "answer": "3",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-07",
+  "answer": "2",
+  "out": {
+   "ok": false,
+   "mis": "M-JOIN-ROWS"
+  }
+ },
+ {
+  "item": "WRG-07",
+  "answer": "4",
+  "out": {
+   "ok": false,
+   "mis": "M-JOIN-ROWS"
+  }
+ },
+ {
+  "item": "WRG-07",
+  "answer": "abc",
+  "out": {
+   "ok": false,
+   "mis": null,
+   "invalid": true
+  }
+ },
+ {
+  "item": "WRG-07",
+  "answer": "",
+  "out": {
+   "ok": false,
+   "mis": null,
+   "invalid": true
+  }
+ },
+ {
+  "item": "WRG-07",
+  "answer": "3",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-07",
+  "answer": "3%",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-07",
+  "answer": "4.5",
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-07",
+  "answer": " 3x",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-08",
+  "answer": "4",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-08",
+  "answer": "3",
+  "out": {
+   "ok": false,
+   "mis": "M-JOIN-ROWS"
+  }
+ },
+ {
+  "item": "WRG-08",
+  "answer": "abc",
+  "out": {
+   "ok": false,
+   "mis": null,
+   "invalid": true
+  }
+ },
+ {
+  "item": "WRG-08",
+  "answer": "",
+  "out": {
+   "ok": false,
+   "mis": null,
+   "invalid": true
+  }
+ },
+ {
+  "item": "WRG-08",
+  "answer": "4",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-08",
+  "answer": "4%",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-08",
+  "answer": "6",
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-08",
+  "answer": " 4x",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-09",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-09",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-LOC-ILOC"
+  }
+ },
+ {
+  "item": "WRG-09",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-LOC-ILOC"
+  }
+ },
+ {
+  "item": "WRG-09",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-09",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-10",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-10",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-LOC-ILOC"
+  }
+ },
+ {
+  "item": "WRG-10",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-LOC-ILOC"
+  }
+ },
+ {
+  "item": "WRG-10",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "WRG-10",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "VIZ-01",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "VIZ-01",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-CHART-FIT"
+  }
+ },
+ {
+  "item": "VIZ-01",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-CHART-FIT"
+  }
+ },
+ {
+  "item": "VIZ-01",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "VIZ-01",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "VIZ-02",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "VIZ-02",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-CHART-FIT"
+  }
+ },
+ {
+  "item": "VIZ-02",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-CHART-FIT"
+  }
+ },
+ {
+  "item": "VIZ-02",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "VIZ-02",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "VIZ-03",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "VIZ-03",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-AXIS-TRUNC"
+  }
+ },
+ {
+  "item": "VIZ-03",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-AXIS-TRUNC"
+  }
+ },
+ {
+  "item": "VIZ-03",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "VIZ-03",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "VIZ-04",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "VIZ-04",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-AXIS-TRUNC"
+  }
+ },
+ {
+  "item": "VIZ-04",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-AXIS-TRUNC"
+  }
+ },
+ {
+  "item": "VIZ-04",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "VIZ-04",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "VIZ-05",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "VIZ-05",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-HIST-BINS"
+  }
+ },
+ {
+  "item": "VIZ-05",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-HIST-BINS"
+  }
+ },
+ {
+  "item": "VIZ-05",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "VIZ-05",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "VIZ-06",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "VIZ-06",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-HIST-BAR"
+  }
+ },
+ {
+  "item": "VIZ-06",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-CHART-FIT"
+  }
+ },
+ {
+  "item": "VIZ-06",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "VIZ-06",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "VIZ-07",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "VIZ-07",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-OVERPLOT"
+  }
+ },
+ {
+  "item": "VIZ-07",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-OVERPLOT"
+  }
+ },
+ {
+  "item": "VIZ-07",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "VIZ-07",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "VIZ-08",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "VIZ-08",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-OVERPLOT"
+  }
+ },
+ {
+  "item": "VIZ-08",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-OVERPLOT"
+  }
+ },
+ {
+  "item": "VIZ-08",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "VIZ-08",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "VIZ-09",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "VIZ-09",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-AXES-SINGLE"
+  }
+ },
+ {
+  "item": "VIZ-09",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-AXES-SINGLE"
+  }
+ },
+ {
+  "item": "VIZ-09",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "VIZ-09",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "VIZ-10",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "VIZ-10",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-AXES-SINGLE"
+  }
+ },
+ {
+  "item": "VIZ-10",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-AXES-SINGLE"
+  }
+ },
+ {
+  "item": "VIZ-10",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "VIZ-10",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-01",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-01",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-TRAIN-EVAL"
+  }
+ },
+ {
+  "item": "MLW-01",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-TRAIN-EVAL"
+  }
+ },
+ {
+  "item": "MLW-01",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-01",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-02",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-02",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-TRAIN-EVAL"
+  }
+ },
+ {
+  "item": "MLW-02",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-TRAIN-EVAL"
+  }
+ },
+ {
+  "item": "MLW-02",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-02",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-03",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-03",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-LEAK"
+  }
+ },
+ {
+  "item": "MLW-03",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-LEAK"
+  }
+ },
+ {
+  "item": "MLW-03",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-03",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-04",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-04",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-LEAK"
+  }
+ },
+ {
+  "item": "MLW-04",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-FIT-DIAG"
+  }
+ },
+ {
+  "item": "MLW-04",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-04",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-05",
+  "answer": "200",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-05",
+  "answer": "800",
+  "out": {
+   "ok": false,
+   "mis": "M-CV-FOLD"
+  }
+ },
+ {
+  "item": "MLW-05",
+  "answer": "1000",
+  "out": {
+   "ok": false,
+   "mis": "M-CV-FOLD"
+  }
+ },
+ {
+  "item": "MLW-05",
+  "answer": "abc",
+  "out": {
+   "ok": false,
+   "mis": null,
+   "invalid": true
+  }
+ },
+ {
+  "item": "MLW-05",
+  "answer": "",
+  "out": {
+   "ok": false,
+   "mis": null,
+   "invalid": true
+  }
+ },
+ {
+  "item": "MLW-05",
+  "answer": "200",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-05",
+  "answer": "200%",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-05",
+  "answer": "300",
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-05",
+  "answer": " 200x",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-06",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-06",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-CV-PURPOSE"
+  }
+ },
+ {
+  "item": "MLW-06",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-CV-PURPOSE"
+  }
+ },
+ {
+  "item": "MLW-06",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-06",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-07",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-07",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-LABEL-ORDER"
+  }
+ },
+ {
+  "item": "MLW-07",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-LABEL-ORDER"
+  }
+ },
+ {
+  "item": "MLW-07",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-07",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-08",
+  "answer": "4",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-08",
+  "answer": "1",
+  "out": {
+   "ok": false,
+   "mis": "M-LABEL-ORDER"
+  }
+ },
+ {
+  "item": "MLW-08",
+  "answer": "5",
+  "out": {
+   "ok": false,
+   "mis": "M-LABEL-ORDER"
+  }
+ },
+ {
+  "item": "MLW-08",
+  "answer": "abc",
+  "out": {
+   "ok": false,
+   "mis": null,
+   "invalid": true
+  }
+ },
+ {
+  "item": "MLW-08",
+  "answer": "",
+  "out": {
+   "ok": false,
+   "mis": null,
+   "invalid": true
+  }
+ },
+ {
+  "item": "MLW-08",
+  "answer": "4",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-08",
+  "answer": "4%",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-08",
+  "answer": "6",
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-08",
+  "answer": " 4x",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-09",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-09",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-SCALE-ALL"
+  }
+ },
+ {
+  "item": "MLW-09",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-SCALE-ALL"
+  }
+ },
+ {
+  "item": "MLW-09",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-09",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-10",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-10",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-SCALE-NORMAL"
+  }
+ },
+ {
+  "item": "MLW-10",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-SCALE-ALL"
+  }
+ },
+ {
+  "item": "MLW-10",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "MLW-10",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-01",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-01",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-TRAIN-EVAL"
+  }
+ },
+ {
+  "item": "EVL-01",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-FIT-DIAG"
+  }
+ },
+ {
+  "item": "EVL-01",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-01",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-02",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-02",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-FIT-DIAG"
+  }
+ },
+ {
+  "item": "EVL-02",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-NO-BASELINE"
+  }
+ },
+ {
+  "item": "EVL-02",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-02",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-03",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-03",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-ACC-IMBAL"
+  }
+ },
+ {
+  "item": "EVL-03",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-PREC-REC"
+  }
+ },
+ {
+  "item": "EVL-03",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-03",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-04",
+  "answer": "96",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-04",
+  "answer": "50",
+  "out": {
+   "ok": false,
+   "mis": "M-BASELINE-RANDOM"
+  }
+ },
+ {
+  "item": "EVL-04",
+  "answer": "4",
+  "out": {
+   "ok": false,
+   "mis": "M-ACC-IMBAL"
+  }
+ },
+ {
+  "item": "EVL-04",
+  "answer": "abc",
+  "out": {
+   "ok": false,
+   "mis": null,
+   "invalid": true
+  }
+ },
+ {
+  "item": "EVL-04",
+  "answer": "",
+  "out": {
+   "ok": false,
+   "mis": null,
+   "invalid": true
+  }
+ },
+ {
+  "item": "EVL-04",
+  "answer": "96",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-04",
+  "answer": "96%",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-04",
+  "answer": "144",
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-04",
+  "answer": " 96x",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-05",
+  "answer": "0.8",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-05",
+  "answer": "0.667",
+  "out": {
+   "ok": false,
+   "mis": "M-PREC-REC"
+  }
+ },
+ {
+  "item": "EVL-05",
+  "answer": "abc",
+  "out": {
+   "ok": false,
+   "mis": null,
+   "invalid": true
+  }
+ },
+ {
+  "item": "EVL-05",
+  "answer": "",
+  "out": {
+   "ok": false,
+   "mis": null,
+   "invalid": true
+  }
+ },
+ {
+  "item": "EVL-05",
+  "answer": "0,8",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-05",
+  "answer": "0.8%",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-05",
+  "answer": "1.2000000000000002",
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-05",
+  "answer": " 0.8x",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-06",
+  "answer": "0.3",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-06",
+  "answer": "0.857",
+  "out": {
+   "ok": false,
+   "mis": "M-PREC-REC"
+  }
+ },
+ {
+  "item": "EVL-06",
+  "answer": "abc",
+  "out": {
+   "ok": false,
+   "mis": null,
+   "invalid": true
+  }
+ },
+ {
+  "item": "EVL-06",
+  "answer": "",
+  "out": {
+   "ok": false,
+   "mis": null,
+   "invalid": true
+  }
+ },
+ {
+  "item": "EVL-06",
+  "answer": "0,3",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-06",
+  "answer": "0.3%",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-06",
+  "answer": "0.44999999999999996",
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-06",
+  "answer": " 0.3x",
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-07",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-07",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-NO-BASELINE"
+  }
+ },
+ {
+  "item": "EVL-07",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-NO-BASELINE"
+  }
+ },
+ {
+  "item": "EVL-07",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-07",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-08",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-08",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-NO-BASELINE"
+  }
+ },
+ {
+  "item": "EVL-08",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-BASELINE-RANDOM"
+  }
+ },
+ {
+  "item": "EVL-08",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-08",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-09",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-09",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-THRESH-FREE"
+  }
+ },
+ {
+  "item": "EVL-09",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-THRESH-FREE"
+  }
+ },
+ {
+  "item": "EVL-09",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-09",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-10",
+  "answer": 0,
+  "out": {
+   "ok": true,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-10",
+  "answer": 1,
+  "out": {
+   "ok": false,
+   "mis": "M-AUC-ACC"
+  }
+ },
+ {
+  "item": "EVL-10",
+  "answer": 2,
+  "out": {
+   "ok": false,
+   "mis": "M-AUC-ACC"
+  }
+ },
+ {
+  "item": "EVL-10",
+  "answer": 7,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ },
+ {
+  "item": "EVL-10",
+  "answer": -1,
+  "out": {
+   "ok": false,
+   "mis": null
+  }
+ }
+]
