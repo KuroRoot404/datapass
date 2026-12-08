@@ -1,0 +1,3229 @@
+[
+ {
+  "task": "T1",
+  "text": "",
+  "out": {
+   "score": 20,
+   "words": 0,
+   "elements": [
+    {
+     "label": "Names duplicated keys in customers",
+     "re": "duplicat|more than once|repeated|several rows|multiple rows|not unique",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Explains that each match creates a row (one-to-many)",
+     "re": "each match|one-to-many|one to many|matches|for every",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Gives a way to check",
+     "re": "duplicated|value_counts|validate|nunique|drop_duplicates|is_unique",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Mentions the consequence for totals",
+     "re": "double|inflat|overcount|over-count|totals|sum",
+     "section": "WRG-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T1",
+  "text": "ok",
+  "out": {
+   "score": 20,
+   "words": 1,
+   "elements": [
+    {
+     "label": "Names duplicated keys in customers",
+     "re": "duplicat|more than once|repeated|several rows|multiple rows|not unique",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Explains that each match creates a row (one-to-many)",
+     "re": "each match|one-to-many|one to many|matches|for every",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Gives a way to check",
+     "re": "duplicated|value_counts|validate|nunique|drop_duplicates|is_unique",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Mentions the consequence for totals",
+     "re": "double|inflat|overcount|over-count|totals|sum",
+     "section": "WRG-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T1",
+  "text": "The merge is broken.",
+  "out": {
+   "score": 10,
+   "words": 4,
+   "elements": [
+    {
+     "label": "Names duplicated keys in customers",
+     "re": "duplicat|more than once|repeated|several rows|multiple rows|not unique",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Explains that each match creates a row (one-to-many)",
+     "re": "each match|one-to-many|one to many|matches|for every",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Gives a way to check",
+     "re": "duplicated|value_counts|validate|nunique|drop_duplicates|is_unique",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Mentions the consequence for totals",
+     "re": "double|inflat|overcount|over-count|totals|sum",
+     "section": "WRG-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 10,
+   "elemPts": 0,
+   "misFound": [
+    {
+     "re": "bug in pandas|pandas (is )?broken|merge (is )?broken|merge is wrong",
+     "mis": "M-JOIN-ROWS"
+    }
+   ]
+  }
+ },
+ {
+  "task": "T1",
+  "text": "The customers table has duplicated customer_id values, so each order matches several customer rows and the merge creates one row per match. Check with customers.customer_id.duplicated().sum() or merge(..., validate=\"many_to_one\"), otherwise totals will be double counted.",
+  "out": {
+   "score": 100,
+   "words": 41,
+   "elements": [
+    {
+     "label": "Names duplicated keys in customers",
+     "re": "duplicat|more than once|repeated|several rows|multiple rows|not unique",
+     "section": "WRG-L3-S04",
+     "hit": true
+    },
+    {
+     "label": "Explains that each match creates a row (one-to-many)",
+     "re": "each match|one-to-many|one to many|matches|for every",
+     "section": "WRG-L3-S04",
+     "hit": true
+    },
+    {
+     "label": "Gives a way to check",
+     "re": "duplicated|value_counts|validate|nunique|drop_duplicates|is_unique",
+     "section": "WRG-L3-S04",
+     "hit": true
+    },
+    {
+     "label": "Mentions the consequence for totals",
+     "re": "double|inflat|overcount|over-count|totals|sum",
+     "section": "WRG-L2-S02",
+     "hit": true
+    }
+   ],
+   "lenPts": 20,
+   "misPts": 20,
+   "elemPts": 60,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T1",
+  "text": "There is a bug in pandas, the merge is wrong.",
+  "out": {
+   "score": 10,
+   "words": 10,
+   "elements": [
+    {
+     "label": "Names duplicated keys in customers",
+     "re": "duplicat|more than once|repeated|several rows|multiple rows|not unique",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Explains that each match creates a row (one-to-many)",
+     "re": "each match|one-to-many|one to many|matches|for every",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Gives a way to check",
+     "re": "duplicated|value_counts|validate|nunique|drop_duplicates|is_unique",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Mentions the consequence for totals",
+     "re": "double|inflat|overcount|over-count|totals|sum",
+     "section": "WRG-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 10,
+   "elemPts": 0,
+   "misFound": [
+    {
+     "re": "bug in pandas|pandas (is )?broken|merge (is )?broken|merge is wrong",
+     "mis": "M-JOIN-ROWS"
+    }
+   ]
+  }
+ },
+ {
+  "task": "T1",
+  "text": "The scaler was fitted on all the data before the split, so test set statistics leaked into training and the 0.93 score is too optimistic. Split first and fit the scaler on the training data only, ideally inside a pipeline.",
+  "out": {
+   "score": 40,
+   "words": 40,
+   "elements": [
+    {
+     "label": "Names duplicated keys in customers",
+     "re": "duplicat|more than once|repeated|several rows|multiple rows|not unique",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Explains that each match creates a row (one-to-many)",
+     "re": "each match|one-to-many|one to many|matches|for every",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Gives a way to check",
+     "re": "duplicated|value_counts|validate|nunique|drop_duplicates|is_unique",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Mentions the consequence for totals",
+     "re": "double|inflat|overcount|over-count|totals|sum",
+     "section": "WRG-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 20,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T1",
+  "text": "No problem here, scaling does not use the labels so it is fine.",
+  "out": {
+   "score": 30,
+   "words": 13,
+   "elements": [
+    {
+     "label": "Names duplicated keys in customers",
+     "re": "duplicat|more than once|repeated|several rows|multiple rows|not unique",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Explains that each match creates a row (one-to-many)",
+     "re": "each match|one-to-many|one to many|matches|for every",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Gives a way to check",
+     "re": "duplicated|value_counts|validate|nunique|drop_duplicates|is_unique",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Mentions the consequence for totals",
+     "re": "double|inflat|overcount|over-count|totals|sum",
+     "section": "WRG-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 10,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T1",
+  "text": "Fraud is rare (2%), so always predicting no fraud already gives 98% accuracy and 0.96 is misleading. Recall of 0.30 means the model misses 70% of fraud, and precision of 0.50 means half the alerts are false alarms.",
+  "out": {
+   "score": 40,
+   "words": 38,
+   "elements": [
+    {
+     "label": "Names duplicated keys in customers",
+     "re": "duplicat|more than once|repeated|several rows|multiple rows|not unique",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Explains that each match creates a row (one-to-many)",
+     "re": "each match|one-to-many|one to many|matches|for every",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Gives a way to check",
+     "re": "duplicated|value_counts|validate|nunique|drop_duplicates|is_unique",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Mentions the consequence for totals",
+     "re": "double|inflat|overcount|over-count|totals|sum",
+     "section": "WRG-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 20,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T1",
+  "text": "This is a great model with 96% accuracy.",
+  "out": {
+   "score": 20,
+   "words": 8,
+   "elements": [
+    {
+     "label": "Names duplicated keys in customers",
+     "re": "duplicat|more than once|repeated|several rows|multiple rows|not unique",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Explains that each match creates a row (one-to-many)",
+     "re": "each match|one-to-many|one to many|matches|for every",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Gives a way to check",
+     "re": "duplicated|value_counts|validate|nunique|drop_duplicates|is_unique",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Mentions the consequence for totals",
+     "re": "double|inflat|overcount|over-count|totals|sum",
+     "section": "WRG-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T1",
+  "text": "The real difference is only 2 percentage points; the y-axis starts at 95% instead of zero, so the bars exaggerate the gap. Start the axis at zero or use a dot plot with labels.",
+  "out": {
+   "score": 40,
+   "words": 34,
+   "elements": [
+    {
+     "label": "Names duplicated keys in customers",
+     "re": "duplicat|more than once|repeated|several rows|multiple rows|not unique",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Explains that each match creates a row (one-to-many)",
+     "re": "each match|one-to-many|one to many|matches|for every",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Gives a way to check",
+     "re": "duplicated|value_counts|validate|nunique|drop_duplicates|is_unique",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Mentions the consequence for totals",
+     "re": "double|inflat|overcount|over-count|totals|sum",
+     "section": "WRG-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 20,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T1",
+  "text": "Product B is three times better than product A.",
+  "out": {
+   "score": 20,
+   "words": 9,
+   "elements": [
+    {
+     "label": "Names duplicated keys in customers",
+     "re": "duplicat|more than once|repeated|several rows|multiple rows|not unique",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Explains that each match creates a row (one-to-many)",
+     "re": "each match|one-to-many|one to many|matches|for every",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Gives a way to check",
+     "re": "duplicated|value_counts|validate|nunique|drop_duplicates|is_unique",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Mentions the consequence for totals",
+     "re": "double|inflat|overcount|over-count|totals|sum",
+     "section": "WRG-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T1",
+  "text": "pandas skipped the 30% missing values at first, so 42,000 is the mean of known incomes. Filling with 0 pulls the mean down to 29,400; investigate why values are missing or impute with the median.",
+  "out": {
+   "score": 40,
+   "words": 37,
+   "elements": [
+    {
+     "label": "Names duplicated keys in customers",
+     "re": "duplicat|more than once|repeated|several rows|multiple rows|not unique",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Explains that each match creates a row (one-to-many)",
+     "re": "each match|one-to-many|one to many|matches|for every",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Gives a way to check",
+     "re": "duplicated|value_counts|validate|nunique|drop_duplicates|is_unique",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Mentions the consequence for totals",
+     "re": "double|inflat|overcount|over-count|totals|sum",
+     "section": "WRG-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 20,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T1",
+  "text": "The decision tree is overfitting: training accuracy 1.00 but test 0.71, a big gap on unseen data. Limit max_depth or use cross-validation.",
+  "out": {
+   "score": 30,
+   "words": 23,
+   "elements": [
+    {
+     "label": "Names duplicated keys in customers",
+     "re": "duplicat|more than once|repeated|several rows|multiple rows|not unique",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Explains that each match creates a row (one-to-many)",
+     "re": "each match|one-to-many|one to many|matches|for every",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Gives a way to check",
+     "re": "duplicated|value_counts|validate|nunique|drop_duplicates|is_unique",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Mentions the consequence for totals",
+     "re": "double|inflat|overcount|over-count|totals|sum",
+     "section": "WRG-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 10,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T1",
+  "text": "Perfect model, 100% accuracy.",
+  "out": {
+   "score": 20,
+   "words": 4,
+   "elements": [
+    {
+     "label": "Names duplicated keys in customers",
+     "re": "duplicat|more than once|repeated|several rows|multiple rows|not unique",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Explains that each match creates a row (one-to-many)",
+     "re": "each match|one-to-many|one to many|matches|for every",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Gives a way to check",
+     "re": "duplicated|value_counts|validate|nunique|drop_duplicates|is_unique",
+     "section": "WRG-L3-S04",
+     "hit": false
+    },
+    {
+     "label": "Mentions the consequence for totals",
+     "re": "double|inflat|overcount|over-count|totals|sum",
+     "section": "WRG-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T2",
+  "text": "",
+  "out": {
+   "score": 20,
+   "words": 0,
+   "elements": [
+    {
+     "label": "Says the scaler was fitted on all data before the split",
+     "re": "all (the )?data|whole (data)?set|entire|before (the )?split",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Names leakage of test information",
+     "re": "leak|test (set )?(information|statistics|data)|saw the test",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Gives the fix",
+     "re": "pipeline|fit (it )?on (the )?train|after (the )?split|split first",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Says the score is too optimistic",
+     "re": "optimistic|overestimat|too high|inflated|biased",
+     "section": "MLW-L2-S01",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T2",
+  "text": "ok",
+  "out": {
+   "score": 20,
+   "words": 1,
+   "elements": [
+    {
+     "label": "Says the scaler was fitted on all data before the split",
+     "re": "all (the )?data|whole (data)?set|entire|before (the )?split",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Names leakage of test information",
+     "re": "leak|test (set )?(information|statistics|data)|saw the test",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Gives the fix",
+     "re": "pipeline|fit (it )?on (the )?train|after (the )?split|split first",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Says the score is too optimistic",
+     "re": "optimistic|overestimat|too high|inflated|biased",
+     "section": "MLW-L2-S01",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T2",
+  "text": "The merge is broken.",
+  "out": {
+   "score": 20,
+   "words": 4,
+   "elements": [
+    {
+     "label": "Says the scaler was fitted on all data before the split",
+     "re": "all (the )?data|whole (data)?set|entire|before (the )?split",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Names leakage of test information",
+     "re": "leak|test (set )?(information|statistics|data)|saw the test",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Gives the fix",
+     "re": "pipeline|fit (it )?on (the )?train|after (the )?split|split first",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Says the score is too optimistic",
+     "re": "optimistic|overestimat|too high|inflated|biased",
+     "section": "MLW-L2-S01",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T2",
+  "text": "The customers table has duplicated customer_id values, so each order matches several customer rows and the merge creates one row per match. Check with customers.customer_id.duplicated().sum() or merge(..., validate=\"many_to_one\"), otherwise totals will be double counted.",
+  "out": {
+   "score": 40,
+   "words": 41,
+   "elements": [
+    {
+     "label": "Says the scaler was fitted on all data before the split",
+     "re": "all (the )?data|whole (data)?set|entire|before (the )?split",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Names leakage of test information",
+     "re": "leak|test (set )?(information|statistics|data)|saw the test",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Gives the fix",
+     "re": "pipeline|fit (it )?on (the )?train|after (the )?split|split first",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Says the score is too optimistic",
+     "re": "optimistic|overestimat|too high|inflated|biased",
+     "section": "MLW-L2-S01",
+     "hit": false
+    }
+   ],
+   "lenPts": 20,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T2",
+  "text": "There is a bug in pandas, the merge is wrong.",
+  "out": {
+   "score": 20,
+   "words": 10,
+   "elements": [
+    {
+     "label": "Says the scaler was fitted on all data before the split",
+     "re": "all (the )?data|whole (data)?set|entire|before (the )?split",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Names leakage of test information",
+     "re": "leak|test (set )?(information|statistics|data)|saw the test",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Gives the fix",
+     "re": "pipeline|fit (it )?on (the )?train|after (the )?split|split first",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Says the score is too optimistic",
+     "re": "optimistic|overestimat|too high|inflated|biased",
+     "section": "MLW-L2-S01",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T2",
+  "text": "The scaler was fitted on all the data before the split, so test set statistics leaked into training and the 0.93 score is too optimistic. Split first and fit the scaler on the training data only, ideally inside a pipeline.",
+  "out": {
+   "score": 100,
+   "words": 40,
+   "elements": [
+    {
+     "label": "Says the scaler was fitted on all data before the split",
+     "re": "all (the )?data|whole (data)?set|entire|before (the )?split",
+     "section": "MLW-L3-S02",
+     "hit": true
+    },
+    {
+     "label": "Names leakage of test information",
+     "re": "leak|test (set )?(information|statistics|data)|saw the test",
+     "section": "MLW-L3-S02",
+     "hit": true
+    },
+    {
+     "label": "Gives the fix",
+     "re": "pipeline|fit (it )?on (the )?train|after (the )?split|split first",
+     "section": "MLW-L3-S02",
+     "hit": true
+    },
+    {
+     "label": "Says the score is too optimistic",
+     "re": "optimistic|overestimat|too high|inflated|biased",
+     "section": "MLW-L2-S01",
+     "hit": true
+    }
+   ],
+   "lenPts": 20,
+   "misPts": 20,
+   "elemPts": 60,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T2",
+  "text": "No problem here, scaling does not use the labels so it is fine.",
+  "out": {
+   "score": 20,
+   "words": 13,
+   "elements": [
+    {
+     "label": "Says the scaler was fitted on all data before the split",
+     "re": "all (the )?data|whole (data)?set|entire|before (the )?split",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Names leakage of test information",
+     "re": "leak|test (set )?(information|statistics|data)|saw the test",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Gives the fix",
+     "re": "pipeline|fit (it )?on (the )?train|after (the )?split|split first",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Says the score is too optimistic",
+     "re": "optimistic|overestimat|too high|inflated|biased",
+     "section": "MLW-L2-S01",
+     "hit": false
+    }
+   ],
+   "lenPts": 10,
+   "misPts": 10,
+   "elemPts": 0,
+   "misFound": [
+    {
+     "re": "(no|not a) problem|is fine|doesn.?t use (the )?labels|does not use (the )?labels",
+     "mis": "M-LEAK"
+    }
+   ]
+  }
+ },
+ {
+  "task": "T2",
+  "text": "Fraud is rare (2%), so always predicting no fraud already gives 98% accuracy and 0.96 is misleading. Recall of 0.30 means the model misses 70% of fraud, and precision of 0.50 means half the alerts are false alarms.",
+  "out": {
+   "score": 40,
+   "words": 38,
+   "elements": [
+    {
+     "label": "Says the scaler was fitted on all data before the split",
+     "re": "all (the )?data|whole (data)?set|entire|before (the )?split",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Names leakage of test information",
+     "re": "leak|test (set )?(information|statistics|data)|saw the test",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Gives the fix",
+     "re": "pipeline|fit (it )?on (the )?train|after (the )?split|split first",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Says the score is too optimistic",
+     "re": "optimistic|overestimat|too high|inflated|biased",
+     "section": "MLW-L2-S01",
+     "hit": false
+    }
+   ],
+   "lenPts": 20,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T2",
+  "text": "This is a great model with 96% accuracy.",
+  "out": {
+   "score": 20,
+   "words": 8,
+   "elements": [
+    {
+     "label": "Says the scaler was fitted on all data before the split",
+     "re": "all (the )?data|whole (data)?set|entire|before (the )?split",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Names leakage of test information",
+     "re": "leak|test (set )?(information|statistics|data)|saw the test",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Gives the fix",
+     "re": "pipeline|fit (it )?on (the )?train|after (the )?split|split first",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Says the score is too optimistic",
+     "re": "optimistic|overestimat|too high|inflated|biased",
+     "section": "MLW-L2-S01",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T2",
+  "text": "The real difference is only 2 percentage points; the y-axis starts at 95% instead of zero, so the bars exaggerate the gap. Start the axis at zero or use a dot plot with labels.",
+  "out": {
+   "score": 40,
+   "words": 34,
+   "elements": [
+    {
+     "label": "Says the scaler was fitted on all data before the split",
+     "re": "all (the )?data|whole (data)?set|entire|before (the )?split",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Names leakage of test information",
+     "re": "leak|test (set )?(information|statistics|data)|saw the test",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Gives the fix",
+     "re": "pipeline|fit (it )?on (the )?train|after (the )?split|split first",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Says the score is too optimistic",
+     "re": "optimistic|overestimat|too high|inflated|biased",
+     "section": "MLW-L2-S01",
+     "hit": false
+    }
+   ],
+   "lenPts": 20,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T2",
+  "text": "Product B is three times better than product A.",
+  "out": {
+   "score": 20,
+   "words": 9,
+   "elements": [
+    {
+     "label": "Says the scaler was fitted on all data before the split",
+     "re": "all (the )?data|whole (data)?set|entire|before (the )?split",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Names leakage of test information",
+     "re": "leak|test (set )?(information|statistics|data)|saw the test",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Gives the fix",
+     "re": "pipeline|fit (it )?on (the )?train|after (the )?split|split first",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Says the score is too optimistic",
+     "re": "optimistic|overestimat|too high|inflated|biased",
+     "section": "MLW-L2-S01",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T2",
+  "text": "pandas skipped the 30% missing values at first, so 42,000 is the mean of known incomes. Filling with 0 pulls the mean down to 29,400; investigate why values are missing or impute with the median.",
+  "out": {
+   "score": 40,
+   "words": 37,
+   "elements": [
+    {
+     "label": "Says the scaler was fitted on all data before the split",
+     "re": "all (the )?data|whole (data)?set|entire|before (the )?split",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Names leakage of test information",
+     "re": "leak|test (set )?(information|statistics|data)|saw the test",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Gives the fix",
+     "re": "pipeline|fit (it )?on (the )?train|after (the )?split|split first",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Says the score is too optimistic",
+     "re": "optimistic|overestimat|too high|inflated|biased",
+     "section": "MLW-L2-S01",
+     "hit": false
+    }
+   ],
+   "lenPts": 20,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T2",
+  "text": "The decision tree is overfitting: training accuracy 1.00 but test 0.71, a big gap on unseen data. Limit max_depth or use cross-validation.",
+  "out": {
+   "score": 30,
+   "words": 23,
+   "elements": [
+    {
+     "label": "Says the scaler was fitted on all data before the split",
+     "re": "all (the )?data|whole (data)?set|entire|before (the )?split",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Names leakage of test information",
+     "re": "leak|test (set )?(information|statistics|data)|saw the test",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Gives the fix",
+     "re": "pipeline|fit (it )?on (the )?train|after (the )?split|split first",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Says the score is too optimistic",
+     "re": "optimistic|overestimat|too high|inflated|biased",
+     "section": "MLW-L2-S01",
+     "hit": false
+    }
+   ],
+   "lenPts": 10,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T2",
+  "text": "Perfect model, 100% accuracy.",
+  "out": {
+   "score": 20,
+   "words": 4,
+   "elements": [
+    {
+     "label": "Says the scaler was fitted on all data before the split",
+     "re": "all (the )?data|whole (data)?set|entire|before (the )?split",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Names leakage of test information",
+     "re": "leak|test (set )?(information|statistics|data)|saw the test",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Gives the fix",
+     "re": "pipeline|fit (it )?on (the )?train|after (the )?split|split first",
+     "section": "MLW-L3-S02",
+     "hit": false
+    },
+    {
+     "label": "Says the score is too optimistic",
+     "re": "optimistic|overestimat|too high|inflated|biased",
+     "section": "MLW-L2-S01",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T3",
+  "text": "",
+  "out": {
+   "score": 20,
+   "words": 0,
+   "elements": [
+    {
+     "label": "Notes the class imbalance or the 98% baseline",
+     "re": "imbalan|rare|2\\s*%|baseline|98",
+     "section": "EVL-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Explains recall (70% of fraud missed)",
+     "re": "recall|miss|70\\s*%|30\\s*%|caught|catch",
+     "section": "EVL-L3-S03",
+     "hit": false
+    },
+    {
+     "label": "Explains precision (half the alerts are false)",
+     "re": "precision|half|50\\s*%|false alarm|false positive",
+     "section": "EVL-L3-S03",
+     "hit": false
+    },
+    {
+     "label": "Says accuracy is misleading here",
+     "re": "mislead|not (a )?good (measure|metric)|not enough|accuracy (alone|is not)|deceptive|worse than",
+     "section": "EVL-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T3",
+  "text": "ok",
+  "out": {
+   "score": 20,
+   "words": 1,
+   "elements": [
+    {
+     "label": "Notes the class imbalance or the 98% baseline",
+     "re": "imbalan|rare|2\\s*%|baseline|98",
+     "section": "EVL-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Explains recall (70% of fraud missed)",
+     "re": "recall|miss|70\\s*%|30\\s*%|caught|catch",
+     "section": "EVL-L3-S03",
+     "hit": false
+    },
+    {
+     "label": "Explains precision (half the alerts are false)",
+     "re": "precision|half|50\\s*%|false alarm|false positive",
+     "section": "EVL-L3-S03",
+     "hit": false
+    },
+    {
+     "label": "Says accuracy is misleading here",
+     "re": "mislead|not (a )?good (measure|metric)|not enough|accuracy (alone|is not)|deceptive|worse than",
+     "section": "EVL-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T3",
+  "text": "The merge is broken.",
+  "out": {
+   "score": 20,
+   "words": 4,
+   "elements": [
+    {
+     "label": "Notes the class imbalance or the 98% baseline",
+     "re": "imbalan|rare|2\\s*%|baseline|98",
+     "section": "EVL-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Explains recall (70% of fraud missed)",
+     "re": "recall|miss|70\\s*%|30\\s*%|caught|catch",
+     "section": "EVL-L3-S03",
+     "hit": false
+    },
+    {
+     "label": "Explains precision (half the alerts are false)",
+     "re": "precision|half|50\\s*%|false alarm|false positive",
+     "section": "EVL-L3-S03",
+     "hit": false
+    },
+    {
+     "label": "Says accuracy is misleading here",
+     "re": "mislead|not (a )?good (measure|metric)|not enough|accuracy (alone|is not)|deceptive|worse than",
+     "section": "EVL-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T3",
+  "text": "The customers table has duplicated customer_id values, so each order matches several customer rows and the merge creates one row per match. Check with customers.customer_id.duplicated().sum() or merge(..., validate=\"many_to_one\"), otherwise totals will be double counted.",
+  "out": {
+   "score": 40,
+   "words": 41,
+   "elements": [
+    {
+     "label": "Notes the class imbalance or the 98% baseline",
+     "re": "imbalan|rare|2\\s*%|baseline|98",
+     "section": "EVL-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Explains recall (70% of fraud missed)",
+     "re": "recall|miss|70\\s*%|30\\s*%|caught|catch",
+     "section": "EVL-L3-S03",
+     "hit": false
+    },
+    {
+     "label": "Explains precision (half the alerts are false)",
+     "re": "precision|half|50\\s*%|false alarm|false positive",
+     "section": "EVL-L3-S03",
+     "hit": false
+    },
+    {
+     "label": "Says accuracy is misleading here",
+     "re": "mislead|not (a )?good (measure|metric)|not enough|accuracy (alone|is not)|deceptive|worse than",
+     "section": "EVL-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 20,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T3",
+  "text": "There is a bug in pandas, the merge is wrong.",
+  "out": {
+   "score": 20,
+   "words": 10,
+   "elements": [
+    {
+     "label": "Notes the class imbalance or the 98% baseline",
+     "re": "imbalan|rare|2\\s*%|baseline|98",
+     "section": "EVL-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Explains recall (70% of fraud missed)",
+     "re": "recall|miss|70\\s*%|30\\s*%|caught|catch",
+     "section": "EVL-L3-S03",
+     "hit": false
+    },
+    {
+     "label": "Explains precision (half the alerts are false)",
+     "re": "precision|half|50\\s*%|false alarm|false positive",
+     "section": "EVL-L3-S03",
+     "hit": false
+    },
+    {
+     "label": "Says accuracy is misleading here",
+     "re": "mislead|not (a )?good (measure|metric)|not enough|accuracy (alone|is not)|deceptive|worse than",
+     "section": "EVL-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T3",
+  "text": "The scaler was fitted on all the data before the split, so test set statistics leaked into training and the 0.93 score is too optimistic. Split first and fit the scaler on the training data only, ideally inside a pipeline.",
+  "out": {
+   "score": 40,
+   "words": 40,
+   "elements": [
+    {
+     "label": "Notes the class imbalance or the 98% baseline",
+     "re": "imbalan|rare|2\\s*%|baseline|98",
+     "section": "EVL-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Explains recall (70% of fraud missed)",
+     "re": "recall|miss|70\\s*%|30\\s*%|caught|catch",
+     "section": "EVL-L3-S03",
+     "hit": false
+    },
+    {
+     "label": "Explains precision (half the alerts are false)",
+     "re": "precision|half|50\\s*%|false alarm|false positive",
+     "section": "EVL-L3-S03",
+     "hit": false
+    },
+    {
+     "label": "Says accuracy is misleading here",
+     "re": "mislead|not (a )?good (measure|metric)|not enough|accuracy (alone|is not)|deceptive|worse than",
+     "section": "EVL-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 20,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T3",
+  "text": "No problem here, scaling does not use the labels so it is fine.",
+  "out": {
+   "score": 30,
+   "words": 13,
+   "elements": [
+    {
+     "label": "Notes the class imbalance or the 98% baseline",
+     "re": "imbalan|rare|2\\s*%|baseline|98",
+     "section": "EVL-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Explains recall (70% of fraud missed)",
+     "re": "recall|miss|70\\s*%|30\\s*%|caught|catch",
+     "section": "EVL-L3-S03",
+     "hit": false
+    },
+    {
+     "label": "Explains precision (half the alerts are false)",
+     "re": "precision|half|50\\s*%|false alarm|false positive",
+     "section": "EVL-L3-S03",
+     "hit": false
+    },
+    {
+     "label": "Says accuracy is misleading here",
+     "re": "mislead|not (a )?good (measure|metric)|not enough|accuracy (alone|is not)|deceptive|worse than",
+     "section": "EVL-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 10,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T3",
+  "text": "Fraud is rare (2%), so always predicting no fraud already gives 98% accuracy and 0.96 is misleading. Recall of 0.30 means the model misses 70% of fraud, and precision of 0.50 means half the alerts are false alarms.",
+  "out": {
+   "score": 100,
+   "words": 38,
+   "elements": [
+    {
+     "label": "Notes the class imbalance or the 98% baseline",
+     "re": "imbalan|rare|2\\s*%|baseline|98",
+     "section": "EVL-L2-S02",
+     "hit": true
+    },
+    {
+     "label": "Explains recall (70% of fraud missed)",
+     "re": "recall|miss|70\\s*%|30\\s*%|caught|catch",
+     "section": "EVL-L3-S03",
+     "hit": true
+    },
+    {
+     "label": "Explains precision (half the alerts are false)",
+     "re": "precision|half|50\\s*%|false alarm|false positive",
+     "section": "EVL-L3-S03",
+     "hit": true
+    },
+    {
+     "label": "Says accuracy is misleading here",
+     "re": "mislead|not (a )?good (measure|metric)|not enough|accuracy (alone|is not)|deceptive|worse than",
+     "section": "EVL-L2-S02",
+     "hit": true
+    }
+   ],
+   "lenPts": 20,
+   "misPts": 20,
+   "elemPts": 60,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T3",
+  "text": "This is a great model with 96% accuracy.",
+  "out": {
+   "score": 10,
+   "words": 8,
+   "elements": [
+    {
+     "label": "Notes the class imbalance or the 98% baseline",
+     "re": "imbalan|rare|2\\s*%|baseline|98",
+     "section": "EVL-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Explains recall (70% of fraud missed)",
+     "re": "recall|miss|70\\s*%|30\\s*%|caught|catch",
+     "section": "EVL-L3-S03",
+     "hit": false
+    },
+    {
+     "label": "Explains precision (half the alerts are false)",
+     "re": "precision|half|50\\s*%|false alarm|false positive",
+     "section": "EVL-L3-S03",
+     "hit": false
+    },
+    {
+     "label": "Says accuracy is misleading here",
+     "re": "mislead|not (a )?good (measure|metric)|not enough|accuracy (alone|is not)|deceptive|worse than",
+     "section": "EVL-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 10,
+   "elemPts": 0,
+   "misFound": [
+    {
+     "re": "(great|excellent|very good|strong) (model|performance|accuracy)",
+     "mis": "M-ACC-IMBAL"
+    }
+   ]
+  }
+ },
+ {
+  "task": "T3",
+  "text": "The real difference is only 2 percentage points; the y-axis starts at 95% instead of zero, so the bars exaggerate the gap. Start the axis at zero or use a dot plot with labels.",
+  "out": {
+   "score": 40,
+   "words": 34,
+   "elements": [
+    {
+     "label": "Notes the class imbalance or the 98% baseline",
+     "re": "imbalan|rare|2\\s*%|baseline|98",
+     "section": "EVL-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Explains recall (70% of fraud missed)",
+     "re": "recall|miss|70\\s*%|30\\s*%|caught|catch",
+     "section": "EVL-L3-S03",
+     "hit": false
+    },
+    {
+     "label": "Explains precision (half the alerts are false)",
+     "re": "precision|half|50\\s*%|false alarm|false positive",
+     "section": "EVL-L3-S03",
+     "hit": false
+    },
+    {
+     "label": "Says accuracy is misleading here",
+     "re": "mislead|not (a )?good (measure|metric)|not enough|accuracy (alone|is not)|deceptive|worse than",
+     "section": "EVL-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 20,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T3",
+  "text": "Product B is three times better than product A.",
+  "out": {
+   "score": 20,
+   "words": 9,
+   "elements": [
+    {
+     "label": "Notes the class imbalance or the 98% baseline",
+     "re": "imbalan|rare|2\\s*%|baseline|98",
+     "section": "EVL-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Explains recall (70% of fraud missed)",
+     "re": "recall|miss|70\\s*%|30\\s*%|caught|catch",
+     "section": "EVL-L3-S03",
+     "hit": false
+    },
+    {
+     "label": "Explains precision (half the alerts are false)",
+     "re": "precision|half|50\\s*%|false alarm|false positive",
+     "section": "EVL-L3-S03",
+     "hit": false
+    },
+    {
+     "label": "Says accuracy is misleading here",
+     "re": "mislead|not (a )?good (measure|metric)|not enough|accuracy (alone|is not)|deceptive|worse than",
+     "section": "EVL-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T3",
+  "text": "pandas skipped the 30% missing values at first, so 42,000 is the mean of known incomes. Filling with 0 pulls the mean down to 29,400; investigate why values are missing or impute with the median.",
+  "out": {
+   "score": 55,
+   "words": 37,
+   "elements": [
+    {
+     "label": "Notes the class imbalance or the 98% baseline",
+     "re": "imbalan|rare|2\\s*%|baseline|98",
+     "section": "EVL-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Explains recall (70% of fraud missed)",
+     "re": "recall|miss|70\\s*%|30\\s*%|caught|catch",
+     "section": "EVL-L3-S03",
+     "hit": true
+    },
+    {
+     "label": "Explains precision (half the alerts are false)",
+     "re": "precision|half|50\\s*%|false alarm|false positive",
+     "section": "EVL-L3-S03",
+     "hit": false
+    },
+    {
+     "label": "Says accuracy is misleading here",
+     "re": "mislead|not (a )?good (measure|metric)|not enough|accuracy (alone|is not)|deceptive|worse than",
+     "section": "EVL-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 20,
+   "misPts": 20,
+   "elemPts": 15,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T3",
+  "text": "The decision tree is overfitting: training accuracy 1.00 but test 0.71, a big gap on unseen data. Limit max_depth or use cross-validation.",
+  "out": {
+   "score": 30,
+   "words": 23,
+   "elements": [
+    {
+     "label": "Notes the class imbalance or the 98% baseline",
+     "re": "imbalan|rare|2\\s*%|baseline|98",
+     "section": "EVL-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Explains recall (70% of fraud missed)",
+     "re": "recall|miss|70\\s*%|30\\s*%|caught|catch",
+     "section": "EVL-L3-S03",
+     "hit": false
+    },
+    {
+     "label": "Explains precision (half the alerts are false)",
+     "re": "precision|half|50\\s*%|false alarm|false positive",
+     "section": "EVL-L3-S03",
+     "hit": false
+    },
+    {
+     "label": "Says accuracy is misleading here",
+     "re": "mislead|not (a )?good (measure|metric)|not enough|accuracy (alone|is not)|deceptive|worse than",
+     "section": "EVL-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 10,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T3",
+  "text": "Perfect model, 100% accuracy.",
+  "out": {
+   "score": 20,
+   "words": 4,
+   "elements": [
+    {
+     "label": "Notes the class imbalance or the 98% baseline",
+     "re": "imbalan|rare|2\\s*%|baseline|98",
+     "section": "EVL-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Explains recall (70% of fraud missed)",
+     "re": "recall|miss|70\\s*%|30\\s*%|caught|catch",
+     "section": "EVL-L3-S03",
+     "hit": false
+    },
+    {
+     "label": "Explains precision (half the alerts are false)",
+     "re": "precision|half|50\\s*%|false alarm|false positive",
+     "section": "EVL-L3-S03",
+     "hit": false
+    },
+    {
+     "label": "Says accuracy is misleading here",
+     "re": "mislead|not (a )?good (measure|metric)|not enough|accuracy (alone|is not)|deceptive|worse than",
+     "section": "EVL-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T4",
+  "text": "",
+  "out": {
+   "score": 20,
+   "words": 0,
+   "elements": [
+    {
+     "label": "States the real difference is small (2 points)",
+     "re": "2 (percentage )?points|two points|2\\s*%|small|slight",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Points to the axis not starting at zero",
+     "re": "axis|start(s)? at 95|zero|truncat",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Says the bars exaggerate the gap",
+     "re": "exaggerat|mislead|look(s)? (much |three times )?(bigger|larger|taller)|distort",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Suggests a fix",
+     "re": "start (it |the axis )?at zero|from zero|dot plot|label|table",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T4",
+  "text": "ok",
+  "out": {
+   "score": 20,
+   "words": 1,
+   "elements": [
+    {
+     "label": "States the real difference is small (2 points)",
+     "re": "2 (percentage )?points|two points|2\\s*%|small|slight",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Points to the axis not starting at zero",
+     "re": "axis|start(s)? at 95|zero|truncat",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Says the bars exaggerate the gap",
+     "re": "exaggerat|mislead|look(s)? (much |three times )?(bigger|larger|taller)|distort",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Suggests a fix",
+     "re": "start (it |the axis )?at zero|from zero|dot plot|label|table",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T4",
+  "text": "The merge is broken.",
+  "out": {
+   "score": 20,
+   "words": 4,
+   "elements": [
+    {
+     "label": "States the real difference is small (2 points)",
+     "re": "2 (percentage )?points|two points|2\\s*%|small|slight",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Points to the axis not starting at zero",
+     "re": "axis|start(s)? at 95|zero|truncat",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Says the bars exaggerate the gap",
+     "re": "exaggerat|mislead|look(s)? (much |three times )?(bigger|larger|taller)|distort",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Suggests a fix",
+     "re": "start (it |the axis )?at zero|from zero|dot plot|label|table",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T4",
+  "text": "The customers table has duplicated customer_id values, so each order matches several customer rows and the merge creates one row per match. Check with customers.customer_id.duplicated().sum() or merge(..., validate=\"many_to_one\"), otherwise totals will be double counted.",
+  "out": {
+   "score": 55,
+   "words": 41,
+   "elements": [
+    {
+     "label": "States the real difference is small (2 points)",
+     "re": "2 (percentage )?points|two points|2\\s*%|small|slight",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Points to the axis not starting at zero",
+     "re": "axis|start(s)? at 95|zero|truncat",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Says the bars exaggerate the gap",
+     "re": "exaggerat|mislead|look(s)? (much |three times )?(bigger|larger|taller)|distort",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Suggests a fix",
+     "re": "start (it |the axis )?at zero|from zero|dot plot|label|table",
+     "section": "VIZ-L2-S02",
+     "hit": true
+    }
+   ],
+   "lenPts": 20,
+   "misPts": 20,
+   "elemPts": 15,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T4",
+  "text": "There is a bug in pandas, the merge is wrong.",
+  "out": {
+   "score": 20,
+   "words": 10,
+   "elements": [
+    {
+     "label": "States the real difference is small (2 points)",
+     "re": "2 (percentage )?points|two points|2\\s*%|small|slight",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Points to the axis not starting at zero",
+     "re": "axis|start(s)? at 95|zero|truncat",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Says the bars exaggerate the gap",
+     "re": "exaggerat|mislead|look(s)? (much |three times )?(bigger|larger|taller)|distort",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Suggests a fix",
+     "re": "start (it |the axis )?at zero|from zero|dot plot|label|table",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T4",
+  "text": "The scaler was fitted on all the data before the split, so test set statistics leaked into training and the 0.93 score is too optimistic. Split first and fit the scaler on the training data only, ideally inside a pipeline.",
+  "out": {
+   "score": 40,
+   "words": 40,
+   "elements": [
+    {
+     "label": "States the real difference is small (2 points)",
+     "re": "2 (percentage )?points|two points|2\\s*%|small|slight",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Points to the axis not starting at zero",
+     "re": "axis|start(s)? at 95|zero|truncat",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Says the bars exaggerate the gap",
+     "re": "exaggerat|mislead|look(s)? (much |three times )?(bigger|larger|taller)|distort",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Suggests a fix",
+     "re": "start (it |the axis )?at zero|from zero|dot plot|label|table",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 20,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T4",
+  "text": "No problem here, scaling does not use the labels so it is fine.",
+  "out": {
+   "score": 45,
+   "words": 13,
+   "elements": [
+    {
+     "label": "States the real difference is small (2 points)",
+     "re": "2 (percentage )?points|two points|2\\s*%|small|slight",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Points to the axis not starting at zero",
+     "re": "axis|start(s)? at 95|zero|truncat",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Says the bars exaggerate the gap",
+     "re": "exaggerat|mislead|look(s)? (much |three times )?(bigger|larger|taller)|distort",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Suggests a fix",
+     "re": "start (it |the axis )?at zero|from zero|dot plot|label|table",
+     "section": "VIZ-L2-S02",
+     "hit": true
+    }
+   ],
+   "lenPts": 10,
+   "misPts": 20,
+   "elemPts": 15,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T4",
+  "text": "Fraud is rare (2%), so always predicting no fraud already gives 98% accuracy and 0.96 is misleading. Recall of 0.30 means the model misses 70% of fraud, and precision of 0.50 means half the alerts are false alarms.",
+  "out": {
+   "score": 70,
+   "words": 38,
+   "elements": [
+    {
+     "label": "States the real difference is small (2 points)",
+     "re": "2 (percentage )?points|two points|2\\s*%|small|slight",
+     "section": "VIZ-L2-S02",
+     "hit": true
+    },
+    {
+     "label": "Points to the axis not starting at zero",
+     "re": "axis|start(s)? at 95|zero|truncat",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Says the bars exaggerate the gap",
+     "re": "exaggerat|mislead|look(s)? (much |three times )?(bigger|larger|taller)|distort",
+     "section": "VIZ-L2-S02",
+     "hit": true
+    },
+    {
+     "label": "Suggests a fix",
+     "re": "start (it |the axis )?at zero|from zero|dot plot|label|table",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 20,
+   "misPts": 20,
+   "elemPts": 30,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T4",
+  "text": "This is a great model with 96% accuracy.",
+  "out": {
+   "score": 20,
+   "words": 8,
+   "elements": [
+    {
+     "label": "States the real difference is small (2 points)",
+     "re": "2 (percentage )?points|two points|2\\s*%|small|slight",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Points to the axis not starting at zero",
+     "re": "axis|start(s)? at 95|zero|truncat",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Says the bars exaggerate the gap",
+     "re": "exaggerat|mislead|look(s)? (much |three times )?(bigger|larger|taller)|distort",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Suggests a fix",
+     "re": "start (it |the axis )?at zero|from zero|dot plot|label|table",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T4",
+  "text": "The real difference is only 2 percentage points; the y-axis starts at 95% instead of zero, so the bars exaggerate the gap. Start the axis at zero or use a dot plot with labels.",
+  "out": {
+   "score": 100,
+   "words": 34,
+   "elements": [
+    {
+     "label": "States the real difference is small (2 points)",
+     "re": "2 (percentage )?points|two points|2\\s*%|small|slight",
+     "section": "VIZ-L2-S02",
+     "hit": true
+    },
+    {
+     "label": "Points to the axis not starting at zero",
+     "re": "axis|start(s)? at 95|zero|truncat",
+     "section": "VIZ-L2-S02",
+     "hit": true
+    },
+    {
+     "label": "Says the bars exaggerate the gap",
+     "re": "exaggerat|mislead|look(s)? (much |three times )?(bigger|larger|taller)|distort",
+     "section": "VIZ-L2-S02",
+     "hit": true
+    },
+    {
+     "label": "Suggests a fix",
+     "re": "start (it |the axis )?at zero|from zero|dot plot|label|table",
+     "section": "VIZ-L2-S02",
+     "hit": true
+    }
+   ],
+   "lenPts": 20,
+   "misPts": 20,
+   "elemPts": 60,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T4",
+  "text": "Product B is three times better than product A.",
+  "out": {
+   "score": 10,
+   "words": 9,
+   "elements": [
+    {
+     "label": "States the real difference is small (2 points)",
+     "re": "2 (percentage )?points|two points|2\\s*%|small|slight",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Points to the axis not starting at zero",
+     "re": "axis|start(s)? at 95|zero|truncat",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Says the bars exaggerate the gap",
+     "re": "exaggerat|mislead|look(s)? (much |three times )?(bigger|larger|taller)|distort",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Suggests a fix",
+     "re": "start (it |the axis )?at zero|from zero|dot plot|label|table",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 10,
+   "elemPts": 0,
+   "misFound": [
+    {
+     "re": "(three|3) times (better|higher|more|as)",
+     "mis": "M-AXIS-TRUNC"
+    }
+   ]
+  }
+ },
+ {
+  "task": "T4",
+  "text": "pandas skipped the 30% missing values at first, so 42,000 is the mean of known incomes. Filling with 0 pulls the mean down to 29,400; investigate why values are missing or impute with the median.",
+  "out": {
+   "score": 40,
+   "words": 37,
+   "elements": [
+    {
+     "label": "States the real difference is small (2 points)",
+     "re": "2 (percentage )?points|two points|2\\s*%|small|slight",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Points to the axis not starting at zero",
+     "re": "axis|start(s)? at 95|zero|truncat",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Says the bars exaggerate the gap",
+     "re": "exaggerat|mislead|look(s)? (much |three times )?(bigger|larger|taller)|distort",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Suggests a fix",
+     "re": "start (it |the axis )?at zero|from zero|dot plot|label|table",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 20,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T4",
+  "text": "The decision tree is overfitting: training accuracy 1.00 but test 0.71, a big gap on unseen data. Limit max_depth or use cross-validation.",
+  "out": {
+   "score": 30,
+   "words": 23,
+   "elements": [
+    {
+     "label": "States the real difference is small (2 points)",
+     "re": "2 (percentage )?points|two points|2\\s*%|small|slight",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Points to the axis not starting at zero",
+     "re": "axis|start(s)? at 95|zero|truncat",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Says the bars exaggerate the gap",
+     "re": "exaggerat|mislead|look(s)? (much |three times )?(bigger|larger|taller)|distort",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Suggests a fix",
+     "re": "start (it |the axis )?at zero|from zero|dot plot|label|table",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 10,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T4",
+  "text": "Perfect model, 100% accuracy.",
+  "out": {
+   "score": 20,
+   "words": 4,
+   "elements": [
+    {
+     "label": "States the real difference is small (2 points)",
+     "re": "2 (percentage )?points|two points|2\\s*%|small|slight",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Points to the axis not starting at zero",
+     "re": "axis|start(s)? at 95|zero|truncat",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Says the bars exaggerate the gap",
+     "re": "exaggerat|mislead|look(s)? (much |three times )?(bigger|larger|taller)|distort",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    },
+    {
+     "label": "Suggests a fix",
+     "re": "start (it |the axis )?at zero|from zero|dot plot|label|table",
+     "section": "VIZ-L2-S02",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T5",
+  "text": "",
+  "out": {
+   "score": 20,
+   "words": 0,
+   "elements": [
+    {
+     "label": "Says pandas skipped the missing values at first",
+     "re": "skip|ignor|exclud|non-missing|only (the )?(known|available)",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Says filling with 0 pulls the mean down",
+     "re": "(zero|0)[^.]*(lower|bias|pull|drag|reduc)|(lower|bias|pull|drag|reduc)[^.]*(zero|0)",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Mentions how much is missing (30%)",
+     "re": "30",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Suggests a better approach",
+     "re": "median|imput|indicator|drop|investigat|why (they are|values are|it is) missing",
+     "section": "WRG-L2-S03",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T5",
+  "text": "ok",
+  "out": {
+   "score": 20,
+   "words": 1,
+   "elements": [
+    {
+     "label": "Says pandas skipped the missing values at first",
+     "re": "skip|ignor|exclud|non-missing|only (the )?(known|available)",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Says filling with 0 pulls the mean down",
+     "re": "(zero|0)[^.]*(lower|bias|pull|drag|reduc)|(lower|bias|pull|drag|reduc)[^.]*(zero|0)",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Mentions how much is missing (30%)",
+     "re": "30",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Suggests a better approach",
+     "re": "median|imput|indicator|drop|investigat|why (they are|values are|it is) missing",
+     "section": "WRG-L2-S03",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T5",
+  "text": "The merge is broken.",
+  "out": {
+   "score": 20,
+   "words": 4,
+   "elements": [
+    {
+     "label": "Says pandas skipped the missing values at first",
+     "re": "skip|ignor|exclud|non-missing|only (the )?(known|available)",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Says filling with 0 pulls the mean down",
+     "re": "(zero|0)[^.]*(lower|bias|pull|drag|reduc)|(lower|bias|pull|drag|reduc)[^.]*(zero|0)",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Mentions how much is missing (30%)",
+     "re": "30",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Suggests a better approach",
+     "re": "median|imput|indicator|drop|investigat|why (they are|values are|it is) missing",
+     "section": "WRG-L2-S03",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T5",
+  "text": "The customers table has duplicated customer_id values, so each order matches several customer rows and the merge creates one row per match. Check with customers.customer_id.duplicated().sum() or merge(..., validate=\"many_to_one\"), otherwise totals will be double counted.",
+  "out": {
+   "score": 40,
+   "words": 41,
+   "elements": [
+    {
+     "label": "Says pandas skipped the missing values at first",
+     "re": "skip|ignor|exclud|non-missing|only (the )?(known|available)",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Says filling with 0 pulls the mean down",
+     "re": "(zero|0)[^.]*(lower|bias|pull|drag|reduc)|(lower|bias|pull|drag|reduc)[^.]*(zero|0)",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Mentions how much is missing (30%)",
+     "re": "30",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Suggests a better approach",
+     "re": "median|imput|indicator|drop|investigat|why (they are|values are|it is) missing",
+     "section": "WRG-L2-S03",
+     "hit": false
+    }
+   ],
+   "lenPts": 20,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T5",
+  "text": "There is a bug in pandas, the merge is wrong.",
+  "out": {
+   "score": 20,
+   "words": 10,
+   "elements": [
+    {
+     "label": "Says pandas skipped the missing values at first",
+     "re": "skip|ignor|exclud|non-missing|only (the )?(known|available)",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Says filling with 0 pulls the mean down",
+     "re": "(zero|0)[^.]*(lower|bias|pull|drag|reduc)|(lower|bias|pull|drag|reduc)[^.]*(zero|0)",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Mentions how much is missing (30%)",
+     "re": "30",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Suggests a better approach",
+     "re": "median|imput|indicator|drop|investigat|why (they are|values are|it is) missing",
+     "section": "WRG-L2-S03",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T5",
+  "text": "The scaler was fitted on all the data before the split, so test set statistics leaked into training and the 0.93 score is too optimistic. Split first and fit the scaler on the training data only, ideally inside a pipeline.",
+  "out": {
+   "score": 40,
+   "words": 40,
+   "elements": [
+    {
+     "label": "Says pandas skipped the missing values at first",
+     "re": "skip|ignor|exclud|non-missing|only (the )?(known|available)",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Says filling with 0 pulls the mean down",
+     "re": "(zero|0)[^.]*(lower|bias|pull|drag|reduc)|(lower|bias|pull|drag|reduc)[^.]*(zero|0)",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Mentions how much is missing (30%)",
+     "re": "30",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Suggests a better approach",
+     "re": "median|imput|indicator|drop|investigat|why (they are|values are|it is) missing",
+     "section": "WRG-L2-S03",
+     "hit": false
+    }
+   ],
+   "lenPts": 20,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T5",
+  "text": "No problem here, scaling does not use the labels so it is fine.",
+  "out": {
+   "score": 30,
+   "words": 13,
+   "elements": [
+    {
+     "label": "Says pandas skipped the missing values at first",
+     "re": "skip|ignor|exclud|non-missing|only (the )?(known|available)",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Says filling with 0 pulls the mean down",
+     "re": "(zero|0)[^.]*(lower|bias|pull|drag|reduc)|(lower|bias|pull|drag|reduc)[^.]*(zero|0)",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Mentions how much is missing (30%)",
+     "re": "30",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Suggests a better approach",
+     "re": "median|imput|indicator|drop|investigat|why (they are|values are|it is) missing",
+     "section": "WRG-L2-S03",
+     "hit": false
+    }
+   ],
+   "lenPts": 10,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T5",
+  "text": "Fraud is rare (2%), so always predicting no fraud already gives 98% accuracy and 0.96 is misleading. Recall of 0.30 means the model misses 70% of fraud, and precision of 0.50 means half the alerts are false alarms.",
+  "out": {
+   "score": 55,
+   "words": 38,
+   "elements": [
+    {
+     "label": "Says pandas skipped the missing values at first",
+     "re": "skip|ignor|exclud|non-missing|only (the )?(known|available)",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Says filling with 0 pulls the mean down",
+     "re": "(zero|0)[^.]*(lower|bias|pull|drag|reduc)|(lower|bias|pull|drag|reduc)[^.]*(zero|0)",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Mentions how much is missing (30%)",
+     "re": "30",
+     "section": "WRG-L2-S03",
+     "hit": true
+    },
+    {
+     "label": "Suggests a better approach",
+     "re": "median|imput|indicator|drop|investigat|why (they are|values are|it is) missing",
+     "section": "WRG-L2-S03",
+     "hit": false
+    }
+   ],
+   "lenPts": 20,
+   "misPts": 20,
+   "elemPts": 15,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T5",
+  "text": "This is a great model with 96% accuracy.",
+  "out": {
+   "score": 20,
+   "words": 8,
+   "elements": [
+    {
+     "label": "Says pandas skipped the missing values at first",
+     "re": "skip|ignor|exclud|non-missing|only (the )?(known|available)",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Says filling with 0 pulls the mean down",
+     "re": "(zero|0)[^.]*(lower|bias|pull|drag|reduc)|(lower|bias|pull|drag|reduc)[^.]*(zero|0)",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Mentions how much is missing (30%)",
+     "re": "30",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Suggests a better approach",
+     "re": "median|imput|indicator|drop|investigat|why (they are|values are|it is) missing",
+     "section": "WRG-L2-S03",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T5",
+  "text": "The real difference is only 2 percentage points; the y-axis starts at 95% instead of zero, so the bars exaggerate the gap. Start the axis at zero or use a dot plot with labels.",
+  "out": {
+   "score": 40,
+   "words": 34,
+   "elements": [
+    {
+     "label": "Says pandas skipped the missing values at first",
+     "re": "skip|ignor|exclud|non-missing|only (the )?(known|available)",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Says filling with 0 pulls the mean down",
+     "re": "(zero|0)[^.]*(lower|bias|pull|drag|reduc)|(lower|bias|pull|drag|reduc)[^.]*(zero|0)",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Mentions how much is missing (30%)",
+     "re": "30",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Suggests a better approach",
+     "re": "median|imput|indicator|drop|investigat|why (they are|values are|it is) missing",
+     "section": "WRG-L2-S03",
+     "hit": false
+    }
+   ],
+   "lenPts": 20,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T5",
+  "text": "Product B is three times better than product A.",
+  "out": {
+   "score": 20,
+   "words": 9,
+   "elements": [
+    {
+     "label": "Says pandas skipped the missing values at first",
+     "re": "skip|ignor|exclud|non-missing|only (the )?(known|available)",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Says filling with 0 pulls the mean down",
+     "re": "(zero|0)[^.]*(lower|bias|pull|drag|reduc)|(lower|bias|pull|drag|reduc)[^.]*(zero|0)",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Mentions how much is missing (30%)",
+     "re": "30",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Suggests a better approach",
+     "re": "median|imput|indicator|drop|investigat|why (they are|values are|it is) missing",
+     "section": "WRG-L2-S03",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T5",
+  "text": "pandas skipped the 30% missing values at first, so 42,000 is the mean of known incomes. Filling with 0 pulls the mean down to 29,400; investigate why values are missing or impute with the median.",
+  "out": {
+   "score": 100,
+   "words": 37,
+   "elements": [
+    {
+     "label": "Says pandas skipped the missing values at first",
+     "re": "skip|ignor|exclud|non-missing|only (the )?(known|available)",
+     "section": "WRG-L2-S03",
+     "hit": true
+    },
+    {
+     "label": "Says filling with 0 pulls the mean down",
+     "re": "(zero|0)[^.]*(lower|bias|pull|drag|reduc)|(lower|bias|pull|drag|reduc)[^.]*(zero|0)",
+     "section": "WRG-L2-S03",
+     "hit": true
+    },
+    {
+     "label": "Mentions how much is missing (30%)",
+     "re": "30",
+     "section": "WRG-L2-S03",
+     "hit": true
+    },
+    {
+     "label": "Suggests a better approach",
+     "re": "median|imput|indicator|drop|investigat|why (they are|values are|it is) missing",
+     "section": "WRG-L2-S03",
+     "hit": true
+    }
+   ],
+   "lenPts": 20,
+   "misPts": 20,
+   "elemPts": 60,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T5",
+  "text": "The decision tree is overfitting: training accuracy 1.00 but test 0.71, a big gap on unseen data. Limit max_depth or use cross-validation.",
+  "out": {
+   "score": 30,
+   "words": 23,
+   "elements": [
+    {
+     "label": "Says pandas skipped the missing values at first",
+     "re": "skip|ignor|exclud|non-missing|only (the )?(known|available)",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Says filling with 0 pulls the mean down",
+     "re": "(zero|0)[^.]*(lower|bias|pull|drag|reduc)|(lower|bias|pull|drag|reduc)[^.]*(zero|0)",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Mentions how much is missing (30%)",
+     "re": "30",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Suggests a better approach",
+     "re": "median|imput|indicator|drop|investigat|why (they are|values are|it is) missing",
+     "section": "WRG-L2-S03",
+     "hit": false
+    }
+   ],
+   "lenPts": 10,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T5",
+  "text": "Perfect model, 100% accuracy.",
+  "out": {
+   "score": 20,
+   "words": 4,
+   "elements": [
+    {
+     "label": "Says pandas skipped the missing values at first",
+     "re": "skip|ignor|exclud|non-missing|only (the )?(known|available)",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Says filling with 0 pulls the mean down",
+     "re": "(zero|0)[^.]*(lower|bias|pull|drag|reduc)|(lower|bias|pull|drag|reduc)[^.]*(zero|0)",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Mentions how much is missing (30%)",
+     "re": "30",
+     "section": "WRG-L2-S03",
+     "hit": false
+    },
+    {
+     "label": "Suggests a better approach",
+     "re": "median|imput|indicator|drop|investigat|why (they are|values are|it is) missing",
+     "section": "WRG-L2-S03",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T6",
+  "text": "",
+  "out": {
+   "score": 20,
+   "words": 0,
+   "elements": [
+    {
+     "label": "Names overfitting",
+     "re": "overfit|over-fit|memori",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Points to the train-test gap",
+     "re": "gap|1\\.00|0\\.71|difference|much lower",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Gives a fix",
+     "re": "max_depth|depth|prun|regulari|simpler|cross-valid|more data|min_samples",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Refers to performance on new data",
+     "re": "new|unseen|generali",
+     "section": "MLW-L2-S01",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T6",
+  "text": "ok",
+  "out": {
+   "score": 20,
+   "words": 1,
+   "elements": [
+    {
+     "label": "Names overfitting",
+     "re": "overfit|over-fit|memori",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Points to the train-test gap",
+     "re": "gap|1\\.00|0\\.71|difference|much lower",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Gives a fix",
+     "re": "max_depth|depth|prun|regulari|simpler|cross-valid|more data|min_samples",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Refers to performance on new data",
+     "re": "new|unseen|generali",
+     "section": "MLW-L2-S01",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T6",
+  "text": "The merge is broken.",
+  "out": {
+   "score": 20,
+   "words": 4,
+   "elements": [
+    {
+     "label": "Names overfitting",
+     "re": "overfit|over-fit|memori",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Points to the train-test gap",
+     "re": "gap|1\\.00|0\\.71|difference|much lower",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Gives a fix",
+     "re": "max_depth|depth|prun|regulari|simpler|cross-valid|more data|min_samples",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Refers to performance on new data",
+     "re": "new|unseen|generali",
+     "section": "MLW-L2-S01",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T6",
+  "text": "The customers table has duplicated customer_id values, so each order matches several customer rows and the merge creates one row per match. Check with customers.customer_id.duplicated().sum() or merge(..., validate=\"many_to_one\"), otherwise totals will be double counted.",
+  "out": {
+   "score": 40,
+   "words": 41,
+   "elements": [
+    {
+     "label": "Names overfitting",
+     "re": "overfit|over-fit|memori",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Points to the train-test gap",
+     "re": "gap|1\\.00|0\\.71|difference|much lower",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Gives a fix",
+     "re": "max_depth|depth|prun|regulari|simpler|cross-valid|more data|min_samples",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Refers to performance on new data",
+     "re": "new|unseen|generali",
+     "section": "MLW-L2-S01",
+     "hit": false
+    }
+   ],
+   "lenPts": 20,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T6",
+  "text": "There is a bug in pandas, the merge is wrong.",
+  "out": {
+   "score": 20,
+   "words": 10,
+   "elements": [
+    {
+     "label": "Names overfitting",
+     "re": "overfit|over-fit|memori",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Points to the train-test gap",
+     "re": "gap|1\\.00|0\\.71|difference|much lower",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Gives a fix",
+     "re": "max_depth|depth|prun|regulari|simpler|cross-valid|more data|min_samples",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Refers to performance on new data",
+     "re": "new|unseen|generali",
+     "section": "MLW-L2-S01",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T6",
+  "text": "The scaler was fitted on all the data before the split, so test set statistics leaked into training and the 0.93 score is too optimistic. Split first and fit the scaler on the training data only, ideally inside a pipeline.",
+  "out": {
+   "score": 40,
+   "words": 40,
+   "elements": [
+    {
+     "label": "Names overfitting",
+     "re": "overfit|over-fit|memori",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Points to the train-test gap",
+     "re": "gap|1\\.00|0\\.71|difference|much lower",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Gives a fix",
+     "re": "max_depth|depth|prun|regulari|simpler|cross-valid|more data|min_samples",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Refers to performance on new data",
+     "re": "new|unseen|generali",
+     "section": "MLW-L2-S01",
+     "hit": false
+    }
+   ],
+   "lenPts": 20,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T6",
+  "text": "No problem here, scaling does not use the labels so it is fine.",
+  "out": {
+   "score": 30,
+   "words": 13,
+   "elements": [
+    {
+     "label": "Names overfitting",
+     "re": "overfit|over-fit|memori",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Points to the train-test gap",
+     "re": "gap|1\\.00|0\\.71|difference|much lower",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Gives a fix",
+     "re": "max_depth|depth|prun|regulari|simpler|cross-valid|more data|min_samples",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Refers to performance on new data",
+     "re": "new|unseen|generali",
+     "section": "MLW-L2-S01",
+     "hit": false
+    }
+   ],
+   "lenPts": 10,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T6",
+  "text": "Fraud is rare (2%), so always predicting no fraud already gives 98% accuracy and 0.96 is misleading. Recall of 0.30 means the model misses 70% of fraud, and precision of 0.50 means half the alerts are false alarms.",
+  "out": {
+   "score": 40,
+   "words": 38,
+   "elements": [
+    {
+     "label": "Names overfitting",
+     "re": "overfit|over-fit|memori",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Points to the train-test gap",
+     "re": "gap|1\\.00|0\\.71|difference|much lower",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Gives a fix",
+     "re": "max_depth|depth|prun|regulari|simpler|cross-valid|more data|min_samples",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Refers to performance on new data",
+     "re": "new|unseen|generali",
+     "section": "MLW-L2-S01",
+     "hit": false
+    }
+   ],
+   "lenPts": 20,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T6",
+  "text": "This is a great model with 96% accuracy.",
+  "out": {
+   "score": 10,
+   "words": 8,
+   "elements": [
+    {
+     "label": "Names overfitting",
+     "re": "overfit|over-fit|memori",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Points to the train-test gap",
+     "re": "gap|1\\.00|0\\.71|difference|much lower",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Gives a fix",
+     "re": "max_depth|depth|prun|regulari|simpler|cross-valid|more data|min_samples",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Refers to performance on new data",
+     "re": "new|unseen|generali",
+     "section": "MLW-L2-S01",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 10,
+   "elemPts": 0,
+   "misFound": [
+    {
+     "re": "(great|excellent|perfect) (model|classifier|result)",
+     "mis": "M-TRAIN-EVAL"
+    }
+   ]
+  }
+ },
+ {
+  "task": "T6",
+  "text": "The real difference is only 2 percentage points; the y-axis starts at 95% instead of zero, so the bars exaggerate the gap. Start the axis at zero or use a dot plot with labels.",
+  "out": {
+   "score": 55,
+   "words": 34,
+   "elements": [
+    {
+     "label": "Names overfitting",
+     "re": "overfit|over-fit|memori",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Points to the train-test gap",
+     "re": "gap|1\\.00|0\\.71|difference|much lower",
+     "section": "EVL-L2-S01",
+     "hit": true
+    },
+    {
+     "label": "Gives a fix",
+     "re": "max_depth|depth|prun|regulari|simpler|cross-valid|more data|min_samples",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Refers to performance on new data",
+     "re": "new|unseen|generali",
+     "section": "MLW-L2-S01",
+     "hit": false
+    }
+   ],
+   "lenPts": 20,
+   "misPts": 20,
+   "elemPts": 15,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T6",
+  "text": "Product B is three times better than product A.",
+  "out": {
+   "score": 20,
+   "words": 9,
+   "elements": [
+    {
+     "label": "Names overfitting",
+     "re": "overfit|over-fit|memori",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Points to the train-test gap",
+     "re": "gap|1\\.00|0\\.71|difference|much lower",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Gives a fix",
+     "re": "max_depth|depth|prun|regulari|simpler|cross-valid|more data|min_samples",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Refers to performance on new data",
+     "re": "new|unseen|generali",
+     "section": "MLW-L2-S01",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T6",
+  "text": "pandas skipped the 30% missing values at first, so 42,000 is the mean of known incomes. Filling with 0 pulls the mean down to 29,400; investigate why values are missing or impute with the median.",
+  "out": {
+   "score": 40,
+   "words": 37,
+   "elements": [
+    {
+     "label": "Names overfitting",
+     "re": "overfit|over-fit|memori",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Points to the train-test gap",
+     "re": "gap|1\\.00|0\\.71|difference|much lower",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Gives a fix",
+     "re": "max_depth|depth|prun|regulari|simpler|cross-valid|more data|min_samples",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Refers to performance on new data",
+     "re": "new|unseen|generali",
+     "section": "MLW-L2-S01",
+     "hit": false
+    }
+   ],
+   "lenPts": 20,
+   "misPts": 20,
+   "elemPts": 0,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T6",
+  "text": "The decision tree is overfitting: training accuracy 1.00 but test 0.71, a big gap on unseen data. Limit max_depth or use cross-validation.",
+  "out": {
+   "score": 90,
+   "words": 23,
+   "elements": [
+    {
+     "label": "Names overfitting",
+     "re": "overfit|over-fit|memori",
+     "section": "EVL-L2-S01",
+     "hit": true
+    },
+    {
+     "label": "Points to the train-test gap",
+     "re": "gap|1\\.00|0\\.71|difference|much lower",
+     "section": "EVL-L2-S01",
+     "hit": true
+    },
+    {
+     "label": "Gives a fix",
+     "re": "max_depth|depth|prun|regulari|simpler|cross-valid|more data|min_samples",
+     "section": "EVL-L2-S01",
+     "hit": true
+    },
+    {
+     "label": "Refers to performance on new data",
+     "re": "new|unseen|generali",
+     "section": "MLW-L2-S01",
+     "hit": true
+    }
+   ],
+   "lenPts": 10,
+   "misPts": 20,
+   "elemPts": 60,
+   "misFound": []
+  }
+ },
+ {
+  "task": "T6",
+  "text": "Perfect model, 100% accuracy.",
+  "out": {
+   "score": 10,
+   "words": 4,
+   "elements": [
+    {
+     "label": "Names overfitting",
+     "re": "overfit|over-fit|memori",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Points to the train-test gap",
+     "re": "gap|1\\.00|0\\.71|difference|much lower",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Gives a fix",
+     "re": "max_depth|depth|prun|regulari|simpler|cross-valid|more data|min_samples",
+     "section": "EVL-L2-S01",
+     "hit": false
+    },
+    {
+     "label": "Refers to performance on new data",
+     "re": "new|unseen|generali",
+     "section": "MLW-L2-S01",
+     "hit": false
+    }
+   ],
+   "lenPts": 0,
+   "misPts": 10,
+   "elemPts": 0,
+   "misFound": [
+    {
+     "re": "(great|excellent|perfect) (model|classifier|result)",
+     "mis": "M-TRAIN-EVAL"
+    }
+   ]
+  }
+ }
+]

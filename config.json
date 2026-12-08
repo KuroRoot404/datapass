@@ -1,0 +1,24 @@
+{
+  "_comment": "Every model parameter lives here. Changing one needs a written reason in the pull request.",
+  "content_file": "data/datapass_content_bank.json",
+  "database_file": "local-data/datapass.db",
+  "demo_database_file": "local-data/demo.db",
+  "difficulty": { "k_shrink": 8 },
+  "diagnostic": { "theta_start": 2.5, "se_stop": 0.75, "min_items": 2, "max_items": 4, "slope": 1.7, "step": 1.2 },
+  "mastery": { "window": 20, "recent": 8, "recent_weight": 0.7 },
+  "states": { "ready": 0.8, "almost": 0.7, "consolidate": 0.5 },
+  "sm2": { "ef_start": 2.5, "ef_min": 1.3, "ef_max": 2.8 },
+  "tutor": { "min_score": 2.2, "strong_field_weight": 3, "bm25_k1": 1.4, "bm25_b": 0.75, "level_bonus": 0.15 },
+  "rubric": { "elements_points": 60, "length_points": 20, "misconception_points": 20, "min_words": 25, "max_words": 90 },
+  "collaboration": { "helper_min_mastery": 0.8, "helper_min_answers": 5 },
+  "llm": {
+    "_comment": "provider: mock (offline, deterministic, for demos and tests), anthropic or ollama. Pin the exact model version before experiments.",
+    "provider": "mock",
+    "model": "claude-sonnet-5-5",
+    "ollama_model": "llama3.1:8b",
+    "ollama_url": "http://localhost:11434/api/chat",
+    "temperature": 0,
+    "max_tokens": 400,
+    "api_key_env": "ANTHROPIC_API_KEY"
+  }
+}

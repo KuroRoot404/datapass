@@ -1,0 +1,2126 @@
+{
+ "COMPS": {
+  "PY": {
+   "name": "Python foundations",
+   "short": "Python"
+  },
+  "WRG": {
+   "name": "Data wrangling with pandas",
+   "short": "Wrangling"
+  },
+  "VIZ": {
+   "name": "Visualisation",
+   "short": "Visualisation"
+  },
+  "MLW": {
+   "name": "Machine learning workflow",
+   "short": "ML workflow"
+  },
+  "EVL": {
+   "name": "Model evaluation",
+   "short": "Evaluation"
+  }
+ },
+ "LEVELS": {
+  "1": "L1 Foundations",
+  "2": "L2 Core",
+  "3": "L3 Intermediate",
+  "4": "L4 Advanced"
+ },
+ "SECTIONS": [
+  {
+   "id": "PY-L1-S01",
+   "comp": "PY",
+   "level": 1,
+   "course": "Python basics",
+   "title": "Indexing and slicing",
+   "objective": "Predict what an index or a slice returns",
+   "body": "Python counts positions from 0, so x[0] is the first element. A slice x[a:b] starts at position a and stops just before position b, so it returns b - a elements. Negative positions count from the end: x[-1] is the last element and x[-3:] the last three.",
+   "example": "x = [10, 20, 30, 40, 50]: x[1:3] is [20, 30] and x[-2:] is [40, 50].",
+   "keywords": [
+    "index",
+    "indexing",
+    "slice",
+    "slicing",
+    "zero-based",
+    "position",
+    "negative index",
+    "list",
+    "string",
+    "element",
+    "include",
+    "exclude",
+    "end"
+   ]
+  },
+  {
+   "id": "PY-L1-S02",
+   "comp": "PY",
+   "level": 1,
+   "course": "Python basics",
+   "title": "Data types and conversion",
+   "objective": "Predict how Python combines values of different types",
+   "body": "The + operator adds numbers but joins strings, so \"3\" + \"4\" is \"34\". Multiplying a string by an integer repeats it. Values read from files or forms are often strings: convert them with int() or float() before doing arithmetic, and check df.dtypes in pandas.",
+   "example": "int(\"3\") + 4 is 7, but \"3\" * 2 is \"33\".",
+   "keywords": [
+    "type",
+    "dtype",
+    "string",
+    "strings",
+    "str",
+    "int",
+    "float",
+    "conversion",
+    "convert",
+    "cast",
+    "concatenate",
+    "astype",
+    "numbers",
+    "numeric",
+    "to_numeric",
+    "text"
+   ]
+  },
+  {
+   "id": "PY-L2-S03",
+   "comp": "PY",
+   "level": 2,
+   "course": "Python basics",
+   "title": "Mutability, aliasing and copies",
+   "objective": "Recognise when two names point to the same object",
+   "body": "Assignment never copies: after b = a, both names refer to the same list or DataFrame, so changing one changes \"the other\". Lists, dictionaries and DataFrames are mutable. When you need an independent copy, use a.copy() (or list(a)), and df.copy() in pandas.",
+   "example": "a = [1, 2]; b = a; b.append(3) leaves a equal to [1, 2, 3].",
+   "keywords": [
+    "mutable",
+    "mutability",
+    "alias",
+    "aliasing",
+    "copy",
+    "reference",
+    "assignment",
+    "same object",
+    "list",
+    "dataframe"
+   ]
+  },
+  {
+   "id": "PY-L2-S04",
+   "comp": "PY",
+   "level": 2,
+   "course": "Python basics",
+   "title": "Functions: return versus print",
+   "objective": "Distinguish a function that returns a value from one that only displays it",
+   "body": "print() shows a value on screen; return hands a value back to the caller. A function without a return statement returns None, so its result cannot be stored or reused. Functions used with pandas .apply() must return a value.",
+   "example": "def double(x): print(x * 2) displays 6 for double(3), but y = double(3) stores None.",
+   "keywords": [
+    "function",
+    "return",
+    "print",
+    "none",
+    "def",
+    "apply",
+    "output",
+    "result"
+   ]
+  },
+  {
+   "id": "PY-L3-S05",
+   "comp": "PY",
+   "level": 3,
+   "course": "Numerical Python",
+   "title": "Lists versus NumPy arrays",
+   "objective": "Predict element-wise behaviour of arrays and the different behaviour of lists",
+   "body": "Arithmetic on a NumPy array or a pandas Series works element by element: np.array([1, 2, 3]) * 2 is [2, 4, 6]. The same operators on a Python list mean something else: [1, 2, 3] * 2 repeats the list. Vectorised array operations are also much faster than Python loops on large data.",
+   "example": "[1, 2, 3] + [4] is [1, 2, 3, 4]; np.array([1, 2, 3]) + 4 is [5, 6, 7].",
+   "keywords": [
+    "numpy",
+    "array",
+    "list",
+    "element-wise",
+    "vectorised",
+    "vectorized",
+    "broadcast",
+    "loop",
+    "series"
+   ]
+  },
+  {
+   "id": "WRG-L1-S01",
+   "comp": "WRG",
+   "level": 1,
+   "course": "pandas basics",
+   "title": "Filtering rows with boolean masks",
+   "objective": "Combine conditions to filter a DataFrame",
+   "body": "df[condition] keeps the rows where the condition is True. Combine conditions with & (and) and | (or), wrapping each condition in parentheses because of operator precedence. The Python keywords and / or do not work element-wise on a Series and raise a ValueError.",
+   "example": "df[(df.age > 30) & (df.city == 'A')] keeps rows older than 30 in city A.",
+   "keywords": [
+    "filter",
+    "mask",
+    "boolean",
+    "pandas",
+    "dataframe",
+    "rows",
+    "condition",
+    "conditions",
+    "and",
+    "or",
+    "subset",
+    "select",
+    "ambiguous",
+    "truth value",
+    "valueerror",
+    "series"
+   ]
+  },
+  {
+   "id": "WRG-L2-S02",
+   "comp": "WRG",
+   "level": 2,
+   "course": "pandas basics",
+   "title": "groupby and aggregation",
+   "objective": "Predict the output of a grouped aggregation",
+   "body": "df.groupby('g')['x'].mean() splits rows by the values of g, computes the mean of x within each group, and returns one row per group. The number of output rows equals the number of distinct groups, not the number of input rows. Use .size() to count rows per group and .agg() for several summaries at once.",
+   "example": "Teams x and y across 5 rows: groupby('team') returns 2 rows.",
+   "keywords": [
+    "groupby",
+    "group by",
+    "aggregate",
+    "aggregation",
+    "mean",
+    "sum",
+    "size",
+    "agg",
+    "pandas",
+    "split apply combine"
+   ]
+  },
+  {
+   "id": "WRG-L2-S03",
+   "comp": "WRG",
+   "level": 2,
+   "course": "Data cleaning",
+   "title": "Missing values",
+   "objective": "Predict how summaries treat missing values and choose how to handle them",
+   "body": "pandas skips NaN by default: s.mean() averages only non-missing values, s.count() counts them and len(s) counts all rows. Filling missing values with 0 is not neutral: it pulls the mean down and changes every summary. Before filling or dropping, find out why values are missing and how many.",
+   "example": "pd.Series([10, None, 20, None, 30]).mean() is 20.0, but .fillna(0).mean() is 12.0.",
+   "keywords": [
+    "missing",
+    "nan",
+    "na",
+    "null",
+    "none",
+    "fillna",
+    "dropna",
+    "isna",
+    "count",
+    "impute",
+    "cleaning"
+   ]
+  },
+  {
+   "id": "WRG-L3-S04",
+   "comp": "WRG",
+   "level": 3,
+   "course": "Combining data",
+   "title": "Joins and row counts",
+   "objective": "Predict the number of rows after an inner or left join",
+   "body": "A join matches rows on a key. If a key appears several times in one table, each match produces its own output row, so a join can add rows. An inner join keeps only keys found in both tables; a left join keeps every row of the left table and fills missing matches with NaN. Check key uniqueness with .duplicated() or merge(..., validate='one_to_one').",
+   "example": "Customer 1 with two orders appears twice after the join.",
+   "keywords": [
+    "join",
+    "merge",
+    "inner",
+    "left",
+    "key",
+    "rows",
+    "duplicate",
+    "one-to-many",
+    "validate",
+    "combine"
+   ]
+  },
+  {
+   "id": "WRG-L3-S05",
+   "comp": "WRG",
+   "level": 3,
+   "course": "pandas basics",
+   "title": "loc versus iloc: labels versus positions",
+   "objective": "Select rows by label or by position without confusing the two",
+   "body": ".loc selects by index label and .iloc by integer position. After sorting, filtering or setting a custom index, labels and positions no longer match. df.iloc[0] is always the first row as currently ordered; df.loc[0] is the row whose label is 0, wherever it is.",
+   "example": "s = pd.Series([10, 20, 30], index=[2, 0, 1]): s.loc[0] is 20 and s.iloc[0] is 10.",
+   "keywords": [
+    "loc",
+    "iloc",
+    "label",
+    "position",
+    "index",
+    "row",
+    "select",
+    "sort",
+    "reset_index"
+   ]
+  },
+  {
+   "id": "VIZ-L1-S01",
+   "comp": "VIZ",
+   "level": 1,
+   "course": "Chart choice",
+   "title": "Choosing a chart for the question",
+   "objective": "Match the chart type to the question being asked",
+   "body": "Start from the question, not the chart. Change over time: a line chart. Comparing amounts across categories: a bar chart. The shape of one numeric variable: a histogram or box plot. The relationship between two numeric variables: a scatter plot. Pie charts only work for a few parts of one whole.",
+   "example": "Monthly revenue over three years is a line chart; revenue by region this year is a bar chart.",
+   "keywords": [
+    "chart",
+    "plot",
+    "line",
+    "bar",
+    "scatter",
+    "histogram",
+    "pie",
+    "choose",
+    "visualisation",
+    "visualization"
+   ]
+  },
+  {
+   "id": "VIZ-L2-S02",
+   "comp": "VIZ",
+   "level": 2,
+   "course": "Honest charts",
+   "title": "Truncated axes and misleading scales",
+   "objective": "Spot and fix axis choices that exaggerate differences",
+   "body": "Bar length encodes value, so a bar chart's value axis must start at zero; otherwise small differences look huge. Line charts may zoom in, but label the axis clearly. Compare the numbers themselves, not the visual impression, and prefer a dot plot when the range of interest is narrow.",
+   "example": "Bars of 96% and 98% on an axis from 95% look three times different; the real gap is 2 points.",
+   "keywords": [
+    "axis",
+    "truncated",
+    "zero",
+    "scale",
+    "misleading",
+    "exaggerate",
+    "y-axis",
+    "ylim",
+    "honest"
+   ]
+  },
+  {
+   "id": "VIZ-L2-S03",
+   "comp": "VIZ",
+   "level": 2,
+   "course": "Distributions",
+   "title": "Histograms and bin width",
+   "objective": "Read a histogram and understand how bin width changes its shape",
+   "body": "A histogram groups a numeric variable into bins and shows how many values fall in each. The data do not change with the number of bins, but the picture does: too few bins hide structure, too many make noise look like signal. A bar chart, by contrast, shows separate categories.",
+   "example": "The same 1,000 delivery times look unimodal with 5 bins and spiky with 200 bins.",
+   "keywords": [
+    "histogram",
+    "bins",
+    "bin width",
+    "distribution",
+    "shape",
+    "hist",
+    "density",
+    "frequency"
+   ]
+  },
+  {
+   "id": "VIZ-L3-S04",
+   "comp": "VIZ",
+   "level": 3,
+   "course": "Large data",
+   "title": "Overplotting",
+   "objective": "Make large scatter plots readable",
+   "body": "With thousands of points, a scatter plot turns into a solid blob and hides where most data are. Use transparency (alpha), smaller markers, a random sample, or a 2-D density such as hexbin. More points drawn does not mean more information shown.",
+   "example": "plt.scatter(x, y, alpha=0.05, s=2) or plt.hexbin(x, y) for 1 million rows.",
+   "keywords": [
+    "overplotting",
+    "scatter",
+    "alpha",
+    "transparency",
+    "hexbin",
+    "density",
+    "large data",
+    "sample",
+    "points"
+   ]
+  },
+  {
+   "id": "VIZ-L3-S05",
+   "comp": "VIZ",
+   "level": 3,
+   "course": "matplotlib",
+   "title": "Figures, axes and subplots",
+   "objective": "Use the matplotlib object interface to place plots in a grid",
+   "body": "fig, ax = plt.subplots() returns one Axes. With several panels, plt.subplots(nrows, ncols) returns an array of Axes: 1-D for a single row or column, 2-D for a grid. Plot on a specific panel with ax[i] or axes[row, col], and set titles and labels on that Axes.",
+   "example": "fig, axes = plt.subplots(2, 2); axes[1, 1].hist(x) draws in the bottom-right panel.",
+   "keywords": [
+    "matplotlib",
+    "subplots",
+    "axes",
+    "figure",
+    "fig",
+    "ax",
+    "grid",
+    "panel",
+    "plt"
+   ]
+  },
+  {
+   "id": "MLW-L2-S01",
+   "comp": "MLW",
+   "level": 2,
+   "course": "Evaluation design",
+   "title": "Why we hold out a test set",
+   "objective": "Explain why a model must be evaluated on data it was not trained on",
+   "body": "A model evaluated on its own training data looks better than it is, because it has already seen those examples. Split the data before modelling, train on the training set only, and use the untouched test set once at the end to estimate performance on new data.",
+   "example": "train_test_split(X, y, test_size=0.2, random_state=0), then fit on X_train only.",
+   "keywords": [
+    "train",
+    "test",
+    "split",
+    "train_test_split",
+    "held-out",
+    "holdout",
+    "evaluate",
+    "new data",
+    "generalise",
+    "generalize"
+   ]
+  },
+  {
+   "id": "MLW-L3-S02",
+   "comp": "MLW",
+   "level": 3,
+   "course": "Evaluation design",
+   "title": "Data leakage",
+   "objective": "Spot information from the test set or from the future leaking into training",
+   "body": "Leakage happens when training uses information that will not be available at prediction time, or that comes from the test set. Fitting a scaler or an imputer on all data before splitting leaks test statistics; fit preprocessing on the training set only, ideally inside a Pipeline. Features recorded after the outcome, such as a closure date when predicting churn, also leak.",
+   "example": "Split first, then scaler.fit(X_train) and scaler.transform(X_test), or use make_pipeline.",
+   "keywords": [
+    "leakage",
+    "leak",
+    "scaler",
+    "preprocessing",
+    "pipeline",
+    "fit",
+    "transform",
+    "split",
+    "future",
+    "feature"
+   ]
+  },
+  {
+   "id": "MLW-L3-S03",
+   "comp": "MLW",
+   "level": 3,
+   "course": "Evaluation design",
+   "title": "Cross-validation",
+   "objective": "Describe what k-fold cross-validation does and why it is used",
+   "body": "k-fold cross-validation splits the training data into k folds. The model is trained k times, each time tested on a different fold, so every row is used for testing exactly once. Averaging the k scores gives a more stable estimate than one split, which matters most on small datasets. It estimates performance; it does not by itself produce a better final model.",
+   "example": "5-fold cross-validation on 1,000 rows tests on 200 rows each time.",
+   "keywords": [
+    "cross-validation",
+    "cross validation",
+    "k-fold",
+    "fold",
+    "cv",
+    "cross_val_score",
+    "estimate",
+    "variance"
+   ]
+  },
+  {
+   "id": "MLW-L2-S04",
+   "comp": "MLW",
+   "level": 2,
+   "course": "Feature engineering",
+   "title": "Encoding categorical variables",
+   "objective": "Choose an encoding that does not invent an order between categories",
+   "body": "Most models need numbers, but coding cities as 0, 1, 2 tells a linear model that city 2 is \"twice\" city 1. For categories without a natural order, use one-hot encoding: one 0/1 column per category (pd.get_dummies or OneHotEncoder). Ordinal codes are fine for ordered categories and for tree models.",
+   "example": "A colour column with 4 categories becomes 4 one-hot columns (3 with drop_first=True).",
+   "keywords": [
+    "categorical",
+    "category",
+    "encoding",
+    "one-hot",
+    "dummy",
+    "get_dummies",
+    "onehotencoder",
+    "label encoding",
+    "ordinal"
+   ]
+  },
+  {
+   "id": "MLW-L3-S05",
+   "comp": "MLW",
+   "level": 3,
+   "course": "Feature engineering",
+   "title": "Feature scaling",
+   "objective": "Know which models need scaled features and why",
+   "body": "Models based on distances or gradients (k-nearest neighbours, k-means, SVMs, regularised regression, neural networks) are sensitive to feature scales: a feature measured in large units dominates. Tree-based models split one feature at a time and are unaffected by rescaling. Standardisation does not make data normally distributed; it only shifts and rescales it.",
+   "example": "Income (0 to 200,000) dominates age (18 to 90) in a k-means distance unless both are scaled.",
+   "keywords": [
+    "scaling",
+    "scale",
+    "standardise",
+    "standardize",
+    "normalise",
+    "normalize",
+    "standardscaler",
+    "distance",
+    "knn",
+    "k-means"
+   ]
+  },
+  {
+   "id": "EVL-L2-S01",
+   "comp": "EVL",
+   "level": 2,
+   "course": "Model diagnosis",
+   "title": "Overfitting and underfitting",
+   "objective": "Diagnose a model from its training and test performance",
+   "body": "Overfitting: excellent training performance but much worse test performance; the model memorised noise. Underfitting: poor performance on both, close to a trivial baseline; the model is too simple. Fix overfitting with a simpler model, regularisation, limiting depth or more data; fix underfitting with better features or a more flexible model.",
+   "example": "Training accuracy 0.99 and test accuracy 0.70: overfitting.",
+   "keywords": [
+    "overfitting",
+    "overfit",
+    "underfitting",
+    "underfit",
+    "training",
+    "test",
+    "gap",
+    "generalisation",
+    "memorise",
+    "complexity"
+   ]
+  },
+  {
+   "id": "EVL-L2-S02",
+   "comp": "EVL",
+   "level": 2,
+   "course": "Classification metrics",
+   "title": "Accuracy and imbalanced classes",
+   "objective": "Judge accuracy against the majority-class baseline",
+   "body": "When one class is rare, accuracy can be high for a model that never predicts it. Always compare with the trivial baseline that predicts the majority class every time. With 2% positives, that baseline already scores 98% accuracy while catching nothing.",
+   "example": "With 1% fraud, predicting \"not fraud\" every time gives 99% accuracy and 0% recall.",
+   "keywords": [
+    "accuracy",
+    "imbalanced",
+    "imbalance",
+    "rare",
+    "majority",
+    "baseline",
+    "class",
+    "fraud",
+    "classifier"
+   ]
+  },
+  {
+   "id": "EVL-L3-S03",
+   "comp": "EVL",
+   "level": 3,
+   "course": "Classification metrics",
+   "title": "Precision, recall and the confusion matrix",
+   "objective": "Compute and interpret precision and recall from a confusion matrix",
+   "body": "Precision = TP / (TP + FP): of the cases the model flagged, the share that are real. Recall = TP / (TP + FN): of the real cases, the share the model caught. Read them from the confusion matrix and choose which matters more for the problem: missed fraud (recall) or wasted investigations (precision).",
+   "example": "TP = 40, FP = 10, FN = 20: precision 0.80, recall 0.67.",
+   "keywords": [
+    "precision",
+    "recall",
+    "confusion matrix",
+    "true positive",
+    "false positive",
+    "false negative",
+    "f1",
+    "sensitivity",
+    "classifier"
+   ]
+  },
+  {
+   "id": "EVL-L3-S04",
+   "comp": "EVL",
+   "level": 3,
+   "course": "Model diagnosis",
+   "title": "Baselines",
+   "objective": "Compare a model with a simple baseline before claiming success",
+   "body": "A score means little on its own. Compare with a dummy model: predict the mean (regression) or the majority class (classification), using DummyRegressor or DummyClassifier. A model that barely beats the baseline has learned little, however good its score sounds.",
+   "example": "MAE 12.0 against a mean-predictor MAE of 12.5 is only a small improvement.",
+   "keywords": [
+    "baseline",
+    "dummy",
+    "dummyclassifier",
+    "dummyregressor",
+    "benchmark",
+    "compare",
+    "mae",
+    "majority",
+    "mean prediction"
+   ]
+  },
+  {
+   "id": "EVL-L4-S05",
+   "comp": "EVL",
+   "level": 4,
+   "course": "Classification metrics",
+   "title": "Thresholds and ROC AUC",
+   "objective": "Explain the precision-recall trade-off when moving a decision threshold, and read ROC AUC",
+   "body": "A classifier outputs scores; a threshold turns them into decisions. Lowering the threshold flags more cases, which raises recall and usually lowers precision. ROC AUC summarises ranking quality over all thresholds: 0.5 is no better than random ranking and 1.0 is perfect. It is not an accuracy.",
+   "example": "Moving the fraud threshold from 0.5 to 0.2 catches more fraud and raises more false alarms.",
+   "keywords": [
+    "threshold",
+    "roc",
+    "auc",
+    "roc auc",
+    "trade-off",
+    "precision",
+    "recall",
+    "probability",
+    "predict_proba",
+    "ranking"
+   ]
+  }
+ ],
+ "MISCONCEPTIONS": {
+  "M-SLICE-END": {
+   "label": "Expects a slice to include its end position",
+   "section": "PY-L1-S01"
+  },
+  "M-INDEX-ONE": {
+   "label": "Counts positions from 1 instead of 0",
+   "section": "PY-L1-S01"
+  },
+  "M-STR-NUM": {
+   "label": "Expects strings of digits to behave like numbers",
+   "section": "PY-L1-S02"
+  },
+  "M-ALIAS-COPY": {
+   "label": "Believes assignment makes an independent copy",
+   "section": "PY-L2-S03"
+  },
+  "M-PRINT-RETURN": {
+   "label": "Confuses printing a value with returning it",
+   "section": "PY-L2-S04"
+  },
+  "M-LIST-VECTOR": {
+   "label": "Expects lists to behave element-wise like arrays",
+   "section": "PY-L3-S05"
+  },
+  "M-MASK-AND": {
+   "label": "Uses Python 'and'/'or' on pandas Series",
+   "section": "WRG-L1-S01"
+  },
+  "M-GROUPBY-ROWS": {
+   "label": "Expects groupby to keep one row per input row",
+   "section": "WRG-L2-S02"
+  },
+  "M-GROUPBY-AGG": {
+   "label": "Confuses the aggregation that is applied",
+   "section": "WRG-L2-S02"
+  },
+  "M-NAN-ZERO": {
+   "label": "Treats missing values as zero",
+   "section": "WRG-L2-S03"
+  },
+  "M-NAN-COUNT": {
+   "label": "Expects len() to skip missing values",
+   "section": "WRG-L2-S03"
+  },
+  "M-FILLNA-NEUTRAL": {
+   "label": "Believes filling missing values with 0 leaves summaries unchanged",
+   "section": "WRG-L2-S03"
+  },
+  "M-JOIN-ROWS": {
+   "label": "Expects a join to keep one row per key",
+   "section": "WRG-L3-S04"
+  },
+  "M-LOC-ILOC": {
+   "label": "Confuses index labels with positions",
+   "section": "WRG-L3-S05"
+  },
+  "M-CHART-FIT": {
+   "label": "Chooses a chart by appearance instead of by the question",
+   "section": "VIZ-L1-S01"
+  },
+  "M-AXIS-TRUNC": {
+   "label": "Reads differences from bar lengths on a truncated axis",
+   "section": "VIZ-L2-S02"
+  },
+  "M-HIST-BINS": {
+   "label": "Believes a histogram's shape is fixed by the data alone",
+   "section": "VIZ-L2-S03"
+  },
+  "M-HIST-BAR": {
+   "label": "Treats a histogram as a bar chart of categories",
+   "section": "VIZ-L2-S03"
+  },
+  "M-OVERPLOT": {
+   "label": "Believes drawing more points always shows more",
+   "section": "VIZ-L3-S04"
+  },
+  "M-AXES-SINGLE": {
+   "label": "Expects plt.subplots to return a single Axes for a grid",
+   "section": "VIZ-L3-S05"
+  },
+  "M-TRAIN-EVAL": {
+   "label": "Judges a model by its performance on training data",
+   "section": "MLW-L2-S01"
+  },
+  "M-LEAK": {
+   "label": "Misses leakage from preprocessing or future features",
+   "section": "MLW-L3-S02"
+  },
+  "M-CV-FOLD": {
+   "label": "Confuses the size of the test fold with the training part",
+   "section": "MLW-L3-S03"
+  },
+  "M-CV-PURPOSE": {
+   "label": "Believes cross-validation itself makes the model better",
+   "section": "MLW-L3-S03"
+  },
+  "M-LABEL-ORDER": {
+   "label": "Uses arbitrary integer codes for unordered categories",
+   "section": "MLW-L2-S04"
+  },
+  "M-SCALE-ALL": {
+   "label": "Believes every model is affected by feature scaling",
+   "section": "MLW-L3-S05"
+  },
+  "M-SCALE-NORMAL": {
+   "label": "Believes scaling makes data normally distributed",
+   "section": "MLW-L3-S05"
+  },
+  "M-FIT-DIAG": {
+   "label": "Misdiagnoses overfitting and underfitting",
+   "section": "EVL-L2-S01"
+  },
+  "M-ACC-IMBAL": {
+   "label": "Trusts accuracy with imbalanced classes",
+   "section": "EVL-L2-S02"
+  },
+  "M-BASELINE-RANDOM": {
+   "label": "Takes 50% as the baseline regardless of class balance",
+   "section": "EVL-L2-S02"
+  },
+  "M-PREC-REC": {
+   "label": "Swaps precision and recall",
+   "section": "EVL-L3-S03"
+  },
+  "M-NO-BASELINE": {
+   "label": "Judges a score without comparing to a baseline",
+   "section": "EVL-L3-S04"
+  },
+  "M-THRESH-FREE": {
+   "label": "Expects a threshold change to improve precision and recall together",
+   "section": "EVL-L4-S05"
+  },
+  "M-AUC-ACC": {
+   "label": "Reads ROC AUC as an accuracy",
+   "section": "EVL-L4-S05"
+  }
+ },
+ "ITEMS": [
+  {
+   "id": "PY-01",
+   "section": "PY-L1-S01",
+   "role": "practice",
+   "type": "mcq",
+   "code": "x = [10, 20, 30, 40, 50]\nprint(x[1:3])",
+   "stem": "What does this print?",
+   "options": [
+    {
+     "t": "[20, 30]",
+     "ok": true
+    },
+    {
+     "t": "[20, 30, 40]",
+     "mis": "M-SLICE-END"
+    },
+    {
+     "t": "[10, 20]",
+     "mis": "M-INDEX-ONE"
+    }
+   ],
+   "hint": "Positions start at 0 and the slice stops before its end."
+  },
+  {
+   "id": "PY-02",
+   "section": "PY-L1-S01",
+   "role": "transfer",
+   "type": "mcq",
+   "code": "name = 'pandas'\nprint(name[-3:], name[0])",
+   "stem": "What does this print?",
+   "options": [
+    {
+     "t": "das p",
+     "ok": true
+    },
+    {
+     "t": "das a",
+     "mis": "M-INDEX-ONE"
+    },
+    {
+     "t": "ndas p",
+     "mis": "M-SLICE-END"
+    }
+   ]
+  },
+  {
+   "id": "PY-03",
+   "section": "PY-L1-S02",
+   "role": "practice",
+   "type": "mcq",
+   "code": "a = '3'\nb = '4'\nprint(a + b)",
+   "stem": "What does this print?",
+   "options": [
+    {
+     "t": "34",
+     "ok": true
+    },
+    {
+     "t": "7",
+     "mis": "M-STR-NUM"
+    },
+    {
+     "t": "An error",
+     "mis": "M-STR-NUM"
+    }
+   ],
+   "hint": "Check the types of a and b."
+  },
+  {
+   "id": "PY-04",
+   "section": "PY-L1-S02",
+   "role": "transfer",
+   "type": "mcq",
+   "code": "price = '12'\nprint(int(price) * 2, price * 2)",
+   "stem": "What does this print?",
+   "options": [
+    {
+     "t": "24 1212",
+     "ok": true
+    },
+    {
+     "t": "24 24",
+     "mis": "M-STR-NUM"
+    },
+    {
+     "t": "1212 1212",
+     "mis": "M-STR-NUM"
+    }
+   ]
+  },
+  {
+   "id": "PY-05",
+   "section": "PY-L2-S03",
+   "role": "practice",
+   "type": "mcq",
+   "code": "a = [1, 2]\nb = a\nb.append(3)\nprint(a)",
+   "stem": "What does this print?",
+   "options": [
+    {
+     "t": "[1, 2, 3]",
+     "ok": true
+    },
+    {
+     "t": "[1, 2]",
+     "mis": "M-ALIAS-COPY"
+    },
+    {
+     "t": "[3]",
+     "mis": "M-ALIAS-COPY"
+    }
+   ],
+   "hint": "Does b = a create a new list?"
+  },
+  {
+   "id": "PY-06",
+   "section": "PY-L2-S03",
+   "role": "transfer",
+   "type": "mcq",
+   "code": "raw = pd.DataFrame({'price': [10, 20]})\nclean = raw\nclean['price'] = clean['price'] * 2\nprint(raw['price'].tolist())",
+   "stem": "What does this print?",
+   "options": [
+    {
+     "t": "[20, 40]",
+     "ok": true
+    },
+    {
+     "t": "[10, 20]",
+     "mis": "M-ALIAS-COPY"
+    },
+    {
+     "t": "An error",
+     "mis": "M-ALIAS-COPY"
+    }
+   ]
+  },
+  {
+   "id": "PY-07",
+   "section": "PY-L2-S04",
+   "role": "practice",
+   "type": "mcq",
+   "code": "def double(x):\n    print(x * 2)\n\ny = double(3)\nprint(y)",
+   "stem": "What does this print?",
+   "options": [
+    {
+     "t": "6, then None",
+     "ok": true
+    },
+    {
+     "t": "6, then 6",
+     "mis": "M-PRINT-RETURN"
+    },
+    {
+     "t": "Only 6",
+     "mis": "M-PRINT-RETURN"
+    }
+   ],
+   "hint": "What does a function without return give back?"
+  },
+  {
+   "id": "PY-08",
+   "section": "PY-L2-S04",
+   "role": "transfer",
+   "type": "mcq",
+   "code": "def to_euros(x):\n    x * 0.9\n\ndf = pd.DataFrame({'usd': [10, 20]})\ndf['eur'] = df['usd'].apply(to_euros)\nprint(df['eur'].tolist())",
+   "stem": "What does this print?",
+   "options": [
+    {
+     "t": "[None, None]",
+     "ok": true
+    },
+    {
+     "t": "[9.0, 18.0]",
+     "mis": "M-PRINT-RETURN"
+    },
+    {
+     "t": "[10, 20]",
+     "mis": "M-PRINT-RETURN"
+    }
+   ]
+  },
+  {
+   "id": "PY-09",
+   "section": "PY-L3-S05",
+   "role": "practice",
+   "type": "mcq",
+   "code": "print([1, 2, 3] * 2)",
+   "stem": "What does this print?",
+   "options": [
+    {
+     "t": "[1, 2, 3, 1, 2, 3]",
+     "ok": true
+    },
+    {
+     "t": "[2, 4, 6]",
+     "mis": "M-LIST-VECTOR"
+    },
+    {
+     "t": "An error",
+     "mis": "M-LIST-VECTOR"
+    }
+   ],
+   "hint": "This is a Python list, not a NumPy array."
+  },
+  {
+   "id": "PY-10",
+   "section": "PY-L3-S05",
+   "role": "transfer",
+   "type": "mcq",
+   "code": "prices = np.array([10, 20, 30])\nprint(prices + 5)",
+   "stem": "What does this print?",
+   "options": [
+    {
+     "t": "[15 25 35]",
+     "ok": true
+    },
+    {
+     "t": "[10 20 30 5]",
+     "mis": "M-LIST-VECTOR"
+    },
+    {
+     "t": "An error",
+     "mis": "M-LIST-VECTOR"
+    }
+   ]
+  },
+  {
+   "id": "WRG-01",
+   "section": "WRG-L1-S01",
+   "role": "practice",
+   "type": "num",
+   "code": "df = pd.DataFrame({'age': [25, 40, 35, 50],\n                   'city': ['A', 'B', 'A', 'B']})\nprint(len(df[(df.age > 30) & (df.city == 'A')]))",
+   "stem": "What does this print?",
+   "answer": 1,
+   "tol": 0.01,
+   "wrong": [
+    {
+     "v": 4,
+     "mis": "M-MASK-AND"
+    },
+    {
+     "v": 3,
+     "mis": "M-MASK-AND"
+    }
+   ],
+   "hint": "Keep rows where both conditions are True."
+  },
+  {
+   "id": "WRG-02",
+   "section": "WRG-L1-S01",
+   "role": "transfer",
+   "type": "mcq",
+   "code": "sales[sales.amount > 100 and sales.region == 'EU']",
+   "stem": "What happens when this line runs on a pandas DataFrame?",
+   "options": [
+    {
+     "t": "It raises a ValueError (the truth value of a Series is ambiguous)",
+     "ok": true
+    },
+    {
+     "t": "It returns the same rows as using &",
+     "mis": "M-MASK-AND"
+    },
+    {
+     "t": "It returns rows matching either condition",
+     "mis": "M-MASK-AND"
+    }
+   ]
+  },
+  {
+   "id": "WRG-03",
+   "section": "WRG-L2-S02",
+   "role": "practice",
+   "type": "mcq",
+   "code": "df = pd.DataFrame({'team': ['x', 'y', 'x', 'y', 'x'],\n                   'pts': [3, 5, 7, 1, 2]})\nprint(df.groupby('team')['pts'].mean().to_dict())",
+   "stem": "What does this print?",
+   "options": [
+    {
+     "t": "{'x': 4.0, 'y': 3.0}",
+     "ok": true
+    },
+    {
+     "t": "{'x': 12, 'y': 6}",
+     "mis": "M-GROUPBY-AGG"
+    },
+    {
+     "t": "Five values, each 3.6",
+     "mis": "M-GROUPBY-ROWS"
+    }
+   ],
+   "hint": "One output row per team."
+  },
+  {
+   "id": "WRG-04",
+   "section": "WRG-L2-S02",
+   "role": "transfer",
+   "type": "num",
+   "code": "orders = pd.DataFrame({'store': ['N', 'S', 'N', 'E', 'S', 'N'],\n                       'total': [20, 35, 15, 50, 10, 5]})\nout = orders.groupby('store')['total'].sum()\nprint(len(out))",
+   "stem": "What does this print?",
+   "answer": 3,
+   "tol": 0.01,
+   "wrong": [
+    {
+     "v": 6,
+     "mis": "M-GROUPBY-ROWS"
+    }
+   ]
+  },
+  {
+   "id": "WRG-05",
+   "section": "WRG-L2-S03",
+   "role": "practice",
+   "type": "mcq",
+   "code": "s = pd.Series([10, None, 20, None, 30])\nprint(s.mean(), len(s), s.count())",
+   "stem": "What does this print?",
+   "options": [
+    {
+     "t": "20.0 5 3",
+     "ok": true
+    },
+    {
+     "t": "12.0 5 5",
+     "mis": "M-NAN-ZERO"
+    },
+    {
+     "t": "20.0 3 3",
+     "mis": "M-NAN-COUNT"
+    }
+   ],
+   "hint": "pandas skips NaN in mean() and count(), but len() counts every row."
+  },
+  {
+   "id": "WRG-06",
+   "section": "WRG-L2-S03",
+   "role": "transfer",
+   "type": "num",
+   "code": "income = pd.Series([40, None, 50, None, 60])\nprint(income.fillna(0).mean())",
+   "stem": "What does this print?",
+   "answer": 30,
+   "tol": 0.01,
+   "wrong": [
+    {
+     "v": 50,
+     "mis": "M-FILLNA-NEUTRAL"
+    }
+   ]
+  },
+  {
+   "id": "WRG-07",
+   "section": "WRG-L3-S04",
+   "role": "practice",
+   "type": "num",
+   "code": "customers = pd.DataFrame({'id': [1, 2, 3]})\norders = pd.DataFrame({'id': [1, 1, 2, 4]})\nprint(len(pd.merge(customers, orders, on='id', how='inner')))",
+   "stem": "What does this print?",
+   "answer": 3,
+   "tol": 0.01,
+   "wrong": [
+    {
+     "v": 2,
+     "mis": "M-JOIN-ROWS"
+    },
+    {
+     "v": 4,
+     "mis": "M-JOIN-ROWS"
+    }
+   ],
+   "hint": "Customer 1 matches two orders."
+  },
+  {
+   "id": "WRG-08",
+   "section": "WRG-L3-S04",
+   "role": "transfer",
+   "type": "num",
+   "code": "students = pd.DataFrame({'sid': [1, 2, 3]})\nclubs = pd.DataFrame({'sid': [1, 1, 2, 4]})\nprint(len(students.merge(clubs, on='sid', how='left')))",
+   "stem": "What does this print?",
+   "answer": 4,
+   "tol": 0.01,
+   "wrong": [
+    {
+     "v": 3,
+     "mis": "M-JOIN-ROWS"
+    }
+   ]
+  },
+  {
+   "id": "WRG-09",
+   "section": "WRG-L3-S05",
+   "role": "practice",
+   "type": "mcq",
+   "code": "s = pd.Series([10, 20, 30], index=[2, 0, 1])\nprint(s.loc[0], s.iloc[0])",
+   "stem": "What does this print?",
+   "options": [
+    {
+     "t": "20 10",
+     "ok": true
+    },
+    {
+     "t": "10 10",
+     "mis": "M-LOC-ILOC"
+    },
+    {
+     "t": "10 20",
+     "mis": "M-LOC-ILOC"
+    }
+   ],
+   "hint": ".loc uses labels, .iloc uses positions."
+  },
+  {
+   "id": "WRG-10",
+   "section": "WRG-L3-S05",
+   "role": "transfer",
+   "type": "mcq",
+   "code": "scores = pd.DataFrame({'score': [70, 55, 90]})\nscores = scores.sort_values('score')\nprint(scores.iloc[0]['score'], scores.loc[0]['score'])",
+   "stem": "What does this print?",
+   "options": [
+    {
+     "t": "55 70",
+     "ok": true
+    },
+    {
+     "t": "55 55",
+     "mis": "M-LOC-ILOC"
+    },
+    {
+     "t": "70 70",
+     "mis": "M-LOC-ILOC"
+    }
+   ]
+  },
+  {
+   "id": "VIZ-01",
+   "section": "VIZ-L1-S01",
+   "role": "practice",
+   "type": "mcq",
+   "stem": "A manager asks how monthly revenue has changed over the last three years. Which chart answers that best?",
+   "options": [
+    {
+     "t": "A line chart of revenue by month",
+     "ok": true
+    },
+    {
+     "t": "A pie chart with one slice per month",
+     "mis": "M-CHART-FIT"
+    },
+    {
+     "t": "A histogram of monthly revenue",
+     "mis": "M-CHART-FIT"
+    }
+   ],
+   "hint": "The question is about change over time."
+  },
+  {
+   "id": "VIZ-02",
+   "section": "VIZ-L1-S01",
+   "role": "transfer",
+   "type": "mcq",
+   "stem": "An analyst wants to see whether stores that spend more on advertising sell more, across 200 stores. Which chart fits?",
+   "options": [
+    {
+     "t": "A scatter plot of ad spend against sales",
+     "ok": true
+    },
+    {
+     "t": "A bar chart of sales for each store",
+     "mis": "M-CHART-FIT"
+    },
+    {
+     "t": "A line chart of sales by store name",
+     "mis": "M-CHART-FIT"
+    }
+   ]
+  },
+  {
+   "id": "VIZ-03",
+   "section": "VIZ-L2-S02",
+   "role": "practice",
+   "type": "mcq",
+   "stem": "A bar chart shows satisfaction of 96% for product A and 98% for product B, with the y-axis running from 95% to 99%. B's bar looks three times taller. What is the real difference?",
+   "options": [
+    {
+     "t": "2 percentage points",
+     "ok": true
+    },
+    {
+     "t": "B is about three times as satisfying as A",
+     "mis": "M-AXIS-TRUNC"
+    },
+    {
+     "t": "About 50% higher for B",
+     "mis": "M-AXIS-TRUNC"
+    }
+   ],
+   "hint": "Read the numbers, not the bar lengths."
+  },
+  {
+   "id": "VIZ-04",
+   "section": "VIZ-L2-S02",
+   "role": "transfer",
+   "type": "mcq",
+   "stem": "A dashboard shows bar charts of conversion rates with axes that start at different values on each chart. What is the best fix?",
+   "options": [
+    {
+     "t": "Start every bar chart's axis at zero, or switch to dot plots with labelled values",
+     "ok": true
+    },
+    {
+     "t": "Keep the axes as they are: zooming in shows the differences better",
+     "mis": "M-AXIS-TRUNC"
+    },
+    {
+     "t": "Use 3-D bars so the differences are easier to see",
+     "mis": "M-AXIS-TRUNC"
+    }
+   ]
+  },
+  {
+   "id": "VIZ-05",
+   "section": "VIZ-L2-S03",
+   "role": "practice",
+   "type": "mcq",
+   "stem": "Two histograms of the same 1,000 delivery times look different: one smooth with one peak, one spiky with many peaks. What is the most likely reason?",
+   "options": [
+    {
+     "t": "They use different numbers of bins",
+     "ok": true
+    },
+    {
+     "t": "The data must have changed between the two plots",
+     "mis": "M-HIST-BINS"
+    },
+    {
+     "t": "One of them is plotting the wrong column",
+     "mis": "M-HIST-BINS"
+    }
+   ],
+   "hint": "What choice does a histogram make for you?"
+  },
+  {
+   "id": "VIZ-06",
+   "section": "VIZ-L2-S03",
+   "role": "transfer",
+   "type": "mcq",
+   "stem": "You want to show the distribution of 5,000 house prices. Which plot fits?",
+   "options": [
+    {
+     "t": "A histogram of prices",
+     "ok": true
+    },
+    {
+     "t": "A bar chart with one bar per house",
+     "mis": "M-HIST-BAR"
+    },
+    {
+     "t": "A pie chart of prices",
+     "mis": "M-CHART-FIT"
+    }
+   ]
+  },
+  {
+   "id": "VIZ-07",
+   "section": "VIZ-L3-S04",
+   "role": "practice",
+   "type": "mcq",
+   "stem": "A scatter plot of 1 million taxi trips (distance against fare) is a solid block of colour. What should you do?",
+   "options": [
+    {
+     "t": "Add transparency or use a 2-D density plot such as hexbin",
+     "ok": true
+    },
+    {
+     "t": "Nothing: more points show more information",
+     "mis": "M-OVERPLOT"
+    },
+    {
+     "t": "Make the markers larger so each point is visible",
+     "mis": "M-OVERPLOT"
+    }
+   ],
+   "hint": "Where are most of the points?"
+  },
+  {
+   "id": "VIZ-08",
+   "section": "VIZ-L3-S04",
+   "role": "transfer",
+   "type": "mcq",
+   "stem": "Plotting 500,000 sensor readings with plt.scatter is slow and unreadable. Which approach keeps the overall pattern honest?",
+   "options": [
+    {
+     "t": "Plot a random sample of a few thousand points, with alpha",
+     "ok": true
+    },
+    {
+     "t": "Plot only the 1,000 largest readings",
+     "mis": "M-OVERPLOT"
+    },
+    {
+     "t": "Plot all points with bigger markers",
+     "mis": "M-OVERPLOT"
+    }
+   ]
+  },
+  {
+   "id": "VIZ-09",
+   "section": "VIZ-L3-S05",
+   "role": "practice",
+   "type": "mcq",
+   "code": "fig, ax = plt.subplots(1, 2)\nprint(type(ax).__name__, len(ax))",
+   "stem": "What does this print?",
+   "options": [
+    {
+     "t": "ndarray 2",
+     "ok": true
+    },
+    {
+     "t": "Axes 1",
+     "mis": "M-AXES-SINGLE"
+    },
+    {
+     "t": "An error",
+     "mis": "M-AXES-SINGLE"
+    }
+   ],
+   "hint": "One row, two columns of panels."
+  },
+  {
+   "id": "VIZ-10",
+   "section": "VIZ-L3-S05",
+   "role": "transfer",
+   "type": "mcq",
+   "code": "fig, axes = plt.subplots(2, 2)",
+   "stem": "How do you draw a histogram of x in the bottom-right panel?",
+   "options": [
+    {
+     "t": "axes[1, 1].hist(x)",
+     "ok": true
+    },
+    {
+     "t": "axes.hist(x)",
+     "mis": "M-AXES-SINGLE"
+    },
+    {
+     "t": "axes[4].hist(x)",
+     "mis": "M-AXES-SINGLE"
+    }
+   ]
+  },
+  {
+   "id": "MLW-01",
+   "section": "MLW-L2-S01",
+   "role": "practice",
+   "type": "mcq",
+   "stem": "A student trains a model on all 2,000 rows and reports its accuracy on those same 2,000 rows. What is the problem?",
+   "options": [
+    {
+     "t": "The score is optimistic: the model is tested on examples it has already seen",
+     "ok": true
+    },
+    {
+     "t": "None: more evaluation data always gives a better estimate",
+     "mis": "M-TRAIN-EVAL"
+    },
+    {
+     "t": "Only that 2,000 rows is too small to train",
+     "mis": "M-TRAIN-EVAL"
+    }
+   ],
+   "hint": "What does the score need to estimate?"
+  },
+  {
+   "id": "MLW-02",
+   "section": "MLW-L2-S01",
+   "role": "transfer",
+   "type": "mcq",
+   "stem": "Why do data scientists evaluate a churn model on customers it was not trained on?",
+   "options": [
+    {
+     "t": "To estimate how well it will predict for new customers",
+     "ok": true
+    },
+    {
+     "t": "Because training data always gives the most honest score",
+     "mis": "M-TRAIN-EVAL"
+    },
+    {
+     "t": "To make training faster",
+     "mis": "M-TRAIN-EVAL"
+    }
+   ]
+  },
+  {
+   "id": "MLW-03",
+   "section": "MLW-L3-S02",
+   "role": "practice",
+   "type": "mcq",
+   "code": "scaler = StandardScaler().fit(X)\nX_scaled = scaler.transform(X)\nX_train, X_test, y_train, y_test = train_test_split(X_scaled, y)",
+   "stem": "What is wrong with this workflow?",
+   "options": [
+    {
+     "t": "The scaler saw the test rows, so test statistics leak into training",
+     "ok": true
+    },
+    {
+     "t": "Nothing: scaling does not use the labels",
+     "mis": "M-LEAK"
+    },
+    {
+     "t": "Only that the split should not be random",
+     "mis": "M-LEAK"
+    }
+   ],
+   "hint": "Which rows did fit() see?"
+  },
+  {
+   "id": "MLW-04",
+   "section": "MLW-L3-S02",
+   "role": "transfer",
+   "type": "mcq",
+   "stem": "A churn model uses the feature 'account_closed_date' and reaches 99% test accuracy. What is the most likely issue?",
+   "options": [
+    {
+     "t": "Leakage: the feature is only known after the customer has churned",
+     "ok": true
+    },
+    {
+     "t": "None: the feature is simply very predictive",
+     "mis": "M-LEAK"
+    },
+    {
+     "t": "Overfitting to the training set",
+     "mis": "M-FIT-DIAG"
+    }
+   ]
+  },
+  {
+   "id": "MLW-05",
+   "section": "MLW-L3-S03",
+   "role": "practice",
+   "type": "num",
+   "stem": "You run 5-fold cross-validation on 1,000 rows. How many rows are in the test fold each time?",
+   "answer": 200,
+   "tol": 0.001,
+   "wrong": [
+    {
+     "v": 800,
+     "mis": "M-CV-FOLD"
+    },
+    {
+     "v": 1000,
+     "mis": "M-CV-FOLD"
+    }
+   ],
+   "hint": "The data are split into 5 equal parts."
+  },
+  {
+   "id": "MLW-06",
+   "section": "MLW-L3-S03",
+   "role": "transfer",
+   "type": "mcq",
+   "stem": "With only 300 rows, why use 10-fold cross-validation rather than a single 80/20 split to compare two models?",
+   "options": [
+    {
+     "t": "Its averaged score depends less on which rows happened to land in one test set",
+     "ok": true
+    },
+    {
+     "t": "It trains a more accurate final model",
+     "mis": "M-CV-PURPOSE"
+    },
+    {
+     "t": "It removes the need for a final test set in every case",
+     "mis": "M-CV-PURPOSE"
+    }
+   ]
+  },
+  {
+   "id": "MLW-07",
+   "section": "MLW-L2-S04",
+   "role": "practice",
+   "type": "mcq",
+   "stem": "For a linear regression, a team codes the city column as Paris = 0, Lyon = 1, Lille = 2. What is the problem?",
+   "options": [
+    {
+     "t": "The model treats Lille as 'twice' Lyon: it invents an order and distances between cities",
+     "ok": true
+    },
+    {
+     "t": "None: any numbers work as long as each city has its own code",
+     "mis": "M-LABEL-ORDER"
+    },
+    {
+     "t": "Only that the codes should start at 1",
+     "mis": "M-LABEL-ORDER"
+    }
+   ],
+   "hint": "What does a linear model do with a number?"
+  },
+  {
+   "id": "MLW-08",
+   "section": "MLW-L2-S04",
+   "role": "transfer",
+   "type": "num",
+   "code": "cars = pd.DataFrame({'colour': ['red', 'blue', 'green', 'black', 'red']})\nprint(pd.get_dummies(cars['colour']).shape[1])",
+   "stem": "What does this print?",
+   "answer": 4,
+   "tol": 0.001,
+   "wrong": [
+    {
+     "v": 1,
+     "mis": "M-LABEL-ORDER"
+    },
+    {
+     "v": 5,
+     "mis": "M-LABEL-ORDER"
+    }
+   ]
+  },
+  {
+   "id": "MLW-09",
+   "section": "MLW-L3-S05",
+   "role": "practice",
+   "type": "mcq",
+   "stem": "A feature is converted from metres to kilometres. Which model's predictions can change?",
+   "options": [
+    {
+     "t": "k-nearest neighbours",
+     "ok": true
+    },
+    {
+     "t": "A decision tree",
+     "mis": "M-SCALE-ALL"
+    },
+    {
+     "t": "A random forest",
+     "mis": "M-SCALE-ALL"
+    }
+   ],
+   "hint": "Which model compares distances across features?"
+  },
+  {
+   "id": "MLW-10",
+   "section": "MLW-L3-S05",
+   "role": "transfer",
+   "type": "mcq",
+   "stem": "Before running k-means on customers' income (0 to 200,000) and age (18 to 90), an analyst standardises both columns. Why?",
+   "options": [
+    {
+     "t": "Otherwise income dominates the distances and age is almost ignored",
+     "ok": true
+    },
+    {
+     "t": "To make both columns normally distributed",
+     "mis": "M-SCALE-NORMAL"
+    },
+    {
+     "t": "Because every model needs scaled features",
+     "mis": "M-SCALE-ALL"
+    }
+   ]
+  },
+  {
+   "id": "EVL-01",
+   "section": "EVL-L2-S01",
+   "role": "practice",
+   "type": "mcq",
+   "stem": "A classifier scores 99% accuracy on its training data and 70% on a held-out test set. What is the best diagnosis?",
+   "options": [
+    {
+     "t": "It is overfitting",
+     "ok": true
+    },
+    {
+     "t": "It is an excellent model: 99% accuracy",
+     "mis": "M-TRAIN-EVAL"
+    },
+    {
+     "t": "It is underfitting",
+     "mis": "M-FIT-DIAG"
+    }
+   ],
+   "hint": "Compare training and test performance."
+  },
+  {
+   "id": "EVL-02",
+   "section": "EVL-L2-S01",
+   "role": "transfer",
+   "type": "mcq",
+   "stem": "A model scores 61% on training data and 60% on test data; always predicting the majority class scores 59%. What is the best diagnosis?",
+   "options": [
+    {
+     "t": "Underfitting: it barely beats the baseline on either set",
+     "ok": true
+    },
+    {
+     "t": "Overfitting",
+     "mis": "M-FIT-DIAG"
+    },
+    {
+     "t": "A good model: training and test scores are close",
+     "mis": "M-NO-BASELINE"
+    }
+   ]
+  },
+  {
+   "id": "EVL-03",
+   "section": "EVL-L2-S02",
+   "role": "practice",
+   "type": "mcq",
+   "stem": "Fraud is 1% of transactions. A model predicts 'not fraud' for every transaction and reaches 99% accuracy. What is the problem?",
+   "options": [
+    {
+     "t": "It catches no fraud at all: its recall is 0%",
+     "ok": true
+    },
+    {
+     "t": "None: 99% accuracy is excellent",
+     "mis": "M-ACC-IMBAL"
+    },
+    {
+     "t": "Its precision is 99%, so it raises too many alarms",
+     "mis": "M-PREC-REC"
+    }
+   ],
+   "hint": "Compare with always predicting the majority class."
+  },
+  {
+   "id": "EVL-04",
+   "section": "EVL-L2-S02",
+   "role": "transfer",
+   "type": "num",
+   "stem": "In a churn dataset, 4% of customers churn. What accuracy (in %) does a model get by always predicting 'no churn'?",
+   "answer": 96,
+   "tol": 0.001,
+   "wrong": [
+    {
+     "v": 50,
+     "mis": "M-BASELINE-RANDOM"
+    },
+    {
+     "v": 4,
+     "mis": "M-ACC-IMBAL"
+    }
+   ]
+  },
+  {
+   "id": "EVL-05",
+   "section": "EVL-L3-S03",
+   "role": "practice",
+   "type": "num",
+   "stem": "A spam detector has TP = 40, FP = 10 and FN = 20. What is its precision? (decimal)",
+   "answer": 0.8,
+   "tol": 0.005,
+   "wrong": [
+    {
+     "v": 0.667,
+     "tol": 0.005,
+     "mis": "M-PREC-REC"
+    }
+   ],
+   "hint": "Precision = TP / (TP + FP)."
+  },
+  {
+   "id": "EVL-06",
+   "section": "EVL-L3-S03",
+   "role": "transfer",
+   "type": "num",
+   "stem": "A disease screening model has TP = 30, FP = 5 and FN = 70. What is its recall? (decimal)",
+   "answer": 0.3,
+   "tol": 0.005,
+   "wrong": [
+    {
+     "v": 0.857,
+     "tol": 0.005,
+     "mis": "M-PREC-REC"
+    }
+   ]
+  },
+  {
+   "id": "EVL-07",
+   "section": "EVL-L3-S04",
+   "role": "practice",
+   "type": "mcq",
+   "stem": "A house-price model has a mean absolute error of 12,000 euros. Predicting the average price for every house gives 12,500 euros. What is the fairest summary?",
+   "options": [
+    {
+     "t": "The model is only slightly better than a trivial baseline",
+     "ok": true
+    },
+    {
+     "t": "The model is accurate, since 12,000 is small for house prices",
+     "mis": "M-NO-BASELINE"
+    },
+    {
+     "t": "The model is worse than the baseline",
+     "mis": "M-NO-BASELINE"
+    }
+   ],
+   "hint": "Compare with the simplest possible prediction."
+  },
+  {
+   "id": "EVL-08",
+   "section": "EVL-L3-S04",
+   "role": "transfer",
+   "type": "mcq",
+   "stem": "A sentiment classifier reaches 85% accuracy on reviews, 84% of which are positive. What should the team conclude?",
+   "options": [
+    {
+     "t": "It barely beats always predicting 'positive'; check recall on negative reviews",
+     "ok": true
+    },
+    {
+     "t": "85% is a strong result for sentiment analysis",
+     "mis": "M-NO-BASELINE"
+    },
+    {
+     "t": "It is better than chance, which is 50%",
+     "mis": "M-BASELINE-RANDOM"
+    }
+   ]
+  },
+  {
+   "id": "EVL-09",
+   "section": "EVL-L4-S05",
+   "role": "practice",
+   "type": "mcq",
+   "stem": "A fraud model's decision threshold is lowered from 0.5 to 0.2. What usually happens?",
+   "options": [
+    {
+     "t": "Recall rises and precision falls",
+     "ok": true
+    },
+    {
+     "t": "Precision and recall both rise",
+     "mis": "M-THRESH-FREE"
+    },
+    {
+     "t": "Nothing changes: the model is the same",
+     "mis": "M-THRESH-FREE"
+    }
+   ],
+   "hint": "More transactions get flagged."
+  },
+  {
+   "id": "EVL-10",
+   "section": "EVL-L4-S05",
+   "role": "transfer",
+   "type": "mcq",
+   "stem": "A model has ROC AUC = 0.5 on the test set. What does this mean?",
+   "options": [
+    {
+     "t": "It ranks positives above negatives no better than chance",
+     "ok": true
+    },
+    {
+     "t": "It is correct on 50% of cases",
+     "mis": "M-AUC-ACC"
+    },
+    {
+     "t": "It finds half of the positive cases",
+     "mis": "M-AUC-ACC"
+    }
+   ]
+  }
+ ],
+ "TASKS": [
+  {
+   "id": "T1",
+   "comp": "WRG",
+   "level": 3,
+   "title": "A join that added rows",
+   "output": "orders has 1,000 rows. After orders.merge(customers, on='customer_id'), the result has 1,240 rows.",
+   "prompt": "Explain to a colleague why this happened and how to check it, in 2 to 4 sentences.",
+   "elements": [
+    {
+     "label": "Names duplicated keys in customers",
+     "re": "duplicat|more than once|repeated|several rows|multiple rows|not unique",
+     "section": "WRG-L3-S04"
+    },
+    {
+     "label": "Explains that each match creates a row (one-to-many)",
+     "re": "each match|one-to-many|one to many|matches|for every",
+     "section": "WRG-L3-S04"
+    },
+    {
+     "label": "Gives a way to check",
+     "re": "duplicated|value_counts|validate|nunique|drop_duplicates|is_unique",
+     "section": "WRG-L3-S04"
+    },
+    {
+     "label": "Mentions the consequence for totals",
+     "re": "double|inflat|overcount|over-count|totals|sum",
+     "section": "WRG-L2-S02"
+    }
+   ],
+   "misconceptions": [
+    {
+     "re": "bug in pandas|pandas (is )?broken|merge (is )?broken|merge is wrong",
+     "mis": "M-JOIN-ROWS"
+    }
+   ]
+  },
+  {
+   "id": "T2",
+   "comp": "MLW",
+   "level": 3,
+   "title": "A leaking preprocessing step",
+   "output": "scaler = StandardScaler().fit(X); X = scaler.transform(X); X_train, X_test, y_train, y_test = train_test_split(X, y); model.fit(X_train, y_train) -> test accuracy 0.93",
+   "prompt": "Explain to the team what is wrong and how to fix it, in 2 to 4 sentences.",
+   "elements": [
+    {
+     "label": "Says the scaler was fitted on all data before the split",
+     "re": "all (the )?data|whole (data)?set|entire|before (the )?split",
+     "section": "MLW-L3-S02"
+    },
+    {
+     "label": "Names leakage of test information",
+     "re": "leak|test (set )?(information|statistics|data)|saw the test",
+     "section": "MLW-L3-S02"
+    },
+    {
+     "label": "Gives the fix",
+     "re": "pipeline|fit (it )?on (the )?train|after (the )?split|split first",
+     "section": "MLW-L3-S02"
+    },
+    {
+     "label": "Says the score is too optimistic",
+     "re": "optimistic|overestimat|too high|inflated|biased",
+     "section": "MLW-L2-S01"
+    }
+   ],
+   "misconceptions": [
+    {
+     "re": "(no|not a) problem|is fine|doesn.?t use (the )?labels|does not use (the )?labels",
+     "mis": "M-LEAK"
+    }
+   ]
+  },
+  {
+   "id": "T3",
+   "comp": "EVL",
+   "level": 3,
+   "title": "A fraud classifier report",
+   "output": "Fraud classifier on the test set (2% of transactions are fraud): accuracy 0.96, precision 0.50, recall 0.30",
+   "prompt": "Advise the risk team on this model, in 2 to 4 sentences.",
+   "elements": [
+    {
+     "label": "Notes the class imbalance or the 98% baseline",
+     "re": "imbalan|rare|2\\s*%|baseline|98",
+     "section": "EVL-L2-S02"
+    },
+    {
+     "label": "Explains recall (70% of fraud missed)",
+     "re": "recall|miss|70\\s*%|30\\s*%|caught|catch",
+     "section": "EVL-L3-S03"
+    },
+    {
+     "label": "Explains precision (half the alerts are false)",
+     "re": "precision|half|50\\s*%|false alarm|false positive",
+     "section": "EVL-L3-S03"
+    },
+    {
+     "label": "Says accuracy is misleading here",
+     "re": "mislead|not (a )?good (measure|metric)|not enough|accuracy (alone|is not)|deceptive|worse than",
+     "section": "EVL-L2-S02"
+    }
+   ],
+   "misconceptions": [
+    {
+     "re": "(great|excellent|very good|strong) (model|performance|accuracy)",
+     "mis": "M-ACC-IMBAL"
+    }
+   ]
+  },
+  {
+   "id": "T4",
+   "comp": "VIZ",
+   "level": 2,
+   "title": "A chart that exaggerates",
+   "output": "Bar chart: satisfaction 96% (product A) and 98% (product B); y-axis from 95% to 99%; B's bar looks three times taller.",
+   "prompt": "Explain to the marketing manager what the chart really shows, in 2 to 4 sentences.",
+   "elements": [
+    {
+     "label": "States the real difference is small (2 points)",
+     "re": "2 (percentage )?points|two points|2\\s*%|small|slight",
+     "section": "VIZ-L2-S02"
+    },
+    {
+     "label": "Points to the axis not starting at zero",
+     "re": "axis|start(s)? at 95|zero|truncat",
+     "section": "VIZ-L2-S02"
+    },
+    {
+     "label": "Says the bars exaggerate the gap",
+     "re": "exaggerat|mislead|look(s)? (much |three times )?(bigger|larger|taller)|distort",
+     "section": "VIZ-L2-S02"
+    },
+    {
+     "label": "Suggests a fix",
+     "re": "start (it |the axis )?at zero|from zero|dot plot|label|table",
+     "section": "VIZ-L2-S02"
+    }
+   ],
+   "misconceptions": [
+    {
+     "re": "(three|3) times (better|higher|more|as)",
+     "mis": "M-AXIS-TRUNC"
+    }
+   ]
+  },
+  {
+   "id": "T5",
+   "comp": "WRG",
+   "level": 2,
+   "title": "Filling missing incomes with zero",
+   "output": "df['income'].mean() = 42,000 (30% of values missing). After df['income'] = df['income'].fillna(0), the mean is 29,400.",
+   "prompt": "Explain to your manager why the two means differ and what to do, in 2 to 4 sentences.",
+   "elements": [
+    {
+     "label": "Says pandas skipped the missing values at first",
+     "re": "skip|ignor|exclud|non-missing|only (the )?(known|available)",
+     "section": "WRG-L2-S03"
+    },
+    {
+     "label": "Says filling with 0 pulls the mean down",
+     "re": "(zero|0)[^.]*(lower|bias|pull|drag|reduc)|(lower|bias|pull|drag|reduc)[^.]*(zero|0)",
+     "section": "WRG-L2-S03"
+    },
+    {
+     "label": "Mentions how much is missing (30%)",
+     "re": "30",
+     "section": "WRG-L2-S03"
+    },
+    {
+     "label": "Suggests a better approach",
+     "re": "median|imput|indicator|drop|investigat|why (they are|values are|it is) missing",
+     "section": "WRG-L2-S03"
+    }
+   ],
+   "misconceptions": [
+    {
+     "re": "29,?400 is (the )?(correct|true|real|right)",
+     "mis": "M-FILLNA-NEUTRAL"
+    }
+   ]
+  },
+  {
+   "id": "T6",
+   "comp": "EVL",
+   "level": 2,
+   "title": "A perfect training score",
+   "output": "DecisionTreeClassifier(max_depth=None): training accuracy 1.00, test accuracy 0.71",
+   "prompt": "Explain to a classmate what these numbers mean and what to try next, in 2 to 4 sentences.",
+   "elements": [
+    {
+     "label": "Names overfitting",
+     "re": "overfit|over-fit|memori",
+     "section": "EVL-L2-S01"
+    },
+    {
+     "label": "Points to the train-test gap",
+     "re": "gap|1\\.00|0\\.71|difference|much lower",
+     "section": "EVL-L2-S01"
+    },
+    {
+     "label": "Gives a fix",
+     "re": "max_depth|depth|prun|regulari|simpler|cross-valid|more data|min_samples",
+     "section": "EVL-L2-S01"
+    },
+    {
+     "label": "Refers to performance on new data",
+     "re": "new|unseen|generali",
+     "section": "MLW-L2-S01"
+    }
+   ],
+   "misconceptions": [
+    {
+     "re": "(great|excellent|perfect) (model|classifier|result)",
+     "mis": "M-TRAIN-EVAL"
+    }
+   ]
+  }
+ ],
+ "SYNONYMS": {
+  "df": [
+   "dataframe",
+   "pandas"
+  ],
+  "dataframes": [
+   "dataframe"
+  ],
+  "pd": [
+   "pandas"
+  ],
+  "np": [
+   "numpy"
+  ],
+  "nan": [
+   "missing"
+  ],
+  "na": [
+   "missing"
+  ],
+  "null": [
+   "missing"
+  ],
+  "nulls": [
+   "missing"
+  ],
+  "merge": [
+   "join"
+  ],
+  "join": [
+   "merge"
+  ],
+  "joins": [
+   "join",
+   "merge"
+  ],
+  "leak": [
+   "leakage"
+  ],
+  "leaking": [
+   "leakage"
+  ],
+  "overfit": [
+   "overfitting"
+  ],
+  "overfits": [
+   "overfitting"
+  ],
+  "cv": [
+   "cross-validation"
+  ],
+  "kfold": [
+   "k-fold",
+   "cross-validation"
+  ],
+  "sklearn": [
+   "scikit-learn"
+  ],
+  "plt": [
+   "matplotlib"
+  ],
+  "graph": [
+   "chart",
+   "plot"
+  ],
+  "graphs": [
+   "chart",
+   "plot"
+  ],
+  "charts": [
+   "chart"
+  ],
+  "plots": [
+   "plot"
+  ],
+  "axes": [
+   "axis"
+  ],
+  "onehot": [
+   "one-hot"
+  ],
+  "dummies": [
+   "dummy",
+   "one-hot"
+  ],
+  "imbalanced": [
+   "imbalance"
+  ],
+  "auc": [
+   "roc"
+  ],
+  "threshold": [
+   "threshold"
+  ],
+  "copy": [
+   "copy",
+   "alias"
+  ],
+  "slicing": [
+   "slice"
+  ],
+  "indexing": [
+   "index"
+  ],
+  "groupby": [
+   "group"
+  ],
+  "standardize": [
+   "scaling"
+  ],
+  "normalize": [
+   "scaling"
+  ],
+  "normalise": [
+   "scaling"
+  ],
+  "standardise": [
+   "scaling"
+  ],
+  "bins": [
+   "bin",
+   "histogram"
+  ]
+ }
+}
