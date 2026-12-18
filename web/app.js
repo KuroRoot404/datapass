@@ -16,7 +16,7 @@ const fmtDay = n => new Date((n - 719163) * 864e5).toLocaleDateString(undefined,
 const compName = c => ui.meta ? ui.meta.competencies[c].name : c;
 const compShort = c => ui.meta ? ui.meta.competencies[c].short : c;
 async function api(path, opts = {}) {
-  const r = await fetch('/api' + path, { headers: { 'content-type': 'application/json' }, ...opts,
+  const r = await fetch('../api' + path, { headers: { 'content-type': 'application/json' }, ...opts,
     body: opts.body ? JSON.stringify(opts.body) : undefined });
   if (!r.ok) { let msg = r.statusText; try { msg = (await r.json()).detail || msg; } catch (e) { } throw new Error(typeof msg === 'string' ? msg : JSON.stringify(msg)); }
   return r.json();
