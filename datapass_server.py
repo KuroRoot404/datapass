@@ -22,12 +22,17 @@ Path(CONFIG["demo_database_file"]).parent.mkdir(parents=True, exist_ok=True)
 from datapass import db  # noqa: E402
 from datapass.demo import seed_demo  # noqa: E402
 
-_con = db.connect()
-try:
-    db.load_content(_con)
-    seed_demo(_con)
-finally:
-    _con.close()
+# Streamlit may reload this module when the code changes on GitHub
+# ("Updated app!"). The environment flag lives as long as the process,
+# so a reload never reseeds a database that is already in use.
+if os.environ.get("DATAPASS_SEEDED") != "1":
+    _con = db.connect()
+    try:
+        db.load_content(_con)
+        seed_demo(_con)
+    finally:
+        _con.close()
+    os.environ["DATAPASS_SEEDED"] = "1"
 
 from datapass.api import app as _datapass_app  # noqa: E402
 
