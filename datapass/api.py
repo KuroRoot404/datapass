@@ -6,6 +6,7 @@
 
 Demo mode (python scripts/run_demo.py) uses local-data/demo.db and enables POST /demo/reset.
 """
+import asyncio
 import os
 from pathlib import Path
 from typing import List, Optional, Union
@@ -106,6 +107,18 @@ def create_app(db_file: Optional[Path] = None, demo: Optional[bool] = None) -> F
         db.load_content(con)
     S = Service(con)
     demo_mode = (os.environ.get("DATAPASS_DEMO") == "1") if demo is None else demo
+
+    # All requests share one SQLite connection, and FastAPI runs them in
+    # parallel threads. SQLite fails when two threads use one connection at
+    # the same time, so API requests take turns.
+    db_turn = asyncio.Lock()
+
+    @app.middleware("http")
+    async def one_request_at_a_time(request, call_next):
+        if not request.url.path.startswith("/api"):
+            return await call_next(request)
+        async with db_turn:
+            return await call_next(request)
 
     def need(lid: int):
         if not Q.get_learner(con, lid):
